@@ -1,0 +1,28 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/pt_max.tcl
+Error: wrong # args: should be "for start test next command"
+        Use error_info for more info. (CMD-013)
+Information: script '/u/saicha/ECE581-2024/final-prj-ece581-finalprj-group09//ORCA_TOP.design_config.tcl'
+        stopped at line 21 due to error. (CMD-081)
+Extended error info:
+wrong # args: should be "for start test next command"
+    while executing
+"for the current libraries. Converted code to regular SRAMs."
+ -- End Extended Error Info
+Information: script '../scripts/pt_max.tcl'
+        stopped at line 5 due to error. (CMD-081)
+Extended error info:
+wrong # args: should be "for start test next command"
+    while executing
+"for the current libraries. Converted code to regular SRAMs."
+    (file "/u/saicha/ECE581-2024/final-prj-ece581-finalprj-group09//ORCA_TOP.design_config.tcl" line 21)
+    invoked from within
+"snps_cci_builtin_source  /u/saicha/ECE581-2024/final-prj-ece581-finalprj-group09//ORCA_TOP.design_config.tcl"
+    invoked from within
+"source $topdir/$top_design.design_config.tcl"
+ -- End Extended Error Info
+pt_shell> 

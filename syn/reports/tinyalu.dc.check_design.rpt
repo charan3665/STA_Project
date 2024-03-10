@@ -1,0 +1,41 @@
+Warning: Design 'tinyalu' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+check_design summary:
+Version:     Q-2019.12-SP3
+Date:        Sun Feb 25 17:14:56 2024
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     21
+    Multiply driven inputs (LINT-6)                                21
+
+Tristate                                                            2
+    A tristate bus has a non tri-state driver (LINT-34)             2
+--------------------------------------------------------------------------------
+
+Warning: In design 'tinyalu', input port 'A[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'A[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'B[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'op[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'op[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'op[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'clk' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', input port 'reset_n' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'tinyalu', three-state bus 'start_mult' has non three-state driver 'U20/Y'. (LINT-34)
+Warning: In design 'tinyalu', three-state bus 'start_single' has non three-state driver 'U19/Y'. (LINT-34)
+1

@@ -253,7 +253,7 @@ set_case_analysis 1 [get_ports test_mode]
 #set_case_analysis x [get_ports pll_bypass]
 set_case_analysis 0 [get_ports occ_bypass]
 set_case_analysis 0 [get_ports occ_reset]
-set_case_analysis 1 [get_ports scan_enable]
+set_case_analysis 0 [get_ports scan_enable]
 
 #create_voltage_area -name PD_RISC_CORE  -coordinate {582.92 10.032 1003.2 190.608}  -guard_band_x 0  -guard_band_y 0  [get_cells I_RISC_CORE]
 create_clock [get_ports pclk]  -name PCI_CLK  -period 7.5  -waveform {0 3.75}
@@ -267,7 +267,7 @@ create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_latency 0.5  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
-create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
+create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 8.0  -waveform {0 1.2}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SYS_2x_CLK]

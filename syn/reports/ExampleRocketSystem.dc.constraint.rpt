@@ -1,0 +1,210 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : ExampleRocketSystem
+Version: Q-2019.12-SP3
+Date   : Sun Feb 25 17:09:08 2024
+****************************************
+
+
+   max_transition
+
+                             Required        Actual
+   Net                      Transition     Transition        Slack
+   -----------------------------------------------------------------
+   tile/core/div/n_T_42[6]      0.11           0.17          -0.05  (VIOLATED)
+       PIN :   tile/core/div/remainder_reg_6_/Q
+                                0.11           0.17          -0.05  (VIOLATED)
+   tile/fpuOpt/dfma/fma_io_b[37]
+                                0.11           0.17          -0.05  (VIOLATED)
+       PIN :   tile/fpuOpt/dfma/in_in2_reg_37_/Q
+                                0.11           0.17          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue/n22
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_5/n22
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_5/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_1/n20
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_1/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_4/n20
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_4/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_6/n20
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_6/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_9/n20
+                                0.17           0.22          -0.05  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_9/U3/Y
+                                0.17           0.22          -0.05  (VIOLATED)
+   debug_1/dmOuter/dmi2tl/n3
+                                0.19           0.21          -0.03  (VIOLATED)
+       PIN :   debug_1/dmOuter/dmi2tl/U3/Y
+                                0.19           0.21          -0.03  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/n435
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U15/A
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U26/A
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U697/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U698/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U700/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U702/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U704/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U706/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U672/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U673/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   sbus/coupler_to_port_named_mmio_port_axi4/axi4deint/Queue_4/U35/Y
+                                0.50           0.52          -0.02  (VIOLATED)
+   bootrom/n987                 0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U663/A2
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U1164/A1
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U190/A1
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U273/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U313/A2
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U425/A4
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U477/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U572/A2
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U660/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U746/A1
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U817/A1
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U855/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U890/A
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U930/A2
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U1069/A4
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U1192/A2
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U1314/A3
+                                0.50           0.52          -0.02  (VIOLATED)
+       PIN :   bootrom/U210/Y
+                                0.50           0.52          -0.02  (VIOLATED)
+   tile/core/div/n5666          0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U20/A
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U23/A2
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U282/A1
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U1182/A1
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U1476/S0
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U1711/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U1712/A2
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U1928/A1
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U3426/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5194/A2
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5203/A2
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5204/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5205/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5206/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5207/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U5208/A3
+                                0.50           0.51          -0.01  (VIOLATED)
+       PIN :   tile/core/div/U505/Y
+                                0.50           0.51          -0.01  (VIOLATED)
+   tile/fpuOpt/ifpu/n_T_404[24]
+                                0.11           0.12          -0.01  (VIOLATED)
+       PIN :   tile/fpuOpt/ifpu/inPipe_bits_in1_reg_24_/Q
+                                0.11           0.12          -0.01  (VIOLATED)
+   tile/core/div/n366           0.18           0.19          -0.01  (VIOLATED)
+       PIN :   tile/core/div/divisor_reg_12_/QN
+                                0.18           0.19          -0.01  (VIOLATED)
+   tile/core/n8498              0.50           0.50           0.00  (VIOLATED: increase significant digits)
+   tile/ptw/n174                0.20           0.20           0.00  (VIOLATED: increase significant digits)
+   fbus/coupler_from_port_named_slave_port_axi4/axi4frag/Queue/n12
+                                0.13           0.13           0.00  (VIOLATED: increase significant digits)
+   tile/core/div/n367           0.18           0.19           0.00  (VIOLATED: increase significant digits)
+   tile/fpuOpt/fpiu/in_singleOut
+                                0.16           0.16           0.00  (VIOLATED: increase significant digits)
+   fbus/coupler_from_port_named_slave_port_axi4/buffer/Queue/n_T_opcode__T_18_addr
+                                0.16           0.16           0.00  (VIOLATED: increase significant digits)
+
+   -----------------------------------------------------------------
+   Total                      20                 -0.49  
+
+   max_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   tile/ptw/arb/n6             16.00          28.99         -12.99  (VIOLATED)
+   debug_1/dmOuter/dmi2tl/n3
+                               32.00          37.10          -5.10  (VIOLATED)
+   debug_1/dmOuter/dmiXbar/n16
+                               32.00          36.70          -4.70  (VIOLATED)
+   tile/core/div/n5666          8.00          11.82          -3.82  (VIOLATED)
+   tile/core/div/n_T_42[6]      8.00          11.07          -3.07  (VIOLATED)
+   tile/fpuOpt/dfma/fma_io_b[37]
+                                8.00          10.85          -2.85  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue/n22
+                                8.00          10.12          -2.12  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_1/n20
+                                8.00          10.12          -2.12  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_4/n20
+                                8.00          10.12          -2.12  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_5/n22
+                                8.00          10.12          -2.12  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_6/n20
+                                8.00          10.12          -2.12  (VIOLATED)
+   sbus/coupler_to_port_named_mmio_port_axi4/axi4yank/Queue_9/n20
+                                8.00          10.12          -2.12  (VIOLATED)
+   bh/TLBroadcastTracker_1/o_data/n81
+                                8.00          10.07          -2.07  (VIOLATED)
+   cbus/wrapped_error_device/error/a/n3
+                                8.00           9.56          -1.56  (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      14                -48.87  
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   ExampleRocketSystem          0.00       15396219904.00 -15396219904.00
+                                                                    (VIOLATED)
+
+
+1

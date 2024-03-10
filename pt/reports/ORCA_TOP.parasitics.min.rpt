@@ -1,0 +1,26 @@
+****************************************
+Report : annotated_parasitics
+	-check
+	-internal_nets
+	-boundary_nets
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Mon Mar  4 09:40:30 2024
+****************************************
+
+                    |         |         |         |   RC    | Coupled |   Not   |
+Net Type            |  Total  | Lumped  |  RC pi  | network | network |Annotated|
+--------------------+---------+---------+---------+---------+---------+---------+
+Internal nets       |         |         |         |         |         |         |
+  - Pin to pin nets |   48598 |       0 |       0 |       0 |       0 |   48598 |
+  - Driverless nets |    1179 |       0 |       0 |       0 |       0 |    1179 |
+  - Loadless nets   |      16 |       0 |       0 |       0 |       0 |      16 |
+--------------------+---------+---------+---------+---------+---------+---------+
+Boundary/port nets  |         |         |         |         |         |         |
+  - Pin to pin nets |     173 |       0 |       0 |       0 |       0 |     173 |
+  - Driverless nets |       0 |       0 |       0 |       0 |       0 |       0 |
+  - Loadless nets   |      14 |       0 |       0 |       0 |       0 |      14 |
+--------------------+---------+---------+---------+---------+---------+---------+
+                    |   49980 |       0 |       0 |       0 |       0 |   49980 |
+
+1

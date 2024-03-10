@@ -5,6 +5,7 @@ set topdir [lindex [ regexp -inline "(.*)pt" [pwd] ] 1 ]
 source $topdir/$top_design.design_config.tcl
 
 set corners $slow_corner
+set $slow_metal "Cmax.tlup_-40"
 
 source -echo -verbose $topdir/pt/scripts/pt-get-timlibs.tcl
 

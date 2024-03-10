@@ -264,7 +264,7 @@ create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_latency 0.5  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
-create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
+create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 8.0  -waveform {0 1.2}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SYS_2x_CLK]
@@ -278,7 +278,7 @@ set_clock_transition -min -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -min -rise 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SYS_CLK]
-create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 4.1 -waveform {0 2.05}
 set_clock_uncertainty -setup 0.1  [get_clocks SDRAM_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SDRAM_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SDRAM_CLK]

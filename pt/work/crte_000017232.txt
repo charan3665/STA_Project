@@ -1,0 +1,539 @@
+CRTE_SNAPSHOT_START
+
+SECTION_CRTE_VERSION
+3.0
+
+SECTION_PID
+17232
+
+SECTION_POLLING_INTERVAL
+5
+
+SECTION_DATE_TIME
+Sun Mar 03 18:55:03 PST 2024 (1709520903)
+
+SECTION_OS_VERSION
+osname: Linux
+hostname: auto.ece.pdx.edu
+arch: x86_64
+release_version: 3.10.0-1160.105.1.el7.x86_64
+
+SECTION_IPC_INFO
+
+------ Message Queues --------
+key        msqid      owner      perms      used-bytes   messages    
+
+------ Shared Memory Segments --------
+key        shmid      owner      perms      bytes      nattch     status      
+0x00000000 24903680   gnapika    600        524288     2          dest         
+0x00000000 23789569   bhavanap   600        524288     2          dest         
+0x00000000 1015810    lrekapal   600        393216     2          dest         
+0x00000000 21037060   deepakg    600        524288     2          dest         
+0x00000000 23756805   reethika   600        393216     2          dest         
+0x00000000 22118408   gagana     666        536        1          dest         
+0x00000000 1015819    lrekapal   600        524288     2          dest         
+0x00000000 1015820    lrekapal   600        393216     2          dest         
+0x00000000 23887885   sreeman    600        393216     2          dest         
+0x00000000 1048590    lrekapal   600        524288     2        SECTION_ULIMIT
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 490763
+max locked memory       (kbytes, -l) 64
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 4096
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 16384
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 4096
+virtual memory          (kbytes, -v) 67108864
+file locks                      (-x) unlimited
+
+SECTION_SYSCONF
+_SC_THREAD_SAFE_FUNCTIONS= 200809
+_SC_CLK_TCK= 100
+_SC_OPEN_MAX= 4096
+_SC_PAGE_SIZE= 4096
+_SC_ARG_MAX= 4194304
+_SC_CHILD_MAX= 4096
+_SC_LINE_MAX= 2048
+
+SECTION_FULL_COMMAND
+/pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/syn/bin/pt_shell_exec -r /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06
+
+SECTION_CPUINFO
+total_core: 32
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+model_name:  Intel Xeon E312xx (Sandy Bridge, IBRS update)
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx rdtscp lm constant_tsc rep_good nopl xtopology eagerfpu pni pclmulqdq ssse3 cx16 sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx hypervisor lahf_lm rsb_ctxsw ibrs ibpb xsaveopt arat spec_ctrl
+cpu_family: 6
+core_frequency_mhz: 2600
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 16384
+ht: 0
+
+SECTION_OS_RELEASE_VERSION
+CentOS Linux release 7.9.2009 (Core)
+
+
+SECTION_SYS/VM
+/proc/sys/vm/admin_reserve_kbytes:8192
+/proc/sys/vm/block_dump:0
+/proc/sys/vm/dirty_background_bytes:0
+/proc/sys/vm/dirty_background_ratio:10
+/proc/sys/vm/dirty_bytes:0
+/proc/sys/vm/dirty_expire_centisecs:3000
+/proc/sys/vm/dirty_ratio:30
+/proc/sys/vm/dirty_writeback_centisecs:500
+/proc/sys/vm/drop_caches:0
+/proc/sys/vm/extfrag_threshold:500
+/proc/sys/vm/hugepages_treat_as_movable:0
+/proc/sys/vm/hugetlb_shm_group:0
+/proc/sys/vm/laptop_mode:0
+/proc/sys/vm/legacy_va_layout:0
+/proc/sys/vm/lowmem_reserve_ratio:256	256	32
+/proc/sys/vm/max_map_count:65530
+/proc/sys/vm/memory_failure_early_kill:0
+/proc/sys/vm/memory_failure_recovery:1
+/proc/sys/vm/min_free_kbytes:67584
+/proc/sys/vm/min_slab_ratio:5
+/proc/sys/vm/min_unmapped_ratio:1
+/proc/sys/vm/mmap_min_addr:4096
+/proc/sys/vm/nr_hugepages:0
+/proc/sys/vm/nr_hugepages_mempolicy:0
+/proc/sys/vm/nr_overcommit_hugepages:0
+/proc/sys/vm/nr_pdflush_threads:0
+/proc/sys/vm/numa_zonelist_order:default
+/proc/sys/vm/oom_dump_tasks:1
+/proc/sys/vm/oom_kill_allocating_task:0
+/proc/sys/vm/overcommit_kbytes:0
+/proc/sys/vm/overcommit_memory:0
+/proc/sys/vm/overcommit_ratio:50
+/proc/sys/vm/page-cluster:3
+/proc/sys/vm/panic_on_oom:0
+/proc/sys/vm/percpu_pagelist_fraction:0
+/proc/sys/vm/stat_interval:1
+/proc/sys/vm/swappiness:30
+/proc/sys/vm/user_reserve_kbytes:131072
+/proc/sys/vm/vfs_cache_pressure:100
+/proc/sys/vm/zone_reclaim_mode:0
+
+
+SECTION_SWAP
+Error: Could not collect the data.
+
+CRTE_SNAPSHOT_END
+
+CRTE_PERIODIC_START 1 1709520903439
+
+SECTION_MPSTAT
+total_core: 32
+
+CPU     %user   %kernel %wait   %idle   
+all   4.078369 1.755106 0.067185 94.099342
+0     4.498772 1.970950 0.047088 93.483185
+1     8.344051 3.055917 0.088441 88.511589
+2     6.871660 2.652554 0.083198 90.392586
+3     5.831948 2.374347 0.077689 91.716019
+4     5.209682 2.083695 0.073540 92.633080
+5     4.934839 1.951183 0.069807 93.044174
+6     4.638999 1.851044 0.068734 93.441223
+7     4.554529 1.823268 0.064834 93.557373
+8     4.224355 1.843517 0.063770 93.868355
+9     4.041920 1.748505 0.063585 94.145996
+10     4.013868 1.675816 0.067507 94.242813
+11     3.878003 1.710121 0.063156 94.348724
+12     3.896459 1.669997 0.062437 94.371101
+13     3.740781 1.712956 0.065618 94.480644
+14     3.662962 1.598899 0.062309 94.675827
+15     3.717598 1.624037 0.064222 94.594139
+16     3.351515 1.511548 0.060036 95.076904
+17     3.543847 1.512255 0.065065 94.878830
+18     3.229843 1.470922 0.060681 95.238556
+19     4.266016 2.605853 0.100450 93.027687
+20     3.450183 1.528235 0.064180 94.957405
+21     3.618937 1.539572 0.060988 94.780510
+22     3.220941 1.476059 0.064154 95.238838
+23     3.419425 1.483813 0.060213 95.036545
+24     3.347944 1.488341 0.061701 95.102013
+25     3.314185 1.472439 0.060587 95.152786
+26     3.240915 1.435480 0.086962 95.236649
+27     3.299242 1.410218 0.064051 95.226486
+28     3.291674 1.420508 0.064059 95.223755
+29     3.222172 1.436716 0.060608 95.280502
+30     3.259298 1.468432 0.061672 95.210594
+31     3.423823 1.579587 0.069021 94.927567
+
+SECTION_PID_STATUS
+name: pt_shell_exec
+state: 2
+vmsize: 1326820
+vmrss: 637284
+vmdata: 705548
+vmstk: 180
+vmexe: 162596
+vmlib: 183076
+threads: 16
+
+SECTION_PROCESS_CPU_UTIL
+pid: 17232
+cpu_total_time: 1845253050
+cpu_used_time: 9858
+cpu_p: 
+
+SECTION_SYSTEM_CPU_UTIL
+sys_cpu_p: 
+
+SECTION_MEMINFO
+memtotal: 125666368
+memfree: 56068396
+cached: 27068088
+swapcached: 0
+active: 54187628
+swaptotal: 0
+swapfree: 0
+
+SECTION_SMAPS
+shared_kb: 63940
+private_kb: 573392
+
+SECTION_DF
+Filesystem  Size  Used Avail Use%
+filesystem        49G  12G  34G    26
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          3276800  306579 2970221   4294966428
+
+SECTION_CWD
+Filesystem  Size  Used Avail Use%
+filesystem        10445G  168G  10276G    2
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          80530778  3628223 76902555   100
+
+SECTION_SWAP_RATE
+Error: Could not collect the data.
+
+SECTION_FD_SIZE
+files: 35
+total_size: 81746432
+
+SECTION_NET_INTERFACE
+total_eth_avbl: 1
+
+name net_rx_err net_rx_drp net_tx_err net_tx_drp 
+  eth0:         0        13        0        0
+
+SECTION_NFSSTAT
+readlink: 0
+write: 8
+getattr: 20
+retrans: 0
+raw_data: 
+net 0 0 0 0
+rpc 19035022 5 19036951
+proc4 60 0 520952 1628925 82950 579037 0 1322637 4035 1756221 982247 6683 0 0 0 182348 60 181400 2847421 3906766 1637864 1335 276770 84911 8411 1081 11134 5348 1145223 4206 201158 12031 1513001 128 128 0 0 0 0 36 36 35 275 0 36 0 0 0 0 0 2 130312 0 0 35 0 0 0 0 0 0
+
+
+SECTION_THREAD_CPU_UTIL
+17232 : 17232 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944320 73125 65517 0 0 1589 107 286 76 20 0 16 0 57915667 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140729428287280 140058333190709 0 0 4096 1132523263 18446744072118966358 0 0 17 23 0 0 6 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17239 : 17239 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 3 65517 0 0 0 0 286 76 20 0 16 0 57915870 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058074558704 140058266839875 0 8192 4096 1132523263 18446744072120378869 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17240 : 17240 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 1 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058066166432 140058333191650 0 8192 4096 1132523263 18446744072118966358 0 0 -1 26 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17241 : 17241 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 1 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058057772096 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17242 : 17242 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058044554304 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17243 : 17243 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058031336512 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17244 : 17244 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058018118720 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 5 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17245 : 17245 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140058004900928 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17246 : 17246 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057991683136 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 21 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17247 : 17247 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057978465344 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 21 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17248 : 17248 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 0 65517 0 0 0 0 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057965247552 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17249 : 17249 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 20319 65517 0 0 679 33 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057952029760 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 17 0 0 2 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17250 : 17250 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 26775 65517 0 0 905 49 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057938811968 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 0 0 0 10 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17253 : 17253 (pt_shell_exec) R 17220 17220 16399 34826 17220 4202560 52719 65517 0 0 331 36 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057925580312 140058333202269 0 9216 4096 1132523263 0 0 0 -1 5 0 0 3 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17256 : 17256 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 8885 65517 0 0 327 13 286 76 20 0 16 0 57915871 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057912376384 140058333190709 0 8192 4096 1132523263 18446744072118966358 0 0 -1 8 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+17257 : 17257 (pt_shell_exec) S 17220 17220 16399 34826 17220 1077944384 5 65517 0 0 0 0 286 76 20 0 16 0 57915888 1358663680 159321 18446744073709551615 4194304 170689690 140729428297600 140057899160256 140058333204125 0 8192 4096 1132523263 18446744072118568949 0 0 -1 20 0 0 0 0 0 172790784 174534432 239124480 140729428300985 140729428301106 140729428301106 140729428303790 0
+
+CRTE_PERIODIC_END 1 1709520903439

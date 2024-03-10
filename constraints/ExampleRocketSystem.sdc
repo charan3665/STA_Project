@@ -1,4 +1,3 @@
-
 if { [info exists synopsys_program_name ] && ($synopsys_program_name == "icc2_shell") } {
     puts " Creating ICC2 MCMM "
     create_mode func
@@ -16,17 +15,17 @@ if { [info exists synopsys_program_name ] && ($synopsys_program_name == "icc2_sh
     #set_scenario_status  default -active false
     set_scenario_status func_slow -active true -hold true -setup true
 } else {
-    set_operating_condition ss0p75v125c -library saed32lvt_ss0p75v125c
+    #set_operating_condition ss0p75v125c -library saed32lvt_ss0p75v125c
 }
 
 puts " Setting up normal constraints "
 
 create_clock -name "clock" -period 3.5 -waveform {0 1.75} -add clock
-set_clock_latency -source 0.9 [get_clocks clock]
+set_clock_latency 0.9 [get_clocks clock]
 set_clock_transition 0.13 [get_clocks clock]
 set_input_delay 0.0016 [all_inputs] -clock clock
 set_output_delay 0.0016 [all_outputs] -clock clock
-set_driving_cell -lib_cell NBUFFX8_HVT [all_inputs]
+set_driving_cell -lib_cell NBUFFX8_LVT [all_inputs]
 set_load 0.009 [all_outputs]
 set_clock_uncertainty -hold 0.001 [get_clocks clock]
 # clock skew of around 100ps
@@ -37,6 +36,5 @@ group_path -name OUTPUTS -to [ get_ports -filter "direction==out" ]
 
 set_false_path -hold -from [all_inputs ]
 set_false_path -hold -to [all_outputs ]
-
 
 

@@ -1,0 +1,35 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/dmsa.tcl
+Error: 'start_hosts' can only be called in a distributed processing context. (CMCR-012)
+****************************************
+Report : host_usage
+Version: O-2018.06
+Date   : Sat Mar  9 16:41:05 2024
+****************************************
+
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              mo           8                       auto
+
+  Usage limits (cores)
+
+  Options Name     #                                         Effective
+  --------------------------------------------------------------------
+  (local process)  -                                         4
+  my_opts1                                                   -
+  --------------------------------------------------------------------
+  Total                                                      4
+
+Error: unknown command 'create_scenario' (CMD-005)
+Information: script '../scripts/dmsa.tcl'
+        stopped at line 14 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"create_scenario -name func_max -specific_data pt_max.tcl -common_variable {top_design dmsa}"
+ -- End Extended Error Info
+pt_shell> 

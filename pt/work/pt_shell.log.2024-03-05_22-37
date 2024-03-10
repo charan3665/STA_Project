@@ -1,0 +1,17 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/eco_fixing.tcl
+Error: Current design is not defined. (DES-001)
+Error: unknown option '-max_capacitance' (CMD-010)
+Error: Required argument '-type' was not found (CMD-007)
+Information: script '../scripts/eco_fixing.tcl'
+        stopped at line 7 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"fix_eco_drc -max_capacitance -buffer_list {NBUFFX8_HVT}"
+ -- End Extended Error Info
+pt_shell> 

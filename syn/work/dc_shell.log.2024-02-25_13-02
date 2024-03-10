@@ -1,0 +1,1480 @@
+setting auto_restore_mw_cel_lib_setup true
+Initializing gui preferences from file  /u/sravanp/.synopsys_dv_prefs.tcl
+dc_shell> set top_design_fifo1_sram
+Error: can't read "top_design_fifo1_sram": no such variable
+        Use error_info for more info. (CMD-013)
+dc_shell> set top_design fifo1_sram
+fifo1_sram
+dc_shell> source ../scripts/dc.tcl
+set lib_dir /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib
+# Decoder ring for the libraries
+# You will need to follow another example or look in the library directories to understand.
+# lib_types is used for the dc/dct linking variables and ICC2 NDM lcoations.
+# /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_hvt/db_nldm
+# /          $lib_dir                   /lib/ $lib_type /db_nldm
+# link_library, Target_library use the sub_lib_types and corner variables. 
+# For sub_lib_types and corner:
+# Example:
+#     saed32hvt_ss0p75v125c.db
+#     |sub_lib  corner    .db
+# The current flow tries to find all sub_lib and all corners in all the search paths.  Any match will be put in the library list.
+# Wild cards can be used, but be careful.  Multiple matches can occur in ways you don't want.
+# For the target library, the same method is used as the link library except only HVT and RVT lib_types are used.
+# ICC2 NDM choosing also uses the sub_lib_types so that only the required libraries and extras are not loaded.
+# fifo1
+#set top_design fifo1
+set add_ios 1
+1
+set pad_design 1
+1
+set design_size { 580 580  } 
+ 580 580  
+set design_io_border 310
+310
+set dc_floorplanning 1
+1
+set enable_dft 0
+0
+set innovus_enable_manual_macro_placement 0
+0
+set rtl_list [list ../rtl/$top_design.sv ]
+../rtl/fifo1_sram.sv
+set slow_corner "ss0p95v125c_2p25v ss0p95v125c"
+ss0p95v125c_2p25v ss0p95v125c
+set fast_corner "ff0p95vn40c ff1p16vn40c_2p75v ff1p16vn40c"
+ff0p95vn40c ff1p16vn40c_2p75v ff1p16vn40c
+set synth_corners $slow_corner
+ss0p95v125c_2p25v ss0p95v125c
+set synth_corners_target "ss0p95v125c" 
+ss0p95v125c
+#set synth_corners_target "ss0p95v125c" 
+set synth_corners_slow $slow_corner
+ss0p95v125c_2p25v ss0p95v125c
+set synth_corners_fast $fast_corner
+ff0p95vn40c ff1p16vn40c_2p75v ff1p16vn40c
+set slow_metal Cmax_125
+Cmax_125
+set fast_metal Cmax_125
+Cmax_125
+set lib_types "$lib_dir/io_std/db_nldm $lib_dir/sram/db_nldm $lib_dir/pll/db_nldm"
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/db_nldm /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/db_nldm /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/db_nldm
+set ndm_types "$lib_dir/stdcell_rvt/ndm $lib_dir/stdcell_hvt/ndm $lib_dir/sram/ndm $lib_dir/io_std/ndm  $lib_dir/pll/ndm"
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/ndm /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_hvt/ndm /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/ndm /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/ndm  /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/ndm
+set lib_types_target "$lib_dir/stdcell_rvt/db_nldm"
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/db_nldm
+# Get just the main standard cells, srams and IOs
+set sub_lib_type "saed32?vt_ saed32sram_ saed32io_wb_ saed32pll_"
+saed32?vt_ saed32sram_ saed32io_wb_ saed32pll_
+set sub_lib_type_target "saed32rvt_"
+saed32rvt_
+set lef_types [list $lib_dir/stdcell_hvt/lef  $lib_dir/stdcell_rvt/lef $lib_dir/stdcell_lvt/lef $lib_dir/sram/lef/ $lib_dir/io_std/lef $lib_dir/pll/lef ]
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_hvt/lef /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/lef /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_lvt/lef /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/lef/ /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/lef /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/lef
+set sub_lef_type "saed32nm_?vt_*.lef saed32_sram_*.lef saed32io_std_wb saed32_PLL.lef"
+saed32nm_?vt_*.lef saed32_sram_*.lef saed32io_std_wb saed32_PLL.lef
+set mwlib_types [list $lib_dir/stdcell_hvt/milkyway $lib_dir/stdcell_rvt/milkyway $lib_dir/stdcell_lvt/milkyway  $lib_dir/io_std/milkyway $lib_dir/sram/milkyway $lib_dir/pll/milkyway  ]
+/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_hvt/milkyway /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/milkyway /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_lvt/milkyway /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/milkyway /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/milkyway /pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/milkyway
+set sub_mwlib_type "saed32nm_?vt_* SRAM32NM saed32io_wb_* SAED32_PLL_FR*"
+saed32nm_?vt_* SRAM32NM saed32io_wb_* SAED32_PLL_FR*
+#set topdir /u/$env(USER)/PSU_RTL2GDS
+set topdir [ lindex [ regexp -inline "(.*)\(syn\|pt\|apr\)" [pwd] ] 1 ]
+/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/
+set FCL 0
+0
+set split_constraints 0
+0
+Warning: No designs to list. (UID-275)
+== ANALYZE autoread all files ==
+
+Starting ANALYZE autoread mode...
+Warning: Defining design library 'WORK' at directory '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/work/WORK_autoread'. (AUTOREAD-107)
+Information: Adding '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.  (AUTOREAD-100)
+Information: Scanning file { fifo1_sram.sv }. (AUTOREAD-303)
+Compiling source file /u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv
+Presto compilation completed successfully.
+Autoread command completed successfully.
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/db_nldm/saed32io_wb_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/db_nldm/saed32pll_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn/dw_foundation.sldb'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db'
+Loading db file '/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn/gtech.db'
+Loading db file '/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn/standard.sldb'
+  Loading link library 'saed32io_wb_ss0p95v125c_2p25v'
+  Loading link library 'saed32sram_ss0p95v125c'
+  Loading link library 'saed32pll_ss0p95v125c_2p25v'
+  Loading link library 'saed32rvt_ss0p95v125c'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+
+Inferred memory devices in process
+        in routine fifo1_sram line 19 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      wdata_reg      | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (fifo1_sram)
+Elaborated 1 design.
+Current design is now 'fifo1_sram'.
+Information: Building the design 'sync_r2w'. (HDL-193)
+
+Inferred memory devices in process
+        in routine sync_r2w line 145 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    wq2_rptr_reg     | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    wq1_rptr_reg     | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (sync_r2w)
+Information: Building the design 'sync_w2r'. (HDL-193)
+
+Inferred memory devices in process
+        in routine sync_w2r line 156 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    rq2_wptr_reg     | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    rq1_wptr_reg     | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (sync_w2r)
+Information: Building the design 'fifomem' instantiated from design 'fifo1_sram' with
+        the parameters "8,10". (HDL-193)
+Warning:  /u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv:71: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  /u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv:86: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 69 in file
+        '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            71            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 84 in file
+        '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            86            |    auto/auto     |
+===============================================
+Presto compilation completed successfully. (fifomem_DATASIZE8_ADDRSIZE10)
+Information: Building the design 'rptr_empty' instantiated from design 'fifo1_sram' with
+        the parameters "10". (HDL-193)
+
+Inferred memory devices in process
+        in routine rptr_empty_ADDRSIZE10 line 175 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      rbin_reg       | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      rptr_reg       | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+        in routine rptr_empty_ADDRSIZE10 line 186 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     rempty_reg      | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (rptr_empty_ADDRSIZE10)
+Information: Building the design 'wptr_full' instantiated from design 'fifo1_sram' with
+        the parameters "10". (HDL-193)
+
+Inferred memory devices in process
+        in routine wptr_full_ADDRSIZE10 line 203 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      wbin_reg       | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      wptr_reg       | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+        in routine wptr_full_ADDRSIZE10 line 218 in file
+                '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/rtl/fifo1_sram.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      wfull_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (wptr_full_ADDRSIZE10)
+#####################################################
+proc insert_io { port side} {
+  set this_io io_${side}_${port}
+  if {  $side == "t"   } {
+   if { [get_attribute [get_ports $port ] direction ] == "in" } {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/I1025_NS
+   } else {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/D8I1025_NS
+   }
+  }
+  if { $side == "b"  } {
+   if { [get_attribute [get_ports $port ] direction ] == "in" } {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/I1025_NS
+   } else {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/D8I1025_NS
+   }
+  }
+  if {  $side == "r"  } {
+   if { [get_attribute [get_ports $port ] direction ] == "in" } {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/I1025_NS
+   } else {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/D8I1025_NS
+   }
+  }
+  if { $side == "l"  } {
+   if { [get_attribute [get_ports $port ] direction ] == "in" } {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/I1025_NS
+   } else {
+    create_cell $this_io saed32io_wb_ss0p95v125c_2p25v/D8I1025_NS
+   }
+  }
+  set pins [ get_pins -of_obj [ get_net $port ] ]
+  foreach_in i $pins { disconnect_net [get_net $port ] $i }
+  set port_net [get_nets -quiet $port ]
+
+  # If only a port is created, the related net is not created and connected to the port.  Do that here.
+  if { [sizeof_collection $port_net ] == 0 } { 
+      create_net $port 
+      connect_net $port [get_ports $port ]
+  }
+
+  connect_net [get_net $port ]  $this_io/PADIO
+  create_net ${this_io}_net
+  foreach_in i $pins { connect_net ${this_io}_net $i }
+  #DIN is input to IO_PAD
+  #DOUT is output of IO_PAD
+  #EN is the IO_PAD enable to output
+  if { [get_attribute [get_ports $port ] direction ] == "in" } {
+     #connect_net [get_nets  *Logic0* ] ${this_io}/EN 
+     connect_net [get_nets  *Logic1* ] ${this_io}/R_EN 
+     connect_net ${this_io}_net ${this_io}/DOUT
+  } else {
+     connect_net [get_nets  *Logic1* ] $this_io/EN 
+     #connect_net [get_nets  *Logic0* ] $this_io/R_EN 
+     connect_net ${this_io}_net $this_io/DIN
+  }
+}
+####################################################
+Creating cell 'io_l_rdata[7]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[7]' from pin 'fifomem/rdata[7]'.
+Connecting net 'rdata[7]' to pin 'io_l_rdata[7]/PADIO'.
+Creating net 'io_l_rdata[7]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[7]_net' to pin 'fifomem/rdata[7]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[7]/EN'.
+Connecting net 'io_l_rdata[7]_net' to pin 'io_l_rdata[7]/DIN'.
+Creating cell 'io_l_rdata[6]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[6]' from pin 'fifomem/rdata[6]'.
+Connecting net 'rdata[6]' to pin 'io_l_rdata[6]/PADIO'.
+Creating net 'io_l_rdata[6]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[6]_net' to pin 'fifomem/rdata[6]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[6]/EN'.
+Connecting net 'io_l_rdata[6]_net' to pin 'io_l_rdata[6]/DIN'.
+Creating cell 'io_l_rdata[5]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[5]' from pin 'fifomem/rdata[5]'.
+Connecting net 'rdata[5]' to pin 'io_l_rdata[5]/PADIO'.
+Creating net 'io_l_rdata[5]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[5]_net' to pin 'fifomem/rdata[5]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[5]/EN'.
+Connecting net 'io_l_rdata[5]_net' to pin 'io_l_rdata[5]/DIN'.
+Creating cell 'io_l_rdata[4]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[4]' from pin 'fifomem/rdata[4]'.
+Connecting net 'rdata[4]' to pin 'io_l_rdata[4]/PADIO'.
+Creating net 'io_l_rdata[4]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[4]_net' to pin 'fifomem/rdata[4]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[4]/EN'.
+Connecting net 'io_l_rdata[4]_net' to pin 'io_l_rdata[4]/DIN'.
+Creating cell 'io_l_rdata[3]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[3]' from pin 'fifomem/rdata[3]'.
+Connecting net 'rdata[3]' to pin 'io_l_rdata[3]/PADIO'.
+Creating net 'io_l_rdata[3]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[3]_net' to pin 'fifomem/rdata[3]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[3]/EN'.
+Connecting net 'io_l_rdata[3]_net' to pin 'io_l_rdata[3]/DIN'.
+Creating cell 'io_l_rdata[2]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[2]' from pin 'fifomem/rdata[2]'.
+Connecting net 'rdata[2]' to pin 'io_l_rdata[2]/PADIO'.
+Creating net 'io_l_rdata[2]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[2]_net' to pin 'fifomem/rdata[2]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[2]/EN'.
+Connecting net 'io_l_rdata[2]_net' to pin 'io_l_rdata[2]/DIN'.
+Creating cell 'io_l_rdata[1]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[1]' from pin 'fifomem/rdata[1]'.
+Connecting net 'rdata[1]' to pin 'io_l_rdata[1]/PADIO'.
+Creating net 'io_l_rdata[1]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[1]_net' to pin 'fifomem/rdata[1]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[1]/EN'.
+Connecting net 'io_l_rdata[1]_net' to pin 'io_l_rdata[1]/DIN'.
+Creating cell 'io_l_rdata[0]' in design 'fifo1_sram'.
+Disconnecting net 'rdata[0]' from pin 'fifomem/rdata[0]'.
+Connecting net 'rdata[0]' to pin 'io_l_rdata[0]/PADIO'.
+Creating net 'io_l_rdata[0]_net' in design 'fifo1_sram'.
+Connecting net 'io_l_rdata[0]_net' to pin 'fifomem/rdata[0]'.
+Connecting net '*Logic1*' to pin 'io_l_rdata[0]/EN'.
+Connecting net 'io_l_rdata[0]_net' to pin 'io_l_rdata[0]/DIN'.
+Creating cell 'io_r_wdata_in[7]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[7]' from pin 'wdata_reg[7]/next_state'.
+Connecting net 'wdata_in[7]' to pin 'io_r_wdata_in[7]/PADIO'.
+Creating net 'io_r_wdata_in[7]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[7]_net' to pin 'wdata_reg[7]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[7]/R_EN'.
+Connecting net 'io_r_wdata_in[7]_net' to pin 'io_r_wdata_in[7]/DOUT'.
+Creating cell 'io_r_wdata_in[6]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[6]' from pin 'wdata_reg[6]/next_state'.
+Connecting net 'wdata_in[6]' to pin 'io_r_wdata_in[6]/PADIO'.
+Creating net 'io_r_wdata_in[6]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[6]_net' to pin 'wdata_reg[6]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[6]/R_EN'.
+Connecting net 'io_r_wdata_in[6]_net' to pin 'io_r_wdata_in[6]/DOUT'.
+Creating cell 'io_r_wdata_in[5]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[5]' from pin 'wdata_reg[5]/next_state'.
+Connecting net 'wdata_in[5]' to pin 'io_r_wdata_in[5]/PADIO'.
+Creating net 'io_r_wdata_in[5]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[5]_net' to pin 'wdata_reg[5]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[5]/R_EN'.
+Connecting net 'io_r_wdata_in[5]_net' to pin 'io_r_wdata_in[5]/DOUT'.
+Creating cell 'io_r_wdata_in[4]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[4]' from pin 'wdata_reg[4]/next_state'.
+Connecting net 'wdata_in[4]' to pin 'io_r_wdata_in[4]/PADIO'.
+Creating net 'io_r_wdata_in[4]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[4]_net' to pin 'wdata_reg[4]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[4]/R_EN'.
+Connecting net 'io_r_wdata_in[4]_net' to pin 'io_r_wdata_in[4]/DOUT'.
+Creating cell 'io_r_wdata_in[3]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[3]' from pin 'wdata_reg[3]/next_state'.
+Connecting net 'wdata_in[3]' to pin 'io_r_wdata_in[3]/PADIO'.
+Creating net 'io_r_wdata_in[3]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[3]_net' to pin 'wdata_reg[3]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[3]/R_EN'.
+Connecting net 'io_r_wdata_in[3]_net' to pin 'io_r_wdata_in[3]/DOUT'.
+Creating cell 'io_r_wdata_in[2]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[2]' from pin 'wdata_reg[2]/next_state'.
+Connecting net 'wdata_in[2]' to pin 'io_r_wdata_in[2]/PADIO'.
+Creating net 'io_r_wdata_in[2]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[2]_net' to pin 'wdata_reg[2]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[2]/R_EN'.
+Connecting net 'io_r_wdata_in[2]_net' to pin 'io_r_wdata_in[2]/DOUT'.
+Creating cell 'io_r_wdata_in[1]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[1]' from pin 'wdata_reg[1]/next_state'.
+Connecting net 'wdata_in[1]' to pin 'io_r_wdata_in[1]/PADIO'.
+Creating net 'io_r_wdata_in[1]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[1]_net' to pin 'wdata_reg[1]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[1]/R_EN'.
+Connecting net 'io_r_wdata_in[1]_net' to pin 'io_r_wdata_in[1]/DOUT'.
+Creating cell 'io_r_wdata_in[0]' in design 'fifo1_sram'.
+Disconnecting net 'wdata_in[0]' from pin 'wdata_reg[0]/next_state'.
+Connecting net 'wdata_in[0]' to pin 'io_r_wdata_in[0]/PADIO'.
+Creating net 'io_r_wdata_in[0]_net' in design 'fifo1_sram'.
+Connecting net 'io_r_wdata_in[0]_net' to pin 'wdata_reg[0]/next_state'.
+Connecting net '*Logic1*' to pin 'io_r_wdata_in[0]/R_EN'.
+Connecting net 'io_r_wdata_in[0]_net' to pin 'io_r_wdata_in[0]/DOUT'.
+Creating cell 'io_t_rempty' in design 'fifo1_sram'.
+Disconnecting net 'rempty' from pin 'rptr_empty/rempty'.
+Connecting net 'rempty' to pin 'io_t_rempty/PADIO'.
+Creating net 'io_t_rempty_net' in design 'fifo1_sram'.
+Connecting net 'io_t_rempty_net' to pin 'rptr_empty/rempty'.
+Connecting net '*Logic1*' to pin 'io_t_rempty/EN'.
+Connecting net 'io_t_rempty_net' to pin 'io_t_rempty/DIN'.
+Creating cell 'io_t_wfull' in design 'fifo1_sram'.
+Disconnecting net 'wfull' from pin 'fifomem/wfull'.
+Disconnecting net 'wfull' from pin 'wptr_full/wfull'.
+Connecting net 'wfull' to pin 'io_t_wfull/PADIO'.
+Creating net 'io_t_wfull_net' in design 'fifo1_sram'.
+Connecting net 'io_t_wfull_net' to pin 'fifomem/wfull'.
+Connecting net 'io_t_wfull_net' to pin 'wptr_full/wfull'.
+Connecting net '*Logic1*' to pin 'io_t_wfull/EN'.
+Connecting net 'io_t_wfull_net' to pin 'io_t_wfull/DIN'.
+Creating cell 'io_b_rrst_n' in design 'fifo1_sram'.
+Disconnecting net 'rrst_n' from pin 'rptr_empty/rrst_n'.
+Disconnecting net 'rrst_n' from pin 'sync_w2r/rrst_n'.
+Connecting net 'rrst_n' to pin 'io_b_rrst_n/PADIO'.
+Creating net 'io_b_rrst_n_net' in design 'fifo1_sram'.
+Connecting net 'io_b_rrst_n_net' to pin 'rptr_empty/rrst_n'.
+Connecting net 'io_b_rrst_n_net' to pin 'sync_w2r/rrst_n'.
+Connecting net '*Logic1*' to pin 'io_b_rrst_n/R_EN'.
+Connecting net 'io_b_rrst_n_net' to pin 'io_b_rrst_n/DOUT'.
+Creating cell 'io_b_rclk' in design 'fifo1_sram'.
+Disconnecting net 'rclk' from pin 'rptr_empty/rclk'.
+Disconnecting net 'rclk' from pin 'fifomem/rclk'.
+Disconnecting net 'rclk' from pin 'sync_w2r/rclk'.
+Connecting net 'rclk' to pin 'io_b_rclk/PADIO'.
+Creating net 'io_b_rclk_net' in design 'fifo1_sram'.
+Connecting net 'io_b_rclk_net' to pin 'rptr_empty/rclk'.
+Connecting net 'io_b_rclk_net' to pin 'fifomem/rclk'.
+Connecting net 'io_b_rclk_net' to pin 'sync_w2r/rclk'.
+Connecting net '*Logic1*' to pin 'io_b_rclk/R_EN'.
+Connecting net 'io_b_rclk_net' to pin 'io_b_rclk/DOUT'.
+Creating cell 'io_b_rinc' in design 'fifo1_sram'.
+Disconnecting net 'rinc' from pin 'rptr_empty/rinc'.
+Connecting net 'rinc' to pin 'io_b_rinc/PADIO'.
+Creating net 'io_b_rinc_net' in design 'fifo1_sram'.
+Connecting net 'io_b_rinc_net' to pin 'rptr_empty/rinc'.
+Connecting net '*Logic1*' to pin 'io_b_rinc/R_EN'.
+Connecting net 'io_b_rinc_net' to pin 'io_b_rinc/DOUT'.
+Creating cell 'io_b_wrst_n' in design 'fifo1_sram'.
+Disconnecting net 'wrst_n' from pin 'wptr_full/wrst_n'.
+Disconnecting net 'wrst_n' from pin 'sync_r2w/wrst_n'.
+Disconnecting net 'wrst_n' from pin 'I_0/A'.
+Connecting net 'wrst_n' to pin 'io_b_wrst_n/PADIO'.
+Creating net 'io_b_wrst_n_net' in design 'fifo1_sram'.
+Connecting net 'io_b_wrst_n_net' to pin 'wptr_full/wrst_n'.
+Connecting net 'io_b_wrst_n_net' to pin 'sync_r2w/wrst_n'.
+Connecting net 'io_b_wrst_n_net' to pin 'I_0/A'.
+Connecting net '*Logic1*' to pin 'io_b_wrst_n/R_EN'.
+Connecting net 'io_b_wrst_n_net' to pin 'io_b_wrst_n/DOUT'.
+Creating cell 'io_b_wclk2x' in design 'fifo1_sram'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[0]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[1]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[2]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[3]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[4]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[5]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[6]/clocked_on'.
+Disconnecting net 'wclk2x' from pin 'wdata_reg[7]/clocked_on'.
+Connecting net 'wclk2x' to pin 'io_b_wclk2x/PADIO'.
+Creating net 'io_b_wclk2x_net' in design 'fifo1_sram'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[0]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[1]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[2]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[3]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[4]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[5]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[6]/clocked_on'.
+Connecting net 'io_b_wclk2x_net' to pin 'wdata_reg[7]/clocked_on'.
+Connecting net '*Logic1*' to pin 'io_b_wclk2x/R_EN'.
+Connecting net 'io_b_wclk2x_net' to pin 'io_b_wclk2x/DOUT'.
+Creating cell 'io_b_wclk' in design 'fifo1_sram'.
+Disconnecting net 'wclk' from pin 'wptr_full/wclk'.
+Disconnecting net 'wclk' from pin 'fifomem/wclk'.
+Disconnecting net 'wclk' from pin 'sync_r2w/wclk'.
+Connecting net 'wclk' to pin 'io_b_wclk/PADIO'.
+Creating net 'io_b_wclk_net' in design 'fifo1_sram'.
+Connecting net 'io_b_wclk_net' to pin 'wptr_full/wclk'.
+Connecting net 'io_b_wclk_net' to pin 'fifomem/wclk'.
+Connecting net 'io_b_wclk_net' to pin 'sync_r2w/wclk'.
+Connecting net '*Logic1*' to pin 'io_b_wclk/R_EN'.
+Connecting net 'io_b_wclk_net' to pin 'io_b_wclk/DOUT'.
+Creating cell 'io_b_winc' in design 'fifo1_sram'.
+Disconnecting net 'winc' from pin 'wptr_full/winc'.
+Disconnecting net 'winc' from pin 'fifomem/wclken'.
+Connecting net 'winc' to pin 'io_b_winc/PADIO'.
+Creating net 'io_b_winc_net' in design 'fifo1_sram'.
+Connecting net 'io_b_winc_net' to pin 'wptr_full/winc'.
+Connecting net 'io_b_winc_net' to pin 'fifomem/wclken'.
+Connecting net '*Logic1*' to pin 'io_b_winc/R_EN'.
+Connecting net 'io_b_winc_net' to pin 'io_b_winc/DOUT'.
+Warning: The specified replacement character (_) is conflicting with the specified allowed or restricted character.   (UCN-4)
+if { [info exists synopsys_program_name ] && ($synopsys_program_name == "icc2_shell") } {
+    puts " Creating ICC2 MCMM "
+    create_mode func
+    create_corner slow
+    create_scenario -mode func -corner slow -name func_slow
+    current_scenario func_slow
+    set_operating_conditions ss0p75v125c
+    read_parasitic_tech -tlup $tlu_dir/saed32nm_1p9m_Cmax.tluplus -layermap $tlu_dir/saed32nm_tf_itf_tluplus.map -name Cmax
+    read_parasitic_tech -tlup $tlu_dir/saed32nm_1p9m_Cmin.tluplus -layermap $tlu_dir/saed32nm_tf_itf_tluplus.map -name Cmin
+    set_parasitic_parameters -early_spec Cmax -early_temperature 125
+    set_parasitic_parameters -late_spec Cmax -late_temperature 125
+    #set_parasitic_parameters -early_spec 1p9m_Cmax -early_temperature 125 -corner default
+    #set_parasitic_parameters -late_spec 1p9m_Cmax -late_temperature 125 -corner default
+
+    #set_scenario_status  default -active false
+    set_scenario_status func_slow -active true -hold true -setup true
+}
+set wclk_period 2.0
+2.0
+set rclk_period 2.0
+2.0
+set wclk2x_period [ expr $wclk_period / 2 ]
+1.0
+create_clock -name "wclk" -period $wclk_period  wclk
+1
+create_clock -name "rclk" -period $rclk_period rclk
+1
+#Add the new clock.  Make it 1/2 the wclk period since it is called wclk2x
+create_clock -name "wclk2x" -period $wclk2x_period wclk2x
+1
+set_false_path -from [get_clocks wclk ] -to [get_clocks rclk]
+1
+set_false_path -from [get_clocks rclk ] -to [ get_clocks wclk]
+1
+# Add input/output delays in relation to related clocks
+# Can tell the related clock by doing report_timing -group INPUTS  or -group OUTPUTS after using group_path
+# External delay should be some percentage of clock period.
+# Tune/relax if violating; most concerned about internal paths.
+# I like set_driving_cell to a std cell from the library.  set_drive works to.
+# set_load
+#group_path -name INTERNAL -from [all_clocks] -to [all_clocks ]
+group_path -name INPUTS -from [ get_ports -filter "direction==in&&full_name!~*clk*" ]
+1
+group_path -name OUTPUTS -to [ get_ports -filter "direction==out" ]
+1
+Current design is 'fifo1_sram'.
+Information: Performing power optimization. (PWR-850)
+Analyzing: "/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db"
+Library analysis succeeded.
+Information: Choosing a test methodology will restrict the optimization of sequential cells. (UIO-12)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | Q-2019.12-DWBB_201912.3 |     *     |
+| Licensed DW Building Blocks        | Q-2019.12-DWBB_201912.3 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 65 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'fifo1_sram'
+
+Loaded alib file './alib-52/saed32rvt_ss0p95v125c.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'fifomem_DATASIZE8_ADDRSIZE10'
+  Processing 'fifo1_sram'
+  Processing 'wptr_full_ADDRSIZE10'
+Information: Added key list 'DesignWare' to design 'wptr_full_ADDRSIZE10'. (DDB-72)
+Information: In design 'wptr_full_ADDRSIZE10', the register 'wptr_reg_10_' is removed because it is merged to 'wbin_reg_10_'. (OPT-1215)
+ Implement Synthetic for 'wptr_full_ADDRSIZE10'.
+  Processing 'rptr_empty_ADDRSIZE10'
+Information: Added key list 'DesignWare' to design 'rptr_empty_ADDRSIZE10'. (DDB-72)
+Information: In design 'rptr_empty_ADDRSIZE10', the register 'rptr_reg_10_' is removed because it is merged to 'rbin_reg_10_'. (OPT-1215)
+ Implement Synthetic for 'rptr_empty_ADDRSIZE10'.
+  Processing 'sync_w2r'
+  Processing 'sync_r2w'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Automatic shift-register identification is enabled for scan. Not all registers will be scan-replaced. (OPT-467)
+Information: Complementing port 'rempty' in design 'rptr_empty_ADDRSIZE10'.
+         The new name of the port is 'rempty_BAR'. (OPT-319)
+Information: Complementing port 'wfull' in design 'wptr_full_ADDRSIZE10'.
+         The new name of the port is 'wfull_BAR'. (OPT-319)
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:04:23  370672.3      0.00       0.0     126.4                           1106349184.0000
+    0:04:23  370672.3      0.00       0.0     126.4                           1106349184.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Isolate Ports
+  -----------------------
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:04:23  370664.2      0.00       0.0     142.4                           1107368320.0000
+    0:04:23  370664.2      0.00       0.0     142.4                           1107368320.0000
+    0:04:23  370664.2      0.00       0.0     142.4                           1107368320.0000
+    0:04:23  370664.2      0.00       0.0     142.4                           1107368320.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+    0:04:23  370652.3      0.00       0.0     142.4                           1107257600.0000
+    0:04:23  370652.3      0.00       0.0     142.4                           1107257600.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:04:23  370651.0      0.00       0.0     142.4                           1107231488.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107231488.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107231488.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+
+
+  Beginning Design Rule Fixing  (max_transition)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:04:23  370651.0      0.00       0.0     142.4                           1107076864.0000
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+    0:04:23  370658.6      0.00       0.0       3.9                           1109128448.0000
+    0:04:23  370658.6      0.00       0.0       3.9                           1109128448.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:04:23  370658.6      0.00       0.0       3.9                           1109128448.0000
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+  Global Optimization (Phase 42)
+  Global Optimization (Phase 43)
+  Global Optimization (Phase 44)
+    0:04:23  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:23  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:23  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:23  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+    0:04:24  370658.6      0.00       0.0       3.9                           1107957248.0000
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/db_nldm/saed32io_wb_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/db_nldm/saed32pll_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated black box outputs. (PWR-428)
+Writing verilog file '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/outputs/fifo1_sram.dc.vg'.
+Writing ddc file '../outputs/fifo1_sram.dc.ddc'.
+1
+dc_shell> pwd
+/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/work
+dc_shell> set top_design ORCA_TOP
+ORCA_TOP
+dc_shell> source ../scripts/ORCA_TOP_test_basic.tcl
+Writing verilog file '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/outputs/ORCA_TOP.dct.predft.vg'.
+Writing ddc file '../outputs/ORCA_TOP.dct.predft.ddc'.
+Warning: Can't find port 'prst_n' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find ports matching 'test_si*' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find ports matching 'test_so*' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find port 'scan_enable' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find port 'test_mode' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find port 'scan_enable' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find port 'occ_bypass' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find port 'ate_clk' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-port' must have 1 elements. (CMD-036)
+Warning: Can't find object '*/TE' in design 'fifo1_sram'. (UID-95)
+Discarded clock gating pin specification
+Warning: Can't find objects matching 'I_CLOCKING/occ_int*/clock_controller' in design 'fifo1_sram'. (UID-95)
+Warning: Can't find object 'I_CLOCKING' in design 'fifo1_sram'. (UID-95)
+Warning: Can't find objects matching 'I_CLOCKING/occ_int*' in design 'fifo1_sram'. (UID-95)
+Warning: Can't find objects matching 'occ_int*' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '<reference>' must have 1 elements. (CMD-036)
+Warning: Can't find object 'occ_bypass' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-from' must have 1 elements. (CMD-036)
+Warning: Can't find object 'test_occ_bypass/A1' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-to' must have 1 elements. (CMD-036)
+Warning: Can't find object 'test_mode' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-from' must have 1 elements. (CMD-036)
+Warning: Can't find object 'test_occ_bypass/A2' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-to' must have 1 elements. (CMD-036)
+Creating net 'test_occ_bypass_net' in design 'fifo1_sram'.
+Warning: Can't find object 'test_occ_bypass/Y' in design 'fifo1_sram'. (UID-95)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+Error: Value for list '<reference>' must have 1 elements. (CMD-036)
+Warning: Can't find object 'I_CLOCKING/sys_clk_in_reg/Q' in design 'fifo1_sram'. (UID-95)
+Error: Value for list 'net' must have 1 elements. (CMD-036)
+Error: Value for list '<object_list>' must have 1 elements. (CMD-036)
+Error: Value for list '-from' must have 1 elements. (CMD-036)
+Warning: Can't find object 'I_CLOCKING/dftclkmux/A1' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-to' must have 1 elements. (CMD-036)
+Warning: Can't find object 'test_occ_bypass/Y' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-from' must have 1 elements. (CMD-036)
+Warning: Can't find object 'I_CLOCKING/dftclkmux/S0' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-to' must have 1 elements. (CMD-036)
+Error: Value for list 'net' must have 1 elements. (CMD-036)
+Warning: Can't find object 'I_CLOCKING/dftclkmux/Y' in design 'fifo1_sram'. (UID-95)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+Warning: Can't find object 'ate_clk' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-from' must have 1 elements. (CMD-036)
+Warning: Can't find object 'I_CLOCKING/dftclkmux/A2' in design 'fifo1_sram'. (UID-95)
+Error: Value for list '-to' must have 1 elements. (CMD-036)
+Error: ambiguous command 'get_port' matched 2 commands:
+        (get_port_names, get_ports) (CMD-006)
+In mode: all_dft...
+
+Information: Starting test protocol creation. (TEST-219)
+  ...inferring clock signals...
+Information: Inferred system/test clock port rclk (45.0,55.0). (TEST-260)
+Information: Inferred system/test clock port wclk2x (45.0,55.0). (TEST-260)
+Information: Inferred system/test clock port wclk (45.0,55.0). (TEST-260)
+  ...inferring asynchronous signals...
+Information: Inferred active low asynchronous control port wrst_n. (TEST-261)
+Information: Inferred active low asynchronous control port rrst_n. (TEST-261)
+In mode: all_dft...
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+        ...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+Begin Modeling violations...
+
+Warning: Cell fifomem/genblk1_0__U (SRAM2RW128x8) is unknown (black box) because functionality for output pin O1[0] is bad or incomplete. (TEST-451)
+Information: There are 7 other cells with the same violation. (TEST-171)
+
+Modeling violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 8
+
+-----------------------------------------------------------------
+
+8 MODELING VIOLATIONS
+     8 Cell has unknown model violations (TEST-451)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  0 out of 96 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  74 cells are valid scan cells
+      *  22 cells are non-scan shift-register cells
+
+Information: Test design rule checking completed. (TEST-123)
+  Information: Using test design rule information from previous dft_drc run.
+  Architecting Scan Chains
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : fifo1_sram
+Version: Q-2019.12-SP3
+Date   : Sun Feb 25 13:17:21 2024
+****************************************
+
+Number of chains: 3
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: no_mix
+
+  (l) shows cell scan-out drives a lockup latch
+  (s) shows cell is a scan segment
+  (t) shows cell has a true scan attribute
+  (w) shows cell scan-out drives a wire
+
+
+Scan chain '1' (test_si1 --> test_so1) contains 8 cells:
+
+  wdata_reg_0_                  (wclk2x, 45.0, rising) 
+  wdata_reg_1_                  
+  wdata_reg_2_                  
+  wdata_reg_3_                  
+  wdata_reg_4_                  
+  wdata_reg_5_                  
+  wdata_reg_6_                  
+  wdata_reg_7_                  
+
+  No scan signals
+
+
+Scan chain '2' (test_si2 --> test_so2) contains 44 cells:
+
+  rptr_empty/rbin_reg_0_        (rclk, 45.0, rising) 
+  rptr_empty/rbin_reg_1_        
+  rptr_empty/rbin_reg_2_        
+  rptr_empty/rbin_reg_3_        
+  rptr_empty/rbin_reg_4_        
+  rptr_empty/rbin_reg_5_        
+  rptr_empty/rbin_reg_6_        
+  rptr_empty/rbin_reg_7_        
+  rptr_empty/rbin_reg_8_        
+  rptr_empty/rbin_reg_9_        
+  rptr_empty/rbin_reg_10_       
+  rptr_empty/rempty_reg         
+  rptr_empty/rptr_reg_0_        
+  rptr_empty/rptr_reg_1_        
+  rptr_empty/rptr_reg_2_        
+  rptr_empty/rptr_reg_3_        
+  rptr_empty/rptr_reg_4_        
+  rptr_empty/rptr_reg_5_        
+  rptr_empty/rptr_reg_6_        
+  rptr_empty/rptr_reg_7_        
+  rptr_empty/rptr_reg_8_        
+  rptr_empty/rptr_reg_9_        
+  shift_reg_identified_12 (s)   
+  shift_reg_identified_13 (s)   
+  shift_reg_identified_14 (s)   
+  shift_reg_identified_15 (s)   
+  shift_reg_identified_16 (s)   
+  shift_reg_identified_17 (s)   
+  shift_reg_identified_18 (s)   
+  shift_reg_identified_19 (s)   
+  shift_reg_identified_20 (s)   
+  shift_reg_identified_21 (s)   
+  shift_reg_identified_22 (s)   
+
+  No scan signals
+
+
+Scan chain '3' (test_si3 --> test_so3) contains 44 cells:
+
+  shift_reg_identified_1 (s)    (wclk, 45.0, rising) 
+  shift_reg_identified_2 (s)    
+  shift_reg_identified_3 (s)    
+  shift_reg_identified_4 (s)    
+  shift_reg_identified_5 (s)    
+  shift_reg_identified_6 (s)    
+  shift_reg_identified_7 (s)    
+  shift_reg_identified_8 (s)    
+  shift_reg_identified_9 (s)    
+  shift_reg_identified_10 (s)   
+  shift_reg_identified_11 (s)   
+  wptr_full/wbin_reg_0_         
+  wptr_full/wbin_reg_1_         
+  wptr_full/wbin_reg_2_         
+  wptr_full/wbin_reg_3_         
+  wptr_full/wbin_reg_4_         
+  wptr_full/wbin_reg_5_         
+  wptr_full/wbin_reg_6_         
+  wptr_full/wbin_reg_7_         
+  wptr_full/wbin_reg_8_         
+  wptr_full/wbin_reg_9_         
+  wptr_full/wbin_reg_10_        
+  wptr_full/wfull_reg           
+  wptr_full/wptr_reg_0_         
+  wptr_full/wptr_reg_1_         
+  wptr_full/wptr_reg_2_         
+  wptr_full/wptr_reg_3_         
+  wptr_full/wptr_reg_4_         
+  wptr_full/wptr_reg_5_         
+  wptr_full/wptr_reg_6_         
+  wptr_full/wptr_reg_7_         
+  wptr_full/wptr_reg_8_         
+  wptr_full/wptr_reg_9_         
+
+  No scan signals
+
+
+****************************************
+
+No user-defined segments
+
+
+Number of shift-register segments: 22
+
+
+Shift-register scan segment 'shift_reg_identified_1' (sync_r2w/wq1_rptr_reg_0_/SI --> sync_r2w/wq2_rptr_reg_0_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_0_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_0_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_0_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_2' (sync_r2w/wq1_rptr_reg_1_/SI --> sync_r2w/wq2_rptr_reg_1_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_1_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_1_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_1_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_3' (sync_r2w/wq1_rptr_reg_2_/SI --> sync_r2w/wq2_rptr_reg_2_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_2_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_2_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_2_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_4' (sync_r2w/wq1_rptr_reg_3_/SI --> sync_r2w/wq2_rptr_reg_3_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_3_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_3_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_3_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_5' (sync_r2w/wq1_rptr_reg_4_/SI --> sync_r2w/wq2_rptr_reg_4_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_4_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_4_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_4_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_6' (sync_r2w/wq1_rptr_reg_5_/SI --> sync_r2w/wq2_rptr_reg_5_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_5_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_5_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_5_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_7' (sync_r2w/wq1_rptr_reg_6_/SI --> sync_r2w/wq2_rptr_reg_6_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_6_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_6_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_6_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_8' (sync_r2w/wq1_rptr_reg_7_/SI --> sync_r2w/wq2_rptr_reg_7_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_7_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_7_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_7_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_9' (sync_r2w/wq1_rptr_reg_8_/SI --> sync_r2w/wq2_rptr_reg_8_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_8_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_8_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_8_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_10' (sync_r2w/wq1_rptr_reg_9_/SI --> sync_r2w/wq2_rptr_reg_9_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_9_      (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_9_      
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_9_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_11' (sync_r2w/wq1_rptr_reg_10_/SI --> sync_r2w/wq2_rptr_reg_10_/Q) contains 2 cells:
+
+  sync_r2w/wq1_rptr_reg_10_     (wclk, 45.0, rising) 
+  sync_r2w/wq2_rptr_reg_10_     
+
+  Other access pins:
+    sync_r2w/wq1_rptr_reg_10_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_12' (sync_w2r/rq1_wptr_reg_0_/SI --> sync_w2r/rq2_wptr_reg_0_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_0_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_0_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_0_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_13' (sync_w2r/rq1_wptr_reg_1_/SI --> sync_w2r/rq2_wptr_reg_1_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_1_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_1_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_1_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_14' (sync_w2r/rq1_wptr_reg_2_/SI --> sync_w2r/rq2_wptr_reg_2_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_2_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_2_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_2_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_15' (sync_w2r/rq1_wptr_reg_3_/SI --> sync_w2r/rq2_wptr_reg_3_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_3_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_3_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_3_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_16' (sync_w2r/rq1_wptr_reg_4_/SI --> sync_w2r/rq2_wptr_reg_4_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_4_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_4_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_4_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_17' (sync_w2r/rq1_wptr_reg_5_/SI --> sync_w2r/rq2_wptr_reg_5_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_5_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_5_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_5_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_18' (sync_w2r/rq1_wptr_reg_6_/SI --> sync_w2r/rq2_wptr_reg_6_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_6_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_6_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_6_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_19' (sync_w2r/rq1_wptr_reg_7_/SI --> sync_w2r/rq2_wptr_reg_7_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_7_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_7_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_7_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_20' (sync_w2r/rq1_wptr_reg_8_/SI --> sync_w2r/rq2_wptr_reg_8_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_8_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_8_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_8_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_21' (sync_w2r/rq1_wptr_reg_9_/SI --> sync_w2r/rq2_wptr_reg_9_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_9_      (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_9_      
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_9_/SE (test_scan_enable)
+
+
+Shift-register scan segment 'shift_reg_identified_22' (sync_w2r/rq1_wptr_reg_10_/SI --> sync_w2r/rq2_wptr_reg_10_/Q) contains 2 cells:
+
+  sync_w2r/rq1_wptr_reg_10_     (rclk, 45.0, rising) 
+  sync_w2r/rq2_wptr_reg_10_     
+
+  Other access pins:
+    sync_w2r/rq1_wptr_reg_10_/SE (test_scan_enable)
+
+
+No multibit segments
+
+
+****************************************
+
+No cells have scan true
+
+No cells have scan false
+
+
+-------------------------------------------------------------------------------
+    Tristate net                       Specified           Resolved
+                                       Disabling           Disabling
+-------------------------------------------------------------------------------
+    rdata[0]                           disable_all         disable_all
+    rdata[1]                           disable_all         disable_all
+    rdata[2]                           disable_all         disable_all
+    rdata[3]                           disable_all         disable_all
+    rdata[4]                           disable_all         disable_all
+    rdata[5]                           disable_all         disable_all
+    rdata[6]                           disable_all         disable_all
+    rdata[7]                           disable_all         disable_all
+    rempty                             disable_all         disable_all
+    wfull                              disable_all         disable_all
+
+No bidirectionals.
+
+
+************ Test Point Plan Report ************
+Total number of test points  : 0
+Number of Autofix test points: 0
+Number of Wrapper test points: 0
+Number of test modes         : 0
+Number of test point enables : 0
+Number of data sources       : 0
+Number of data sinks         : 0
+**************************************************
+
+  Information: Using test design rule information from previous dft_drc run.
+  Architecting Scan Chains
+  Disabling Three-States
+  Routing Scan Chains
+  Routing Global Signals
+  Mapping New Logic
+Resetting current test mode
+  Beginning Mapping Optimizations
+  -------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+
+
+  Beginning Phase 1 Design Rule Fixing  (max_transition)  (max_capacitance)
+  ------------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:14:59  371835.9      0.00       0.0     153.8 n24                      
+    0:14:59  371835.9      0.00       0.0     153.8 n24                      
+    0:14:59  371835.9      0.00       0.0     153.8 n24                      
+    0:14:59  371847.1      0.00       0.0     121.6 net1305                  
+    0:14:59  371847.1      0.00       0.0     121.6 net1305                  
+    0:14:59  371847.1      0.00       0.0     121.6 net1305                  
+    0:14:59  371858.2      0.00       0.0      89.4 net1304                  
+    0:14:59  371858.2      0.00       0.0      89.4 net1304                  
+    0:14:59  371858.2      0.00       0.0      89.4 net1304                  
+    0:14:59  371863.5      0.00       0.0      57.2 net1307                  
+    0:14:59  371863.5      0.00       0.0      57.2 net1307                  
+    0:14:59  371863.5      0.00       0.0      57.2 net1307                  
+    0:14:59  371863.5      0.00       0.0      57.2 net1307                  
+    0:14:59  371865.8      0.00       0.0      57.2 net1306                  
+    0:14:59  371868.1      0.00       0.0      57.2 net1305                  
+    0:14:59  371870.3      0.00       0.0      57.2 net1304                  
+    0:14:59  371872.6      0.00       0.0      57.2 net1316                  
+    0:14:59  371874.9      0.00       0.0      57.2 net1315                  
+    0:14:59  371877.2      0.00       0.0      57.2 net1314                  
+    0:14:59  371879.4      0.00       0.0      57.2 net1324                  
+    0:14:59  371881.7      0.00       0.0      57.2 net1323                  
+    0:14:59  371884.0      0.00       0.0      57.2 net1322                  
+
+
+  Beginning Phase 2 Design Rule Fixing  (max_transition)  (max_capacitance)
+  ------------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+
+In mode: Internal_scan...
+  Design has scan chains in this mode
+  Design is scan routed
+  Post-DFT DRC enabled
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  ...checking vector rules...
+  ...checking clock rules...
+  ...checking scan chain rules...
+  ...checking scan compression rules...
+  ...checking X-state rules...
+  ...checking tristate rules...
+  ...extracting scan details...
+
+-----------------------------------------------------------------
+Begin Modeling violations...
+
+Warning: Cell fifomem/genblk1_0__U (SRAM2RW128x8) is unknown (black box) because functionality for output pin O1[0] is bad or incomplete. (TEST-451)
+Information: There are 7 other cells with the same violation. (TEST-171)
+
+Modeling violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 8
+
+-----------------------------------------------------------------
+
+8 MODELING VIOLATIONS
+     8 Cell has unknown model violations (TEST-451)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  0 out of 96 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  74 cells are valid scan cells
+      *  22 cells are non-scan shift-register cells
+
+Information: Test design rule checking completed. (TEST-123)
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Warning: "The variable 'compile_high_effort_area_in_incremental' is supported in DC NXT only. Ignoring this setting." (OPT-1726)
+Information: Choosing a test methodology will restrict the optimization of sequential cells. (UIO-12)
+
+Information: There are 2 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+Loaded alib file './alib-52/saed32rvt_ss0p95v125c.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping  (Incremental)
+  ------------------------
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_ss0p95v125c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:15:02  370715.8      0.00       0.0      57.2                           1112504960.0000
+    0:15:02  370715.8      0.00       0.0      57.2                           1112504960.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Mapping Optimizations  (Ultra High effort)  (Incremental)
+  -------------------------------
+
+  Beginning Incremental Implementation Selection
+  ----------------------------------------------
+    0:15:02  370715.8      0.00       0.0      57.2                           1112504960.0000
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:15:02  370715.8      0.00       0.0      57.2                           1112504960.0000
+    0:15:02  370715.8      0.00       0.0      57.2                           1112504960.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+
+Threshold voltage group cell usage:
+>> saed32cell_svt 100.00%
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+
+
+  Beginning Design Rule Fixing  (max_transition)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:15:02  370698.0      0.00       0.0      57.2                           1110366208.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+    0:15:02  370703.1      0.00       0.0       4.0                           1112385280.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:15:02  371871.3      0.00       0.0       4.0                           1112385280.0000
+    0:15:03  371871.3      0.00       0.0       4.0                           1112385280.0000
+    0:15:03  371860.2      0.00       0.0       4.0                           1112203008.0000
+    0:15:03  371860.2      0.00       0.0       4.0                           1112203008.0000
+    0:15:03  371860.2      0.00       0.0       4.0                           1112203008.0000
+    0:15:03  371860.2      0.00       0.0       4.0                           1112203008.0000
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/io_std/db_nldm/saed32io_wb_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/pll/db_nldm/saed32pll_ss0p95v125c_2p25v.db'
+Loading db file '/pkgs/synopsys/2020/32_28nm/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated black box outputs. (PWR-428)
+Writing test protocol file '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/outputs/ORCA_TOP.dct.scan.dft.stil' for mode 'Internal_scan'...
+Writing verilog file '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/outputs/ORCA_TOP.dct.dft.vg'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+Writing verilog file '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group09/syn/outputs/ORCA_TOP.dct.vg'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+Writing ddc file '../outputs/ORCA_TOP.dct.dft.ddc'.
+Writing ddc file '../outputs/ORCA_TOP.dct.ddc'.
+dc_shell> 

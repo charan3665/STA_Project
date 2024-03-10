@@ -1,0 +1,457 @@
+GNU gdb (GDB) Red Hat Enterprise Linux 7.6.1-120.el7
+Copyright (C) 2013 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
+and "show warranty" for details.
+This GDB was configured as "x86_64-redhat-linux-gnu".
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Attaching to process 17232
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/syn/bin/pt_shell_exec...(no debugging symbols found)...done.
+Reading symbols from /lib64/libXft.so.2...Reading symbols from /lib64/libXft.so.2...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXft.so.2
+Reading symbols from /lib64/libXss.so.1...Reading symbols from /lib64/libXss.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXss.so.1
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebChannel.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebChannel.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebSockets.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebSockets.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebKitWidgets.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebKitWidgets.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebKit.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5WebKit.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libz.so.1...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libz.so.1
+Reading symbols from /lib64/libfontconfig.so.1...Reading symbols from /lib64/libfontconfig.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libfontconfig.so.1
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libtbb.so.2...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libtbb.so.2
+Reading symbols from /lib64/libutil.so.1...Reading symbols from /usr/lib/debug/usr/lib64/libutil-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libutil.so.1
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnffr.so...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnffr.so
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libNPI.so...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libNPI.so
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnffw.so...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnffw.so
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnsys.so...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libnsys.so
+Reading symbols from /lib64/libpthread.so.0...Reading symbols from /usr/lib/debug/usr/lib64/libpthread-2.17.so.debug...done.
+done.
+[New LWP 17257]
+[New LWP 17256]
+[New LWP 17253]
+[New LWP 17250]
+[New LWP 17249]
+[New LWP 17248]
+[New LWP 17247]
+[New LWP 17246]
+[New LWP 17245]
+[New LWP 17244]
+[New LWP 17243]
+[New LWP 17242]
+[New LWP 17241]
+[New LWP 17240]
+[New LWP 17239]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+Loaded symbols for /lib64/libpthread.so.0
+Reading symbols from /lib64/libncurses.so.5...Reading symbols from /lib64/libncurses.so.5...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libncurses.so.5
+Reading symbols from /lib64/librt.so.1...Reading symbols from /usr/lib/debug/usr/lib64/librt-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/librt.so.1
+Reading symbols from /lib64/libuuid.so.1...Reading symbols from /lib64/libuuid.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libuuid.so.1
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Widgets.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Widgets.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Svg.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Svg.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Gui.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Gui.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5X11Extras.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5X11Extras.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5PrintSupport.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5PrintSupport.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Network.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Network.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Xml.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Xml.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Core.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Core.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Sql.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Sql.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libX11.so.6...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libX11.so.6
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libxcb.so.1...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libxcb.so.1
+Reading symbols from /lib64/libdl.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libdl-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libdl.so.2
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libstdc++.so.6...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libstdc++.so.6
+Reading symbols from /lib64/libm.so.6...Reading symbols from /usr/lib/debug/usr/lib64/libm-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libm.so.6
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libgcc_s.so.1...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libgcc_s.so.1
+Reading symbols from /lib64/libc.so.6...Reading symbols from /usr/lib/debug/usr/lib64/libc-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libc.so.6
+Reading symbols from /lib64/ld-linux-x86-64.so.2...Reading symbols from /usr/lib/debug/usr/lib64/ld-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/ld-linux-x86-64.so.2
+Reading symbols from /lib64/libfreetype.so.6...Reading symbols from /lib64/libfreetype.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libfreetype.so.6
+Reading symbols from /lib64/libXrender.so.1...Reading symbols from /lib64/libXrender.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXrender.so.1
+Reading symbols from /lib64/libXext.so.6...Reading symbols from /lib64/libXext.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXext.so.6
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Qml.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Qml.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libxslt.so.1...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libxslt.so.1
+Reading symbols from /lib64/libxml2.so.2...Reading symbols from /lib64/libxml2.so.2...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libxml2.so.2
+Reading symbols from /lib64/libsqlite3.so.0...Reading symbols from /lib64/libsqlite3.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libsqlite3.so.0
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Sensors.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Sensors.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Positioning.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Positioning.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5MultimediaWidgets.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5MultimediaWidgets.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Multimedia.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Multimedia.so.5
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5OpenGL.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5OpenGL.so.5
+Reading symbols from /lib64/libGL.so.1...Reading symbols from /lib64/libGL.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libGL.so.1
+Reading symbols from /lib64/libXcomposite.so.1...Reading symbols from /lib64/libXcomposite.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXcomposite.so.1
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libjpeg.so.62...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libjpeg.so.62
+Reading symbols from /lib64/libpng12.so.0...Reading symbols from /lib64/libpng12.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libpng12.so.0
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicui18n.so.57...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicui18n.so.57
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicuuc.so.57...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicuuc.so.57
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicudata.so.57...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libicudata.so.57
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Quick.so.5...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libQt5Quick.so.5
+Reading symbols from /lib64/libexpat.so.1...Reading symbols from /lib64/libexpat.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libexpat.so.1
+Reading symbols from /lib64/libtinfo.so.5...Reading symbols from /lib64/libtinfo.so.5...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libtinfo.so.5
+Reading symbols from /lib64/libXau.so.6...Reading symbols from /lib64/libXau.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXau.so.6
+Reading symbols from /lib64/libbz2.so.1...Reading symbols from /lib64/libbz2.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libbz2.so.1
+Reading symbols from /lib64/libpng15.so.15...Reading symbols from /lib64/libpng15.so.15...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libpng15.so.15
+Reading symbols from /lib64/liblzma.so.5...Reading symbols from /lib64/liblzma.so.5...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/liblzma.so.5
+Reading symbols from /lib64/libpulse.so.0...Reading symbols from /lib64/libpulse.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libpulse.so.0
+Reading symbols from /lib64/libGLX.so.0...Reading symbols from /lib64/libGLX.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libGLX.so.0
+Reading symbols from /lib64/libGLdispatch.so.0...Reading symbols from /lib64/libGLdispatch.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libGLdispatch.so.0
+Reading symbols from /usr/lib64/pulseaudio/libpulsecommon-10.0.so...Reading symbols from /usr/lib64/pulseaudio/libpulsecommon-10.0.so...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /usr/lib64/pulseaudio/libpulsecommon-10.0.so
+Reading symbols from /lib64/libdbus-1.so.3...Reading symbols from /lib64/libdbus-1.so.3...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libdbus-1.so.3
+Reading symbols from /lib64/libcap.so.2...Reading symbols from /lib64/libcap.so.2...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libcap.so.2
+Reading symbols from /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libX11-xcb.so.1...(no debugging symbols found)...done.
+Loaded symbols for /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/pt/shlib/libX11-xcb.so.1
+Reading symbols from /lib64/libICE.so.6...Reading symbols from /lib64/libICE.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libICE.so.6
+Reading symbols from /lib64/libSM.so.6...Reading symbols from /lib64/libSM.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libSM.so.6
+Reading symbols from /lib64/libXtst.so.6...Reading symbols from /lib64/libXtst.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXtst.so.6
+Reading symbols from /lib64/libsystemd.so.0...Reading symbols from /lib64/libsystemd.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libsystemd.so.0
+Reading symbols from /lib64/libwrap.so.0...Reading symbols from /lib64/libwrap.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libwrap.so.0
+Reading symbols from /lib64/libsndfile.so.1...Reading symbols from /lib64/libsndfile.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libsndfile.so.1
+Reading symbols from /lib64/libasyncns.so.0...Reading symbols from /lib64/libasyncns.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libasyncns.so.0
+Reading symbols from /lib64/libattr.so.1...Reading symbols from /lib64/libattr.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libattr.so.1
+Reading symbols from /lib64/libXi.so.6...Reading symbols from /lib64/libXi.so.6...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libXi.so.6
+Reading symbols from /lib64/libselinux.so.1...Reading symbols from /lib64/libselinux.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libselinux.so.1
+Reading symbols from /lib64/liblz4.so.1...Reading symbols from /lib64/liblz4.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/liblz4.so.1
+Reading symbols from /lib64/libgcrypt.so.11...Reading symbols from /lib64/libgcrypt.so.11...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libgcrypt.so.11
+Reading symbols from /lib64/libgpg-error.so.0...Reading symbols from /lib64/libgpg-error.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libgpg-error.so.0
+Reading symbols from /lib64/libresolv.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libresolv-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libresolv.so.2
+Reading symbols from /lib64/libdw.so.1...Reading symbols from /lib64/libdw.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libdw.so.1
+Reading symbols from /lib64/libnsl.so.1...Reading symbols from /usr/lib/debug/usr/lib64/libnsl-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libnsl.so.1
+Reading symbols from /lib64/libgsm.so.1...Reading symbols from /lib64/libgsm.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libgsm.so.1
+Reading symbols from /lib64/libFLAC.so.8...Reading symbols from /lib64/libFLAC.so.8...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libFLAC.so.8
+Reading symbols from /lib64/libvorbisenc.so.2...Reading symbols from /lib64/libvorbisenc.so.2...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libvorbisenc.so.2
+Reading symbols from /lib64/libvorbis.so.0...Reading symbols from /lib64/libvorbis.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libvorbis.so.0
+Reading symbols from /lib64/libogg.so.0...Reading symbols from /lib64/libogg.so.0...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libogg.so.0
+Reading symbols from /lib64/libpcre.so.1...Reading symbols from /lib64/libpcre.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libpcre.so.1
+Reading symbols from /lib64/libelf.so.1...Reading symbols from /lib64/libelf.so.1...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libelf.so.1
+Reading symbols from /lib64/libnss_compat.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libnss_compat-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libnss_compat.so.2
+Reading symbols from /lib64/libnss_nis.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libnss_nis-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libnss_nis.so.2
+Reading symbols from /lib64/libnss_files.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libnss_files-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libnss_files.so.2
+Reading symbols from /lib64/libnss_sss.so.2...Reading symbols from /lib64/libnss_sss.so.2...(no debugging symbols found)...done.
+(no debugging symbols found)...done.
+Loaded symbols for /lib64/libnss_sss.so.2
+Reading symbols from /lib64/libnss_dns.so.2...Reading symbols from /usr/lib/debug/usr/lib64/libnss_dns-2.17.so.debug...done.
+done.
+Loaded symbols for /lib64/libnss_dns.so.2
+pthread_cond_wait@@GLIBC_2.3.2 ()
+    at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+185	62:	movl	(%rsp), %edi
+Missing separate debuginfos, use: debuginfo-install bzip2-libs-1.0.6-13.el7.x86_64 dbus-libs-1.10.24-15.el7.x86_64 elfutils-libelf-0.176-5.el7.x86_64 elfutils-libs-0.176-5.el7.x86_64 expat-2.1.0-15.el7_9.x86_64 flac-libs-1.3.0-5.el7_1.x86_64 fontconfig-2.13.0-4.3.el7.x86_64 freetype-2.8-14.el7_9.1.x86_64 gsm-1.0.13-11.el7.x86_64 libICE-1.0.9-9.el7.x86_64 libSM-1.2.2-2.el7.x86_64 libXScrnSaver-1.2.2-6.1.el7.x86_64 libXau-1.0.8-2.1.el7.x86_64 libXcomposite-0.4.4-4.1.el7.x86_64 libXext-1.3.3-3.el7.x86_64 libXft-2.3.2-2.el7.x86_64 libXi-1.7.9-1.el7.x86_64 libXrender-0.9.10-1.el7.x86_64 libXtst-1.2.3-1.el7.x86_64 libasyncns-0.8-7.el7.x86_64 libattr-2.4.46-13.el7.x86_64 libcap-2.22-11.el7.x86_64 libgcrypt-1.5.3-14.el7.x86_64 libglvnd-1.0.1-0.8.git5baa1e5.el7.x86_64 libglvnd-glx-1.0.1-0.8.git5baa1e5.el7.x86_64 libgpg-error-1.12-3.el7.x86_64 libogg-1.3.0-7.el7.x86_64 libpng-1.5.13-8.el7.x86_64 libpng12-1.2.50-10.el7.x86_64 libselinux-2.5-15.el7.x86_64 libsndfile-1.0.25-12.el7_9.1.x86_64 libuuid-2.23.2-65.el7_9.1.x86_64 libvorbis-1.3.3-8.el7.1.x86_64 libxml2-2.9.1-6.el7_9.6.x86_64 lz4-1.8.3-1.el7.x86_64 ncurses-libs-5.9-14.20130511.el7_4.x86_64 pcre-8.32-17.el7.x86_64 pulseaudio-libs-10.0-6.el7_9.x86_64 sqlite-3.7.17-8.el7_7.1.x86_64 sssd-client-1.16.5-10.el7_9.15.x86_64 systemd-libs-219-78.el7_9.9.x86_64 tcp_wrappers-libs-7.6-77.el7.x86_64 xz-libs-5.2.2-2.el7_9.x86_64
+(gdb) (gdb) 
+Thread 16 (Thread 0x7f61cfc85700 (LWP 17239)):
+#0  0x00007f61db3e2b43 in select () at ../sysdeps/unix/syscall-template.S:81
+#1  0x00000000082bf7a0 in SNPSee_949a94d588f852eac5852cc21ecfef1356c8f320f4915cd3 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cfc85700) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 15 (Thread 0x7f61cf484700 (LWP 17240)):
+#0  pthread_cond_timedwait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_timedwait.S:238
+#1  0x0000000004815dc3 in SNPSee_23e791ebed4eefeffb2f914fd807e1917a0938c57a6ac6f1 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cf484700) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 14 (Thread 0x7f61cec83080 (LWP 17241)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cec83080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 13 (Thread 0x7f61cdfe8080 (LWP 17242)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cdfe8080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 12 (Thread 0x7f61cd34d080 (LWP 17243)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cd34d080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 11 (Thread 0x7f61cc6b2080 (LWP 17244)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cc6b2080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 10 (Thread 0x7f61cba17080 (LWP 17245)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cba17080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 9 (Thread 0x7f61cad7c080 (LWP 17246)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61cad7c080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 8 (Thread 0x7f61ca0e1080 (LWP 17247)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61ca0e1080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 7 (Thread 0x7f61c9446080 (LWP 17248)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61c9446080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 6 (Thread 0x7f61c87ab080 (LWP 17249)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61c87ab080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 5 (Thread 0x7f61c7b10080 (LWP 17250)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61c7b10080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 4 (Thread 0x7f61c6e75080 (LWP 17253)):
+#0  0x00007f61db3b2659 in __libc_waitpid (pid=698, stat_loc=stat_loc@entry=0x7f61c6e71b70, options=options@entry=0) at ../sysdeps/unix/sysv/linux/waitpid.c:40
+#1  0x00007f61db32ff62 in do_system (line=line@entry=0xae6f820 "/usr/bin/gdb --pid 17232 >> Synopsys_stack_trace_17232.txt 2>/dev/null <<EOF\nset pagination off\nthread apply all bt \ndetach\nquit\nEOF\n") at ../sysdeps/posix/system.c:148
+#2  0x00007f61db330311 in __libc_system (line=0xae6f820 "/usr/bin/gdb --pid 17232 >> Synopsys_stack_trace_17232.txt 2>/dev/null <<EOF\nset pagination off\nthread apply all bt \ndetach\nquit\nEOF\n") at ../sysdeps/posix/system.c:189
+#3  0x00000000080ad9ed in SNPSee_4f1eca636f186904 ()
+#4  0x000000000806ddcb in SNPSee_216f3c2f4c55dbceb170dcb7639b9c2cdd496024a8e266b98132685c73531748e1eb9162e9fd7182 ()
+#5  0x0000000000878d7c in SNPSee_b809e85fd48ae9cb7334117cf092be43fdbe4c9ef87aef20aa940e08182cf0edbf47ade14f482cd4 ()
+#6  0x00000000080ed0d1 in SNPSee_b0111077a1564ec2f03c23d0bb102089295fca3df69878e1 ()
+#7  0x00000000080edc3a in SNPSee_616b6e047c741ff1baf571efe85d3536eac68d027a1be0e0030a066449e92897 ()
+#8  0x00000000080ed1ec in SNPSee_b5b74bb29e23928e271a046254d5c62e ()
+#9  <signal handler called>
+#10 0x000000000422a401 in SNPSee_f442cd97ce3aa38f71e2e2ae19c46f97986c6419a2e32866 ()
+#11 0x00000000026c7234 in SNPSee_1aae732b886fe588e3fe77b22bca235209ffc6ce10327eae0c3f43d5ed2c685bced25db45db5cd0a2ac07f87276777ae0c1c031b1567f945 ()
+#12 0x0000000007a4a12c in SNPSee_3e420353ea72ab88497c54c357c1b93618aeb1b3738992f40689ed59f82df13d ()
+#13 0x0000000003661a0d in SNPSee_c4232b9ac14128e89d73b97985da8b9e9691ce5302f663b9b551d0aee719a7c68b1d7d29ad069f048481d8ef045d7c8433159e6140ba3cf82d53aebd81ee8f21638bcf3e0a4fd1b8689687af5c68dfda7a7c81d71cf67d47aac593652d01bbbcfd76dafe3de26cda763dd8404e7f749ca49b9a79dcdbc22f9afd0de2ab7a5e7c0e40c8300b616e2183dbc87063939844 ()
+#14 0x0000000003662508 in SNPSee_d6cdeee1a7bb44747a92ebe996901d8dafd0efc6f6c61322 ()
+#15 0x0000000003662ac6 in SNPSee_d6cdeee1a7bb44747a92ebe996901d8d3dce6f341852dbc6361242249e6bfce3 ()
+#16 0x00000000036db53b in SNPSee_d6cdeee1a7bb44740c5862bb45a310af0da182dfac9eeb491ddf104d771d351c ()
+#17 0x0000000003165472 in SNPSee_9676b4e6753e255393310bdf57683a8cf142d1f6b1c93f62644cafd40e139c9fce9587b691558e555b5865dcf0c274f8b8dc83bfdf97d99cb910c27510788965 ()
+#18 0x000000000342981c in SNPSee_6eafe9abe69b7d1d10edfde321916a3e3266bb60e711765f44d2e3f05590917f68e17c56991f3c0f7c579519d3eddfad4a4fb52cb10af5fdf8f33b6ccf5fcd3cd180880c2a57045c4f0640a8f3896a641d4c2b89cafb2bc69be45e3b91a724aee0f420d7a4160748920d1d8d066909a3bd04cd9464feebb9 ()
+#19 0x000000000342b1e4 in SNPSee_6eafe9abe69b7d1d10edfde321916a3e38cf72ba8543a27e7c973498d996eaa840cb682d4c63f8500bbfc26af91a9bd32190ad0aa70fbfca38f0cb4c7426669b437a77d5343a3ab1 ()
+#20 0x000000000342b380 in SNPSee_6eafe9abe69b7d1d10edfde321916a3e9a89c5e6ba036fb3a016d4ccdedc2eb5129ca20837878fdaa64d50cdbe5f30adef12addb4d632c586cade33876aa5ca2 ()
+#21 0x000000000342b67b in SNPSee_a0fd39bd723a93576ea722de9d9ca5ecd02fcdeef9b8764a2b7e18450f89aaa3d52abc1d033f0632 ()
+#22 0x0000000004824fd1 in SNPSee_21eb4f4e430a399b88d4cdd2cb6d3ffa7e2a1cda828b36e7 ()
+#23 0x0000000004817f7f in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#24 0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#25 0x00007f61df325ea5 in start_thread (arg=0x7f61c6e75080) at pthread_create.c:307
+#26 0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 3 (Thread 0x7f61c61da080 (LWP 17256)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x00000000048180a4 in SNPSee_c4e6733fd6b7faa013a61ef6581007b5907daec8dc268df7 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61c61da080) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 2 (Thread 0x7f61c553f700 (LWP 17257)):
+#0  0x00007f61df32ce9d in nanosleep () at ../sysdeps/unix/syscall-template.S:81
+#1  0x00000000081a6ab1 in SNPSee_b71249bc6c685971abb10b7440ee764236074df731c84333005120aa2875f0e4cc9ee18b4cf661bcc64f588d87d212421c3c40d6cdab81e9 ()
+#2  0x0000000008068298 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f61df325ea5 in start_thread (arg=0x7f61c553f700) at pthread_create.c:307
+#4  0x00007f61db3ebb0d in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:111
+
+Thread 1 (Thread 0x7f61e9a7d200 (LWP 17232)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x000000000481853b in SNPSee_405e7f03fcb8896841fd0899ff88ccc78d809b6826895f415e3841eadf623c74 ()
+#2  0x00000000048252df in SNPSee_0b4e2ca0f6a39f04fd3952c74d4b0d4fdc6d1035a21e0be3 ()
+#3  0x000000000342b3d0 in SNPSee_6eafe9abe69b7d1d10edfde321916a3e9a89c5e6ba036fb3a016d4ccdedc2eb5129ca20837878fdaa64d50cdbe5f30adef12addb4d632c586cade33876aa5ca2 ()
+#4  0x000000000342b7c0 in SNPSee_6eafe9abe69b7d1d10edfde321916a3e2eeaeff4d717d70b83e5a4860a47c25202ae05791cc52761fa3bcc01fea3a5591df0f0cdc69d5e1db52cb9175f911a01a6533c48fd0b5b90 ()
+#5  0x000000000342bb2e in SNPSee_6eafe9abe69b7d1d10edfde321916a3ec84527a4cd5ee96c688b28f2ca78197a8674fa717c827e8b2dbb041323a583c9 ()
+#6  0x0000000003163505 in SNPSee_2d7a7642f75f5f1110d930774148727f64267a38ac4b751236f329f8ccf9d7a5ec0d5c0cfabadd3e ()
+#7  0x0000000003165fd0 in SNPSee_91f1c552d76d6aff404081ccea5fc82610f1a36852bef9589d6810c4c3727ac47b5f1bd7ebe9ca717176eb008d5f41b18c89e395927ec1551863a57ba2549e12 ()
+#8  0x0000000003166fb8 in SNPSee_2d7a7642f75f5f1110d930774148727f64267a38ac4b751236f329f8ccf9d7a54ba93e810de9de63 ()
+#9  0x000000000237d785 in SNPSee_a863a35495b664ea35436558129b3b397d883dd32ede62d831ada0de4fbab8b027c6b551d3a195d9 ()
+#10 0x000000000236f3ec in SNPSee_4f2635eb509e39446fa300880490756f5c199c743fd25036cbb509e74f02fa057116c16c823eef29819ab11d472b3b022ab82bc2b94a3d55 ()
+#11 0x0000000004bc9a57 in SNPSee_7ea007f17721baa8c52712154029f5e48c5b42d17487296853bec6f509fb5cd7fb8e3aecaf9a59df5ceaf3227abcdf276664c5bfd5ca6b006d34e6f6d0022bb5aa6a0546020548c042f868058edbb564 ()
+#12 0x0000000004bebda0 in SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67 ()
+#13 0x00000000081b6a65 in SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d ()
+#14 0x00000000081bb477 in SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790 ()
+#15 0x00000000081bd4b4 in SNPSee_a00aeeb47fd325df3eff4946e57739a1 ()
+#16 0x0000000004c070ff in SNPSee_5b9e0c983f97901fa4e0af164abe7efeb24c5f4c6136879c869b2b88ca4e2632196f4df311f74be6 ()
+#17 0x0000000004bd36da in SNPSee_59511b0144537c36c6614840eb25b067 ()
+#18 0x0000000004bda010 in SNPSee_dfcfd18c870f576645dec230cc55940481eea9a4962927b3b2419a5f9f3803d6e6d6151e8a6657b75c63db485ae230e97b8a0dd27c2cdfedd6e7ab8b3504080f ()
+#19 0x0000000004bebda0 in SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67 ()
+#20 0x00000000081b6a65 in SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d ()
+#21 0x00000000081bb477 in SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790 ()
+#22 0x0000000004be8d2d in SNPSee_1c61c950c93d6db4 ()
+#23 0x000000000244774e in SNPSee_7f63941794b9960f54bff0cf8da8a16f8eecfc83c5bdc279970a6d3d47d7b22d09b4788edfd95117f2bbcfa6a747d75fa3f94a14224fe92f ()
+#24 0x0000000004bc9a57 in SNPSee_7ea007f17721baa8c52712154029f5e48c5b42d17487296853bec6f509fb5cd7fb8e3aecaf9a59df5ceaf3227abcdf276664c5bfd5ca6b006d34e6f6d0022bb5aa6a0546020548c042f868058edbb564 ()
+#25 0x0000000004bebda0 in SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67 ()
+#26 0x00000000081b6a65 in SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d ()
+#27 0x00000000081bb477 in SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790 ()
+#28 0x000000000825a323 in SNPSee_e90acbbdf8c656c898db7186881c4c18f0a07e70af506669 ()
+#29 0x0000000004be920d in SNPSee_6ae86177041da83a610a3a212ab220be0edc080948966a62 ()
+#30 0x00000000018ce675 in SNPSee_bf47f8c354012225294e8116109cb5d025f4ccb7f287ad59c2366d27ef082a7abe934ab21f6bb090d48f7368a4129526962b5f385b08867de66d0440d3888337d8208e9ee5c4c9cb ()
+#31 0x00000000018c93da in SNPSee_848f53926cc7d21a0b1a0e3cec9d3ef03d79fae4f741b2beb1d9e61bc8469679467712e699595aba26463d97eba60e22e02b598c8b482ec2d9046bfa95f0f185 ()
+#32 0x0000000001ab168c in SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24d09b1487aa013d26f835ff7ccd94ffb63758abf28604ccf68 ()
+#33 0x0000000001ab4f47 in SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24ddc44ac444ffd24dab81817742939461558b86efc9882e060f5cf6799b4197ba760a948a9120b34f41acf4fa4287f35e8 ()
+#34 0x0000000001ab541a in SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24d198741dbd99eb01272a55ba76ee2abd7563348609c8b2952ab7d3e71c5dc81c718aa12a98dfae9b5630d0c2fda34916be6c498847f4129e9a5f1fbcdd8c6a901 ()
+#35 0x0000000001ab56de in SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24d0b90ac4a4483f6665465d7c37ec4ce71313cfc0a471575a79ba413633ac1537032eb8775f5ebb55f6021eb7118e1e33a66a40a742570a303b3cdb1e9fad8ae33 ()
+#36 0x0000000001a4880c in SNPSee_e52978fb95288b35702010462a2fb7521b19e6c7de02e749f68bb351c5fdf77d77dcb6d7ca3d86dfab86a645dee82a58b2bd32436fe9252678dfa79a3e0c83bf ()
+#37 0x000000000181de2d in SNPSee_b81f4656f0d7d3ca1b0bca755b60caea2cb50375ef5e9df280c2a7ba1e2ca19f7750e3d580600edd04a01dc4363d697fcd6b18c4d0ab558c ()
+#38 0x0000000000612e0e in SNPSee_5a24f30b88271223 ()
+#39 0x00007f61db30f555 in __libc_start_main (main=0x612db0 <SNPSee_5a24f30b88271223>, argc=3, argv=0x7ffe1f954788, init=<optimized out>, fini=<optimized out>, rtld_fini=<optimized out>, stack_end=0x7ffe1f954778) at ../csu/libc-start.c:266
+#40 0x0000000000876e99 in SNPSee_d06eed713327be76 ()
+(gdb) Detaching from program: /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/linux64/syn/bin/pt_shell_exec, process 17232
+[Inferior 1 (process 17232) detached]
+(gdb) 
