@@ -1,0 +1,119 @@
+****************************************
+Report : qor
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Sun Mar 10 00:24:44 2024
+****************************************
+
+  Timing Path Group '**async_default**' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            1
+  Critical Path Length:                   6.430
+  Critical Path Slack:                   24.835
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group '**clock_gating_default**' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                   1.647
+  Critical Path Slack:                   -0.269
+  Total Negative Slack:                  -0.269
+  No. of Violating Paths:                     1
+  ---------------------------------------------
+
+  Timing Path Group 'PCI_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           21
+  Critical Path Length:                   8.013
+  Critical Path Slack:                   -0.055
+  Total Negative Slack:                  -0.322
+  No. of Violating Paths:                    15
+  ---------------------------------------------
+
+  Timing Path Group 'SDRAM_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            5
+  Critical Path Length:                   4.647
+  Critical Path Slack:                   -0.078
+  Total Negative Slack:                  -3.933
+  No. of Violating Paths:                   242
+  ---------------------------------------------
+
+  Timing Path Group 'SD_DDR_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            4
+  Critical Path Length:                   3.521
+  Critical Path Slack:                   -1.708
+  Total Negative Slack:                 -42.326
+  No. of Violating Paths:                    35
+  ---------------------------------------------
+
+  Timing Path Group 'SYS_2x_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           10
+  Critical Path Length:                   9.859
+  Critical Path Slack:                   -1.687
+  Total Negative Slack:                 -24.960
+  No. of Violating Paths:                    34
+  ---------------------------------------------
+
+  Timing Path Group 'SYS_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            5
+  Critical Path Length:                   4.564
+  Critical Path Slack:                    3.896
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'ate_clk' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           16
+  Critical Path Length:                   9.728
+  Critical Path Slack:                    4.912
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'v_PCI_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                   3.132
+  Critical Path Slack:                    1.768
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                   63
+  Hierarchical Port Count:                 3315
+  Leaf Cell Count:                        45750
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:              67339.969
+  Total cell area:                   382659.375
+  Design Area:                       449999.344
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:           185085
+  clock_gating_setup Count:                   1
+  max_capacitance Count:                     40
+  min_capacitance Count:                     16
+  max_transition Count:                      15
+  clock_gating_setup Cost:               -0.269
+  max_capacitance Cost:               -1134.596
+  min_capacitance Cost:                  -1.424
+  max_transition Cost:                   -1.260
+  Total DRC Cost:                     -1137.548
+  ---------------------------------------------
+
+1

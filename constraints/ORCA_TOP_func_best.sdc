@@ -788,3 +788,5 @@ set_timing_derate -late -cell_delay 1.05
 set_voltage 0  -min 0  -object_list VSS
 set_voltage 0.95  -min 0.95  -object_list VDD
 set_voltage 1.16  -min 1.16  -object_list VDDH
+#false path
+set_false_path -from v_SDRAM_CLK -to SDRAM_CLK

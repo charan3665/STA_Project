@@ -94,6 +94,14 @@ if { [info exists synopsys_program_name ] } {
 		    set_operating_conditions ss0p75vn40c -library saed32lvt_ss0p75vn40c
 		    source $topdir/constraints/ORCA_TOP_test_worst.sdc
 		}
+		 if [ regexp "max_test_shift" $corner_name] {
+		    set_operating_conditions ss0p75vn40c -library saed32lvt_ss0p75vn40c
+		    source $topdir/constraints/ORCA_TOP_test_worst_shift.sdc
+	        }
+                 if [ regexp "min_test_shift" $corner_name] {
+                    set_operating_conditions ff0p95vn40c -library saed32lvt_ff0p95vn40c
+                    source $topdir/constraints/ORCA_TOP_test_best_shift.sdc
+                }
 	 }
 	}
 } elseif {[get_db root: .program_short_name] == "genus"} {

@@ -1,6 +1,6 @@
 ###################################################################
 
-# Created by write_sdc for scenario [test_worst] on Sat Feb 29 19:46:17 2020
+# Created by write_sdc for scenario [test_worst_shift] on Sat Feb 29 19:46:17 2020
 
 ###################################################################
 set sdc_version 2.0
@@ -267,7 +267,7 @@ create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_latency 0.5  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
-create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 8.0  -waveform {0 1.2}
+create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 8.0  -waveform {0 4.0}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SYS_2x_CLK]

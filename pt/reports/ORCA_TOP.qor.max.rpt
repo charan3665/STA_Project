@@ -2,7 +2,7 @@
 Report : qor
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sat Mar  9 23:21:25 2024
+Date   : Sun Mar 10 21:34:51 2024
 ****************************************
 
   Timing Path Group '**async_default**' (max_delay/setup)
@@ -18,52 +18,43 @@ Date   : Sat Mar  9 23:21:25 2024
   ---------------------------------------------
   Levels of Logic:                           10
   Critical Path Length:                   7.971
-  Critical Path Slack:                    0.960
+  Critical Path Slack:                    2.960
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
 
   Timing Path Group 'PCI_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           20
-  Critical Path Length:                   8.084
-  Critical Path Slack:                   -0.114
-  Total Negative Slack:                  -0.784
+  Levels of Logic:                           24
+  Critical Path Length:                   8.030
+  Critical Path Slack:                   -0.051
+  Total Negative Slack:                  -0.635
   No. of Violating Paths:                    22
   ---------------------------------------------
 
   Timing Path Group 'SDRAM_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           13
-  Critical Path Length:                   4.775
-  Critical Path Slack:                   -0.075
-  Total Negative Slack:                 -10.644
-  No. of Violating Paths:                   458
-  ---------------------------------------------
-
-  Timing Path Group 'SD_DDR_CLK' (max_delay/setup)
-  ---------------------------------------------
   Levels of Logic:                            4
-  Critical Path Length:                   3.565
-  Critical Path Slack:                   -1.740
-  Total Negative Slack:                 -42.674
-  No. of Violating Paths:                    35
+  Critical Path Length:                   3.812
+  Critical Path Slack:                   -0.060
+  Total Negative Slack:                 -10.356
+  No. of Violating Paths:                   454
   ---------------------------------------------
 
   Timing Path Group 'SYS_2x_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           10
-  Critical Path Length:                  10.065
-  Critical Path Slack:                   -1.870
-  Total Negative Slack:                 -28.277
-  No. of Violating Paths:                    35
+  Levels of Logic:                           13
+  Critical Path Length:                   9.621
+  Critical Path Slack:                    0.691
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
   ---------------------------------------------
 
   Timing Path Group 'SYS_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            5
   Critical Path Length:                   4.640
-  Critical Path Slack:                    3.871
+  Critical Path Slack:                    5.871
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------

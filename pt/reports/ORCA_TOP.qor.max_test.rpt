@@ -2,14 +2,14 @@
 Report : qor
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Tue Mar  5 23:05:12 2024
+Date   : Sun Mar 10 15:54:25 2024
 ****************************************
 
   Timing Path Group '**async_default**' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            1
-  Critical Path Length:                   6.266
-  Critical Path Slack:                   24.630
+  Critical Path Length:                   6.433
+  Critical Path Slack:                   24.880
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -17,62 +17,62 @@ Date   : Tue Mar  5 23:05:12 2024
   Timing Path Group '**clock_gating_default**' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            2
-  Critical Path Length:                   1.155
-  Critical Path Slack:                    0.121
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Critical Path Length:                   1.708
+  Critical Path Slack:                   -0.318
+  Total Negative Slack:                  -0.318
+  No. of Violating Paths:                     1
   ---------------------------------------------
 
   Timing Path Group 'PCI_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           17
-  Critical Path Length:                   7.454
-  Critical Path Slack:                    0.341
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Levels of Logic:                           21
+  Critical Path Length:                   8.095
+  Critical Path Slack:                   -0.116
+  Total Negative Slack:                  -1.491
+  No. of Violating Paths:                    26
   ---------------------------------------------
 
   Timing Path Group 'SDRAM_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                            4
-  Critical Path Length:                   3.411
-  Critical Path Slack:                    0.150
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Levels of Logic:                            5
+  Critical Path Length:                   4.736
+  Critical Path Slack:                   -0.142
+  Total Negative Slack:                 -13.537
+  No. of Violating Paths:                   512
   ---------------------------------------------
 
   Timing Path Group 'SD_DDR_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            4
-  Critical Path Length:                   2.869
-  Critical Path Slack:                   -1.125
-  Total Negative Slack:                 -28.497
-  No. of Violating Paths:                    33
+  Critical Path Length:                   3.590
+  Critical Path Slack:                   -1.767
+  Total Negative Slack:                 -43.606
+  No. of Violating Paths:                    36
   ---------------------------------------------
 
   Timing Path Group 'SYS_2x_CLK' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           16
-  Critical Path Length:                   7.847
-  Critical Path Slack:                    0.058
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Levels of Logic:                           10
+  Critical Path Length:                  10.087
+  Critical Path Slack:                   -1.883
+  Total Negative Slack:                 -29.871
+  No. of Violating Paths:                    36
   ---------------------------------------------
 
   Timing Path Group 'SYS_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            5
-  Critical Path Length:                   3.524
-  Critical Path Slack:                    4.562
+  Critical Path Length:                   4.653
+  Critical Path Slack:                    3.858
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
 
   Timing Path Group 'ate_clk' (max_delay/setup)
   ---------------------------------------------
-  Levels of Logic:                           17
-  Critical Path Length:                   7.587
-  Critical Path Slack:                    6.823
+  Levels of Logic:                           16
+  Critical Path Length:                   9.994
+  Critical Path Slack:                    4.677
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -80,8 +80,8 @@ Date   : Tue Mar  5 23:05:12 2024
   Timing Path Group 'v_PCI_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            3
-  Critical Path Length:                   2.697
-  Critical Path Slack:                    2.203
+  Critical Path Length:                   3.170
+  Critical Path Slack:                    1.730
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -105,11 +105,15 @@ Date   : Tue Mar  5 23:05:12 2024
   Design Rule Violations
   ---------------------------------------------
   Total No. of Pins in Design:           185085
-  max_capacitance Count:                     33
+  clock_gating_setup Count:                   1
+  max_capacitance Count:                     86
   min_capacitance Count:                     16
-  max_capacitance Cost:                -714.667
+  max_transition Count:                      38
+  clock_gating_setup Cost:               -0.318
+  max_capacitance Cost:               -1227.302
   min_capacitance Cost:                  -1.424
-  Total DRC Cost:                      -716.091
+  max_transition Cost:                   -2.261
+  Total DRC Cost:                     -1231.306
   ---------------------------------------------
 
 1

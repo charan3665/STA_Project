@@ -16,7 +16,7 @@ set_app_var si_enable_analysis true
 read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$slow_metal.spef.gz
 #read_parasitics -keep_capacitive_coupling ../../apr/outputs/${top_design}.route2.$slow_metal.spef
 
-set corner_name max_test
+set corner_name max_test_capture
 set power_enable_analysis "true"
 source -echo -verbose $topdir/constraints/${top_design}.sdc
 
