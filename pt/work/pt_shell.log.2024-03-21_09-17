@@ -1,0 +1,7 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> size_cell I_SDRAM_TOP/I_SDRAM_IF/U110 XOR2X0_HVT
+Error: There is no current session. (UIMS-008)
+Error: No changes made. (NED-040)
+0
+pt_shell> 

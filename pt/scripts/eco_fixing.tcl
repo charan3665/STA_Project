@@ -4,13 +4,16 @@
 fix_eco_power -pattern_priority {HVT RVT LVT}
 
 #command for fixing capacitance
-fix_eco_drc -max_capacitance -buffer_list {NBUFFX8_HVT}
+fix_eco_drc -type max_capacitance -buffer_list {NBUFFX8_HVT}
 
 #command for fixing transition
-fix_eco_drc -max_transition -buffer_list {NBUFFX8_HVT}
+fix_eco_drc -type max_transition -buffer_list {NBUFFX8_HVT}
+
+#command to fix fanout
+fix_eco_drc -type max_fanout -verbose -methods size_cell
 
 #command for fixing setup timing violations
-fix_eco_timing -type setup
+fix_eco_timing -type setup -slack_lesser_than 0
 
 #command for fixing hold timing violations
 fix_eco_timing -type hold -buffer_list {NBUFFX8_HVT}
@@ -19,5 +22,6 @@ fix_eco_timing -type hold -buffer_list {NBUFFX8_HVT}
 fix_eco_power -pattern_priority {HVT RVT LVT}
 
 #writing eco changes
-remote_execute {write_changes -format icc2tcl -output fixed_eco.tcl}
+#remote_execute {write_changes -format icc2tcl -output fixed_eco.tcl}
+write_changes -format icc2tcl -output fixed_eco.tcl
 

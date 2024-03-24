@@ -1,0 +1,13 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> source ../scripts/pt_min_pocv.tcl
+Error: can't read "top_design": no such variable
+        Use error_info for more info. (CMD-013)
+Information: script '../scripts/pt_min_pocv.tcl'
+        stopped at line 4 due to error. (CMD-081)
+Extended error info:
+can't read "top_design": no such variable
+    while executing
+"source $topdir/$top_design.design_config.tcl"
+ -- End Extended Error Info
+pt_shell> 

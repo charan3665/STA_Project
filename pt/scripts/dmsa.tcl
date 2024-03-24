@@ -14,12 +14,14 @@ report_host_usage
 create_scenario -name func_max -specific_data pt_max.tcl -common_variable {top_design dmsa}
 create_scenario -name func_min -specific_data pt_min.tcl -common_variable {top_design dmsa}
 create_scenario -name test_best -specific_data test_min.tcl -common_variable {top_design dmsa}
+create_scenario -name test_best_shift -specific_data test_min_shift.tcl -common_variable {top_design dmsa}
 create_scenario -name test_worst -specific_data test_max.tcl -common_variable {top_design dmsa}
+create_scenario -name test_worst_shift -specific_data test_max_shift.tcl -common_variable {top_design dmsa}
 create_scenario -name func_slowfast -specific_data func_slowfast.tcl -common_variable {top_design dmsa}
 create_scenario -name func_fastslow -specific_data func_fastslow.tcl -common_variable {top_design dmsa}
 create_scenario -name test_slowfast -specific_data test_slowfast.tcl -common_variable {top_design dmsa}
 create_scenario -name test_fastslow -specific_data test_fastslow.tcl -common_variable {top_design dmsa}
-current_session {func_max func_min test_best test_worst func_slowfast func_fastslow test_slowfast test_fastslow}
+current_session {func_max func_min test_best test_best_shift test_worst test_worst_shift func_slowfast func_fastslow test_slowfast test_fastslow}
 report_constraints -all_viol -nosplit > $topdir/pt/reports/${top_design}.constraints.dmsa.rpt
 #remote_execute {  }
 

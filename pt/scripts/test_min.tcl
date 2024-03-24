@@ -13,10 +13,10 @@ read_verilog $topdir/apr/outputs/${top_design}.route2.vg.gz
 current_design ${top_design}
 link
 set_app_var si_enable_analysis true
-read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$fast_metal.spef.gz
+read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/ORCA_TOP.route2.Cmin.tlup_-40.spef.gz
 #read_parasitics -keep_capacitive_coupling ../../apr/outputs/${top_design}.route2.$slow_metal.spef
 
-set corner_name min_test
+set corner_name min_test_capture
 set power_enable_analysis "true"
 source -echo -verbose $topdir/constraints/${top_design}.sdc
 
@@ -34,6 +34,8 @@ set timing_crpr_threshold_ps 1
 
 set_false_path -setup -from [get_clock * ]
 set_false_path -setup -to [get_clock * ]
+
+source $topdir/pt/scripts/size.tcl
 
 update_timing -full
 #

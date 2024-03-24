@@ -1,0 +1,450 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/dmsa.tcl
+Launching 8 Distributed Worker(s)
+   1] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   2] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   3] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   4] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   5] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   6] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   7] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   8] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+  ---------------------------------------------------------------------------
+  Distributed farm creation timeout   : 21600 seconds
+  Waiting for   8 (of   8) workers    : Thu Mar 21 09:58:58 2024
+  Waiting for   0 (of   8) workers    : Thu Mar 21 09:59:08 2024
+  ---------------------------------------------------------------------------
+
+****************************************
+Report : host_usage
+Version: O-2018.06
+Date   : Thu Mar 21 09:59:09 2024
+****************************************
+
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              mo           8                       auto
+
+  Options Name     #    Host Name    Job ID    Process ID    Status
+  --------------------------------------------------------------------
+  my_opts1         1    mo           -         14093         ONLINE
+                   2    mo           -         14084         ONLINE
+                   3    mo           -         14089         ONLINE
+                   4    mo           -         14081         ONLINE
+                   5    mo           -         14012         ONLINE
+                   6    mo           -         14090         ONLINE
+                   7    mo           -         14086         ONLINE
+                   8    mo           -         14011         ONLINE
+
+  Usage limits (cores)
+
+  Options Name     #                                         Effective
+  --------------------------------------------------------------------
+  (local process)  -                                         4
+  my_opts1         1                                         4
+                   2                                         4
+                   3                                         4
+                   4                                         4
+                   5                                         4
+                   6                                         4
+                   7                                         4
+                   8                                         4
+  --------------------------------------------------------------------
+  Total                                                      32
+
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:00:47 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Saving     : Current image for scenario 'test_fastslow'
+Saving     : Current image for scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Restoring  : Current image for scenario 'test_best_shift'
+Started    : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Restoring  : Current image for scenario 'test_worst_shift'
+Started    : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: I_SDRAM_TOP/I_SDRAM_IF/clk_gate_mega_shift_1_reg_0_/cts_buf_645031906/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.22       3.27
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/CLK (SDFFNARX1_HVT)
+                                                          0.00       3.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/Q (SDFFNARX1_HVT)
+                                                          1.18 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_124_446/Y (NBUFFX4_RVT)
+                                                          0.39 &     4.84 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9800/Y (AO22X1_LVT)             0.21 &     5.05 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9801/Y (OR2X1_HVT)              0.39 &     5.44 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9805/Y (AO22X1_RVT)             0.42 &     5.86 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/D (SDFFNARX1_HVT)
+                                                          0.01 &     5.87 f
+  data arrival time                                                  5.87
+
+  clock SDRAM_CLK (fall edge)                             6.15       6.15
+  clock network delay (propagated)                        1.10       7.25
+  clock reconvergence pessimism                           0.10       7.34
+  clock uncertainty                                      -0.10       7.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/CLK (SDFFNARX1_HVT)
+                                                                     7.24 f
+  library setup time                                     -1.45       5.79
+  data required time                                                 5.79
+  ------------------------------------------------------------------------------
+  data required time                                                 5.79
+  data arrival time                                                 -5.87
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> timing_analysis -max
+Error: unknown command 'timing_analysis' (CMD-005)
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:01:47 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst_shift'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_best_shift'
+Started    : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Saving     : Current image for scenario 'func_min'
+Saving     : Current image for scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Restoring  : Current image for scenario 'func_fastslow'
+Restoring  : Current image for scenario 'test_fastslow'
+Started    : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_fastslow'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: I_SDRAM_TOP/I_SDRAM_IF/clk_gate_mega_shift_1_reg_0_/cts_buf_645031906/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.22       3.27
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/CLK (SDFFNARX1_HVT)
+                                                          0.00       3.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/Q (SDFFNARX1_HVT)
+                                                          1.18 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_124_446/Y (NBUFFX4_RVT)
+                                                          0.39 &     4.84 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9800/Y (AO22X1_LVT)             0.21 &     5.05 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9801/Y (OR2X1_HVT)              0.39 &     5.44 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9805/Y (AO22X1_RVT)             0.42 &     5.86 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/D (SDFFNARX1_HVT)
+                                                          0.01 &     5.87 f
+  data arrival time                                                  5.87
+
+  clock SDRAM_CLK (fall edge)                             6.15       6.15
+  clock network delay (propagated)                        1.10       7.25
+  clock reconvergence pessimism                           0.10       7.34
+  clock uncertainty                                      -0.10       7.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/CLK (SDFFNARX1_HVT)
+                                                                     7.24 f
+  library setup time                                     -1.45       5.79
+  data required time                                                 5.79
+  ------------------------------------------------------------------------------
+  data required time                                                 5.79
+  data arrival time                                                 -5.87
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> report_timing -transition_time
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -transition_time
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:03:57 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_worst_shift'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Saving     : Current image for scenario 'test_fastslow'
+Saving     : Current image for scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Restoring  : Current image for scenario 'func_min'
+Restoring  : Current image for scenario 'test_best_shift'
+Started    : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_best_shift'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: I_SDRAM_TOP/I_SDRAM_IF/clk_gate_mega_shift_1_reg_0_/cts_buf_645031906/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                          Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock SDRAM_CLK (fall edge)                                2.05       2.05
+  clock network delay (propagated)                           1.22       3.27
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/CLK (SDFFNARX1_HVT)
+                                                  0.10       0.00       3.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/Q (SDFFNARX1_HVT)
+                                                  0.25       1.18 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_124_446/Y (NBUFFX4_RVT)
+                                                  0.13       0.39 &     4.84 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9800/Y (AO22X1_LVT)     0.05       0.21 &     5.05 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9801/Y (OR2X1_HVT)      0.18       0.39 &     5.44 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9805/Y (AO22X1_RVT)     0.11       0.42 &     5.86 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/D (SDFFNARX1_HVT)
+                                                  0.11       0.01 &     5.87 f
+  data arrival time                                                     5.87
+
+  clock SDRAM_CLK (fall edge)                                6.15       6.15
+  clock network delay (propagated)                           1.10       7.25
+  clock reconvergence pessimism                              0.10       7.34
+  clock uncertainty                                         -0.10       7.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/CLK (SDFFNARX1_HVT)
+                                                                        7.24 f
+  library setup time                                        -1.45       5.79
+  data required time                                                    5.79
+  -----------------------------------------------------------------------------
+  data required time                                                    5.79
+  data arrival time                                                    -5.87
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                     -0.08
+
+
+1
+pt_shell> report_timing -transition_time max
+Warning: Nothing implicitly matched 'max' (SEL-003)
+Error: Nothing matched for object_list (SEL-005)
+****************************************
+Report : timing
+        collection of 0 path(s)
+        -transition_time
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:04:17 2024
+****************************************
+
+0
+pt_shell> report_timing -transition_time min
+Warning: Nothing implicitly matched 'min' (SEL-003)
+Error: Nothing matched for object_list (SEL-005)
+****************************************
+Report : timing
+        collection of 0 path(s)
+        -transition_time
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:04:20 2024
+****************************************
+
+0
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:04:28 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst_shift'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_best_shift'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Saving     : Current image for scenario 'func_fastslow'
+Saving     : Current image for scenario 'func_min'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Restoring  : Current image for scenario 'test_fastslow'
+Restoring  : Current image for scenario 'test_best'
+Started    : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_best'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: I_SDRAM_TOP/I_SDRAM_IF/clk_gate_mega_shift_1_reg_0_/cts_buf_645031906/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.22       3.27
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/CLK (SDFFNARX1_HVT)
+                                                          0.00       3.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/Q (SDFFNARX1_HVT)
+                                                          1.18 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_124_446/Y (NBUFFX4_RVT)
+                                                          0.39 &     4.84 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9800/Y (AO22X1_LVT)             0.21 &     5.05 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9801/Y (OR2X1_HVT)              0.39 &     5.44 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9805/Y (AO22X1_RVT)             0.42 &     5.86 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/D (SDFFNARX1_HVT)
+                                                          0.01 &     5.87 f
+  data arrival time                                                  5.87
+
+  clock SDRAM_CLK (fall edge)                             6.15       6.15
+  clock network delay (propagated)                        1.10       7.25
+  clock reconvergence pessimism                           0.10       7.34
+  clock uncertainty                                      -0.10       7.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/CLK (SDFFNARX1_HVT)
+                                                                     7.24 f
+  library setup time                                     -1.45       5.79
+  data required time                                                 5.79
+  ------------------------------------------------------------------------------
+  data required time                                                 5.79
+  data arrival time                                                 -5.87
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> 

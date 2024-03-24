@@ -1,0 +1,370 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/dmsa.tcl
+Launching 8 Distributed Worker(s)
+   1] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   2] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   3] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   4] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   5] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   6] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   7] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   8] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+  ---------------------------------------------------------------------------
+  Distributed farm creation timeout   : 21600 seconds
+  Waiting for   8 (of   8) workers    : Thu Mar 21 22:26:10 2024
+  Waiting for   0 (of   8) workers    : Thu Mar 21 22:26:20 2024
+  ---------------------------------------------------------------------------
+
+****************************************
+Report : host_usage
+Version: O-2018.06
+Date   : Thu Mar 21 22:26:20 2024
+****************************************
+
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              mo           8                       auto
+
+  Options Name     #    Host Name    Job ID    Process ID    Status
+  --------------------------------------------------------------------
+  my_opts1         1    mo           -         22595         ONLINE
+                   2    mo           -         22594         ONLINE
+                   3    mo           -         22593         ONLINE
+                   4    mo           -         22591         ONLINE
+                   5    mo           -         22592         ONLINE
+                   6    mo           -         22596         ONLINE
+                   7    mo           -         22598         ONLINE
+                   8    mo           -         22600         ONLINE
+
+  Usage limits (cores)
+
+  Options Name     #                                         Effective
+  --------------------------------------------------------------------
+  (local process)  -                                         4
+  my_opts1         1                                         4
+                   2                                         4
+                   3                                         4
+                   4                                         4
+                   5                                         4
+                   6                                         4
+                   7                                         4
+                   8                                         4
+  --------------------------------------------------------------------
+  Total                                                      32
+
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 22:28:01 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_best_shift'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Saving     : Current image for scenario 'func_min'
+Saving     : Current image for scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'func_max'
+Restoring  : Current image for scenario 'func_fastslow'
+Started    : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Restoring  : Current image for scenario 'test_worst_shift'
+Started    : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__1_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: I_PCI_TOP/I_PCI_CORE_mega_shift_reg_3__30_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Last common pin: I_PCI_TOP/I_PCI_CORE_clk_gate_pad_out_buf_reg/cts_buf_591731373/Y
+  Path Group: PCI_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.96       0.96
+  I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__1_/CLK (SDFFARX2_LVT)
+                                                          0.00       0.96 r
+  I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__1_/QN (SDFFARX2_LVT)
+                                                          0.37 &     1.34 r
+  I_PCI_TOP/U1938/Y (OR2X1_HVT)                           0.43 &     1.76 r
+  I_PCI_TOP/U1939/Y (OR2X1_HVT)                           0.41 &     2.17 r
+  I_PCI_TOP/U2044/Y (AOI22X1_HVT)                         0.75 &     2.93 f
+  I_PCI_TOP/U2045/Y (OA21X1_LVT)                          0.21 &     3.14 f
+  I_PCI_TOP/U2146/Y (AOI21X1_HVT)                         0.67 &     3.80 r
+  I_PCI_TOP/U2154/Y (XOR3X1_LVT)                          0.38 &     4.18 f
+  I_PCI_TOP/U2354/S (FADDX1_LVT)                          0.25 &     4.43 f
+  I_PCI_TOP/U2319/S (FADDX1_LVT)                          0.26 &     4.69 r
+  I_PCI_TOP/U2166/Y (INVX1_LVT)                           0.05 &     4.74 f
+  I_PCI_TOP/U2356/CO (FADDX1_LVT)                         0.17 &     4.92 f
+  I_PCI_TOP/U2649/CO (FADDX1_LVT)                         0.17 &     5.08 f
+  I_PCI_TOP/U2772/CO (FADDX1_LVT)                         0.17 &     5.25 f
+  I_PCI_TOP/U2988/CO (FADDX1_LVT)                         0.18 &     5.44 f
+  I_PCI_TOP/U3117/CO (FADDX1_LVT)                         0.18 &     5.61 f
+  I_PCI_TOP/U3241/CO (FADDX1_LVT)                         0.17 &     5.79 f
+  I_PCI_TOP/U3360/CO (FADDX1_LVT)                         0.16 &     5.95 f
+  I_PCI_TOP/U3465/CO (FADDX1_LVT)                         0.16 &     6.11 f
+  I_PCI_TOP/U3567/CO (FADDX1_LVT)                         0.16 &     6.26 f
+  I_PCI_TOP/U3661/CO (FADDX1_LVT)                         0.15 &     6.42 f
+  I_PCI_TOP/U3779/CO (FADDX1_LVT)                         0.16 &     6.58 f
+  I_PCI_TOP/U3883/CO (FADDX1_LVT)                         0.18 &     6.76 f
+  I_PCI_TOP/U3986/CO (FADDX1_LVT)                         0.15 &     6.91 f
+  I_PCI_TOP/U4176/CO (FADDX1_LVT)                         0.15 &     7.06 f
+  I_PCI_TOP/U4231/CO (FADDX1_LVT)                         0.15 &     7.22 f
+  I_PCI_TOP/U4276/CO (FADDX1_LVT)                         0.16 &     7.37 f
+  I_PCI_TOP/U5312/CO (FADDX1_LVT)                         0.16 &     7.53 f
+  I_PCI_TOP/U5329/CO (FADDX1_LVT)                         0.16 &     7.69 f
+  I_PCI_TOP/U6367/S (FADDX1_LVT)                          0.24 &     7.93 r
+  I_PCI_TOP/U6368/Y (INVX0_LVT)                           0.04 &     7.97 f
+  I_PCI_TOP/I_PCI_CORE_mega_shift_reg_3__30_/D (SDFFARX2_LVT)
+                                                          0.00 &     7.97 f
+  data arrival time                                                  7.97
+
+  clock PCI_CLK (rise edge)                               7.50       7.50
+  clock network delay (propagated)                        0.85       8.35
+  clock reconvergence pessimism                           0.09       8.44
+  clock uncertainty                                      -0.10       8.34
+  I_PCI_TOP/I_PCI_CORE_mega_shift_reg_3__30_/CLK (SDFFARX2_LVT)      8.34 r
+  library setup time                                     -0.36       7.98
+  data required time                                                 7.98
+  ------------------------------------------------------------------------------
+  data required time                                                 7.98
+  data arrival time                                                 -7.97
+  ------------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
+pt_shell> report_timing -delay_type min
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 22:28:22 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'test_worst_shift'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Saving     : Current image for scenario 'func_max'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Saving     : Current image for scenario 'func_slowfast'
+Restoring  : Current image for scenario 'test_fastslow'
+Started    : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Restoring  : Current image for scenario 'func_min'
+Fataled    : Command execution in scenario 'func_min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Error: Errors detected during master/slave task processing. (MS-016)
+Warning: Removing the following terminate scenarios from the session.  'func_min' (MS-018)
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'test_worst_shift'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Saving     : Current image for scenario 'test_worst_shift'
+Saving     : Current image for scenario 'test_slowfast'
+Restoring  : Current image for scenario 'func_slowfast'
+Started    : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Restoring  : Current image for scenario 'func_max'
+Started    : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'func_max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[18]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+  Scenario: test_best
+  Max Clock Paths Derating Factor : 1.05
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                               0.00       0.00
+  clock network delay (propagated)                        0.20       0.20
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_/CLK (DFFARX1_HVT)
+                                                          0.00       0.20 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_/Q (DFFARX1_HVT)
+                                                          0.12 &     0.32 r
+  HFSBUF_11_265/Y (NBUFFX16_RVT)                          0.03 &     0.35 r
+  pad_out[18] (out)                                       0.01 &     0.36 r
+  data arrival time                                                  0.36
+
+  clock v_PCI_CLK (rise edge)                             0.00       0.00
+  clock network delay (ideal)                             0.05       0.05
+  clock reconvergence pessimism                           0.00       0.05
+  output external delay                                   0.30       0.35
+  data required time                                                 0.35
+  ------------------------------------------------------------------------------
+  data required time                                                 0.35
+  data arrival time                                                 -0.36
+  ------------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+1
+pt_shell> report_timing -delay_type min -group SDRAM_CLK
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -group SDRAM_CLK
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 22:30:19 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'test_best_shift'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Saving     : Current image for scenario 'func_slowfast'
+Saving     : Current image for scenario 'func_max'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_worst'
+Restoring  : Current image for scenario 'test_worst_shift'
+Started    : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+Restoring  : Current image for scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_slowfast'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_0
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_40__19_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/U2/Y
+  Path Group: SDRAM_CLK
+  Path Type: min
+  Scenario: test_best
+  Max Clock Paths Derating Factor : 1.05
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        0.22       0.22
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_0/CE2 (SRAM2RW64x32)
+                                                          0.00       0.22 r
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_0/O2[19] (SRAM2RW64x32)
+                                                          0.02 &     0.24 f
+  I_SDRAM_TOP/sram_fixcell_12/Y (NBUFFX2_HVT)             0.03 &     0.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_40__19_/D (SDFFARX2_RVT)
+                                                         -0.00 &     0.27 f
+  data arrival time                                                  0.27
+
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        0.25       0.25
+  clock reconvergence pessimism                          -0.01       0.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_40__19_/CLK (SDFFARX2_RVT)
+                                                                     0.24 r
+  library hold time                                      -0.02       0.22
+  data required time                                                 0.22
+  ------------------------------------------------------------------------------
+  data required time                                                 0.22
+  data arrival time                                                 -0.27
+  ------------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+1
+pt_shell> 

@@ -12,7 +12,8 @@ read_verilog $topdir/apr/outputs/${top_design}.route2.vg.gz
 current_design ${top_design}
 link
 set_app_var si_enable_analysis true
-read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$fast_metal.spef.gz
+read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/ORCA_TOP.route2.Cmin.tlup_-40.spef.gz
+#read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$fast_metal.spef.gz
 
 set corner_name min-pocv
 
@@ -24,8 +25,9 @@ set report_default_significant_digits 3
 set_propagated_clock [ all_clocks ]
 
 # set flat timing derate?
-#set_timing_derate -early 0.9
-#set_timing_derate -late 1.1
+set_timing_derate -early 0.8
+set_timing_derate -late 1.1
+source ../scripts/eco_fixing.tcl
 reset_timing_derate
 set_app_var timing_pocvm_enable_analysis true
 #set_app_var timing_aocvm_analysis_mode combined_launch_capture_depth

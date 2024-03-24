@@ -1,0 +1,129 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Thu Mar 21 22:27:14 2024
+****************************************
+
+
+
+
+   max_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   ZBUF_145_inst_23315/Y      82.000        162.636        -80.636  (VIOLATED)
+   ZBUF_64_inst_23314/Y       82.000        162.323        -80.323  (VIOLATED)
+   occ_int2/cts_buf_648131937/Y
+                              82.000        103.990        -21.990  (VIOLATED)
+   I_RISC_CORE/U336/Y          8.000         25.690        -17.690  (VIOLATED)
+   I_RISC_CORE/U292/Y          8.000         24.230        -16.230  (VIOLATED)
+   I_RISC_CORE/U290/Y          8.000         21.077        -13.077  (VIOLATED)
+   I_RISC_CORE/U294/Y          8.000         20.198        -12.198  (VIOLATED)
+   I_RISC_CORE/U262/Y          8.000         19.754        -11.754  (VIOLATED)
+   I_RISC_CORE/U325/Y          8.000         19.112        -11.112  (VIOLATED)
+   I_RISC_CORE/U514/Y          8.000         18.887        -10.887  (VIOLATED)
+   I_RISC_CORE/U515/Y          8.000         18.774        -10.774  (VIOLATED)
+   I_RISC_CORE/U524/Y          8.000         17.480         -9.480  (VIOLATED)
+   I_RISC_CORE/U266/Y          8.000         17.313         -9.313  (VIOLATED)
+   I_RISC_CORE/U523/Y          8.000         17.234         -9.234  (VIOLATED)
+   I_RISC_CORE/U298/Y          8.000         16.563         -8.563  (VIOLATED)
+   I_RISC_CORE/U312/Y          8.000         16.065         -8.065  (VIOLATED)
+   I_RISC_CORE/U399/Y          8.000         15.747         -7.747  (VIOLATED)
+   I_RISC_CORE/U446/Y          8.000         14.870         -6.870  (VIOLATED)
+   I_RISC_CORE/U208/Y          8.000         14.695         -6.695  (VIOLATED)
+   I_RISC_CORE/U243/Y          8.000         13.528         -5.528  (VIOLATED)
+   I_BLENDER_0/s3_op1_reg_12_/QN
+                               8.000         13.528         -5.528  (VIOLATED)
+   I_RISC_CORE/U316/Y          8.000         12.158         -4.158  (VIOLATED)
+   I_RISC_CORE/U168/Y          8.000         11.927         -3.927  (VIOLATED)
+   I_BLENDER_0/s1_op2_reg_16_/Q
+                               8.000         11.710         -3.710  (VIOLATED)
+   I_BLENDER_0/s1_op2_reg_18_/Q
+                               8.000         10.973         -2.973  (VIOLATED)
+   I_BLENDER_0/s1_op2_reg_1_/Q
+                               8.000         10.836         -2.836  (VIOLATED)
+   I_RISC_CORE/U280/Y          8.000         10.730         -2.730  (VIOLATED)
+   I_RISC_CORE/U286/Y          8.000         10.509         -2.509  (VIOLATED)
+   I_BLENDER_1/s1_op2_reg_7_/Q
+                               8.000          9.080         -1.080  (VIOLATED)
+   I_BLENDER_1/s1_op1_reg_16_/Q
+                               8.000          9.039         -1.039  (VIOLATED)
+   I_CONTEXT_MEM/U154/Y       16.000         16.563         -0.563  (VIOLATED)
+   I_RISC_CORE/U1062/Y         8.000          8.465         -0.465  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_25__23_/Q
+                               8.000          8.389         -0.389  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/ropt_mt_inst_54374/Y
+                              16.000         16.253         -0.253  (VIOLATED)
+   I_BLENDER_0/s1_op2_reg_12_/Q
+                               8.000          8.253         -0.253  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/HFSINV_27995_1644/Y
+                              32.000         32.153         -0.153  (VIOLATED)
+   I_BLENDER_0/s1_op1_reg_11_/Q
+                              16.000         16.145         -0.145  (VIOLATED)
+   I_BLENDER_1/mega_shift_reg_7__12_/Q
+                               8.000          8.113         -0.113  (VIOLATED)
+   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__1_/QN
+                              16.000         16.054         -0.054  (VIOLATED)
+   I_BLENDER_1/s3_op1_reg_4_/Q
+                               8.000          8.053         -0.053  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/HFSINV_9698_1069/Y
+                              32.000         32.022         -0.022  (VIOLATED)
+   I_BLENDER_0/ZINV_701_inst_23243/Y
+                              16.000         16.016         -0.016  (VIOLATED)
+
+
+   min_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[0]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[1]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[2]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[3]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[4]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[5]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[6]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[7]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[8]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[9]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[10]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[11]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[12]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[13]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[14]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[15]
+                               0.100          0.011         -0.089  (VIOLATED)
+
+
+   max_transition
+
+                             Required        Actual
+   Pin                      Transition     Transition        Slack
+   -----------------------------------------------------------------
+   I_BLENDER_1/s1_op2_reg_7_/Q
+                               0.048          0.048          0.000  (VIOLATED: increase significant digits)
+   I_BLENDER_1/s1_op1_reg_16_/Q
+                               0.048          0.048          0.000  (VIOLATED: increase significant digits)
+
+
+1

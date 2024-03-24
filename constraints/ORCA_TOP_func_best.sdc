@@ -252,6 +252,7 @@ set_case_analysis 0 [get_ports test_mode]
 set_case_analysis 0 [get_ports scan_enable]
 #create_voltage_area -name PD_RISC_CORE  -coordinate {582.92 10.032 1003.2 190.608}  -guard_band_x 0  -guard_band_y 0  [get_cells I_RISC_CORE]
 create_clock [get_ports pclk]  -name PCI_CLK  -period 7.5  -waveform {0 3.75}
+#create_clock [get_ports pclk]  -name PCI_CLK  -period 5.0  -waveform {0 2.5}
 set_clock_uncertainty -setup 0.1  [get_clocks PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks PCI_CLK]
 set_clock_transition -max -rise 0.1 [get_clocks PCI_CLK]
@@ -259,9 +260,11 @@ set_clock_transition -max -fall 0.1 [get_clocks PCI_CLK]
 set_clock_transition -min -rise 0.1 [get_clocks PCI_CLK]
 set_clock_transition -min -fall 0.1 [get_clocks PCI_CLK]
 create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
+#create_clock -name v_PCI_CLK  -period 5.0  -waveform {0 2.5}
 set_clock_latency 0.05  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
+#set_input_delay 0.1 [get_clocks v_PCI_CLK]
 create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
@@ -788,3 +791,21 @@ set_timing_derate -late -cell_delay 1.05
 set_voltage 0  -min 0  -object_list VSS
 set_voltage 0.95  -min 0.95  -object_list VDD
 set_voltage 1.16  -min 1.16  -object_list VDDH
+
+
+# Charan Reddy - clock to clock false paths
+set_false_path -from PCI_CLK    -to SYS_2x_CLK
+set_false_path -from SYS_2x_CLK -to PCI_CLK
+set_false_path -from PCI_CLK    -to SDRAM_CLK 
+set_false_path -from SDRAM_CLK  -to PCI_CLK 
+set_false_path -from SDRAM_CLK  -to SYS_2x_CLK
+set_false_path -from SYS_2x_CLK -to SDRAM_CLK 
+
+# Charan Reddy- MCP on divided clock 
+# Fast to slow
+set_multicycle_path -setup 2 -from SYS_2x_CLK -to SYS_CLK -start
+set_multicycle_path -hold  1 -from SYS_2x_CLK -to SYS_CLK -start
+
+# Slow to Fast
+set_multicycle_path -setup 2 -from SYS_CLK -to SYS_2x_CLK -end
+set_multicycle_path -hold  1 -from SYS_CLK -to SYS_2x_CLK -end

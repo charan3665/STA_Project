@@ -1,0 +1,1566 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/dmsa.tcl
+Launching 8 Distributed Worker(s)
+   1] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   2] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   3] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   4] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   5] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   6] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   7] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   8] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+  ---------------------------------------------------------------------------
+  Distributed farm creation timeout   : 21600 seconds
+  Waiting for   8 (of   8) workers    : Thu Mar 21 10:49:08 2024
+  Waiting for   0 (of   8) workers    : Thu Mar 21 10:49:18 2024
+  ---------------------------------------------------------------------------
+
+****************************************
+Report : host_usage
+Version: O-2018.06
+Date   : Thu Mar 21 10:49:19 2024
+****************************************
+
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              mo           8                       auto
+
+  Options Name     #    Host Name    Job ID    Process ID    Status
+  --------------------------------------------------------------------
+  my_opts1         1    mo           -         28511         ONLINE
+                   2    mo           -         28455         ONLINE
+                   3    mo           -         28459         ONLINE
+                   4    mo           -         28458         ONLINE
+                   5    mo           -         28457         ONLINE
+                   6    mo           -         28460         ONLINE
+                   7    mo           -         28453         ONLINE
+                   8    mo           -         28454         ONLINE
+
+  Usage limits (cores)
+
+  Options Name     #                                         Effective
+  --------------------------------------------------------------------
+  (local process)  -                                         4
+  my_opts1         1                                         4
+                   2                                         4
+                   3                                         4
+                   4                                         4
+                   5                                         4
+                   6                                         4
+                   7                                         4
+                   8                                         4
+  --------------------------------------------------------------------
+  Total                                                      32
+
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:50:59 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'test_best_shift'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best_shift'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Saving     : Current image for scenario 'func_min'
+Saving     : Current image for scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_max'
+Restoring  : Current image for scenario 'func_slowfast'
+Started    : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Restoring  : Current image for scenario 'test_worst_shift'
+Started    : Command execution in scenario 'test_worst_shift'
+Succeeded  : Command execution in scenario 'test_worst_shift'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: I_SDRAM_TOP/I_SDRAM_IF/clk_gate_mega_shift_1_reg_0_/cts_buf_645031906/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.22       3.27
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/CLK (SDFFNARX1_HVT)
+                                                          0.00       3.27 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_/Q (SDFFNARX1_HVT)
+                                                          1.18 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_124_446/Y (NBUFFX4_RVT)
+                                                          0.39 &     4.84 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9800/Y (AO22X1_LVT)             0.21 &     5.05 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9801/Y (OR2X1_HVT)              0.39 &     5.44 f
+  I_SDRAM_TOP/I_SDRAM_IF/U9805/Y (AO22X1_RVT)             0.42 &     5.86 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/D (SDFFNARX1_HVT)
+                                                          0.01 &     5.87 f
+  data arrival time                                                  5.87
+
+  clock SDRAM_CLK (fall edge)                             6.15       6.15
+  clock network delay (propagated)                        1.10       7.25
+  clock reconvergence pessimism                           0.10       7.34
+  clock uncertainty                                      -0.10       7.24
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_39__3_/CLK (SDFFNARX1_HVT)
+                                                                     7.24 f
+  library setup time                                     -1.45       5.79
+  data required time                                                 5.79
+  ------------------------------------------------------------------------------
+  data required time                                                 5.79
+  data arrival time                                                 -5.87
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> current_scenario
+{"func_max", "func_min", "test_best", "test_best_shift", "test_worst", "test_worst_shift", "func_slowfast", "func_fastslow", "test_slowfast", "test_fastslow"}
+pt_shell> report_scenarios
+Error: unknown command 'report_scenarios' (CMD-005)
+pt_shell> current_scenario
+{"func_max", "func_min", "test_best", "test_best_shift", "test_worst", "test_worst_shift", "func_slowfast", "func_fastslow", "test_slowfast", "test_fastslow"}
+pt_shell> current_scenario
+{"func_max", "func_min", "test_best", "test_best_shift", "test_worst", "test_worst_shift", "func_slowfast", "func_fastslow", "test_slowfast", "test_fastslow"}
+pt_shell> current_scenario test_best
+{"test_best"}
+pt_shell> current_scenario test_worst
+{"test_worst"}
+pt_shell> 
+pt_shell> current_scenario test_worst
+{"test_worst"}
+pt_shell> size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__7_ SDFFNARX1_LVT
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Compatibility check in scenario 'test_worst'
+Succeeded  : Compatibility check in scenario 'test_worst'
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+1
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:54:41 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/R_9
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_empty_int_reg
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/cts_buf_648831944/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        1.09       1.09
+  I_SDRAM_TOP/I_SDRAM_IF/R_9/CLK (SDFFASX1_LVT)           0.00       1.09 r
+  I_SDRAM_TOP/I_SDRAM_IF/R_9/Q (SDFFASX1_LVT)             0.42 &     1.51 r
+  I_SDRAM_TOP/I_SDRAM_IF/U69/Y (XOR2X1_LVT)               0.24 &     1.75 f
+  I_SDRAM_TOP/U18/Y (NOR2X1_HVT)                          0.50 &     2.26 r
+  I_SDRAM_TOP/ZBUF_24_inst_23468/Y (NBUFFX8_LVT)          0.16 &     2.42 r
+  I_SDRAM_TOP/U19/Y (AND2X1_LVT)                          0.11 &     2.53 r
+  I_SDRAM_TOP/U59/Y (INVX0_HVT)                           0.10 &     2.63 f
+  I_SDRAM_TOP/U60/Y (OA21X1_HVT)                          0.48 &     3.12 f
+  I_SDRAM_TOP/U186/Y (XOR2X1_LVT)                         0.31 &     3.42 f
+  I_SDRAM_TOP/U198/Y (NAND2X0_HVT)                        0.27 &     3.69 r
+  I_SDRAM_TOP/U199/Y (NAND3X0_RVT)                        0.41 &     4.10 f
+  I_SDRAM_TOP/U200/Y (NAND2X0_LVT)                        0.22 &     4.32 r
+  I_SDRAM_TOP/U201/Y (NAND4X0_RVT)                        0.27 &     4.59 f
+  I_SDRAM_TOP/U202/Y (OR3X1_LVT)                          0.20 &     4.78 f
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_empty_int_reg/D (SDFFARX1_LVT)
+                                                          0.00 &     4.78 f
+  data arrival time                                                  4.78
+
+  clock SDRAM_CLK (rise edge)                             4.10       4.10
+  clock network delay (propagated)                        0.97       5.07
+  clock reconvergence pessimism                           0.09       5.16
+  clock uncertainty                                      -0.10       5.06
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_empty_int_reg/CLK (SDFFARX1_LVT)
+                                                                     5.06 r
+  library setup time                                     -0.35       4.71
+  data required time                                                 4.71
+  ------------------------------------------------------------------------------
+  data required time                                                 4.71
+  data arrival time                                                 -4.78
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> size_cell I_SDRAM_TOP/U18 NOR2X1_LVT
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Compatibility check in scenario 'test_worst'
+Succeeded  : Compatibility check in scenario 'test_worst'
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+1
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:55:30 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/control_bus_reg_7_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/R_10
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/cto_buf_33307/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        1.09       1.09
+  I_SDRAM_TOP/I_SDRAM_IF/control_bus_reg_7_/CLK (DFFX1_HVT)
+                                                          0.00       1.09 r
+  I_SDRAM_TOP/I_SDRAM_IF/control_bus_reg_7_/QN (DFFX1_HVT)
+                                                          1.10 &     2.19 r
+  I_SDRAM_TOP/I_SDRAM_IF/U106/Y (XOR3X2_HVT)              1.60 &     3.79 f
+  I_SDRAM_TOP/I_SDRAM_IF/U107/Y (INVX1_HVT)               0.27 &     4.07 r
+  I_SDRAM_TOP/I_SDRAM_IF/U108/Y (AND2X1_LVT)              0.13 &     4.20 r
+  I_SDRAM_TOP/I_SDRAM_IF/U109/CO (FADDX1_LVT)             0.15 &     4.35 r
+  I_SDRAM_TOP/I_SDRAM_IF/U115/Y (AO21X1_LVT)              0.13 &     4.48 r
+  I_SDRAM_TOP/I_SDRAM_IF/U123/Y (OAI21X1_LVT)             0.18 &     4.66 f
+  I_SDRAM_TOP/I_SDRAM_IF/U124/CO (FADDX1_LVT)             0.14 &     4.79 f
+  I_SDRAM_TOP/I_SDRAM_IF/R_10/D (SDFFASX1_LVT)            0.00 &     4.79 f
+  data arrival time                                                  4.79
+
+  clock SDRAM_CLK (rise edge)                             4.10       4.10
+  clock network delay (propagated)                        0.98       5.08
+  clock reconvergence pessimism                           0.10       5.17
+  clock uncertainty                                      -0.10       5.07
+  I_SDRAM_TOP/I_SDRAM_IF/R_10/CLK (SDFFASX1_LVT)                     5.07 r
+  library setup time                                     -0.36       4.72
+  data required time                                                 4.72
+  ------------------------------------------------------------------------------
+  data required time                                                 4.72
+  data arrival time                                                 -4.79
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> size_cell I_SDRAM_TOP/I_SDRAM_IF/U106 XOR3X2_LVT
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Compatibility check in scenario 'test_worst'
+Succeeded  : Compatibility check in scenario 'test_worst'
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+1
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 10:56:24 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_count_int_reg_4_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_this_addr_g_int_reg_3_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/cts_buf_648231938/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        1.08       1.08
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_count_int_reg_4_/CLK (SDFFARX1_HVT)
+                                                          0.00       1.08 r
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_count_int_reg_4_/Q (SDFFARX1_HVT)
+                                                          1.44 &     2.53 r
+  I_SDRAM_TOP/HFSBUF_156_1043/Y (NBUFFX8_LVT)             0.24 &     2.77 r
+  I_SDRAM_TOP/U25/Y (AND2X1_LVT)                          0.13 &     2.89 r
+  I_SDRAM_TOP/U26/Y (INVX0_HVT)                           0.09 &     2.98 f
+  I_SDRAM_TOP/U27/Y (OA21X1_HVT)                          0.47 &     3.46 f
+  I_SDRAM_TOP/U91/Y (MUX21X1_HVT)                         0.99 &     4.45 f
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_this_addr_g_int_reg_3_/D (SDFFARX1_LVT)
+                                                          0.19 &     4.63 f
+  data arrival time                                                  4.63
+
+  clock SDRAM_CLK (rise edge)                             4.10       4.10
+  clock network delay (propagated)                        0.97       5.07
+  clock reconvergence pessimism                           0.11       5.18
+  clock uncertainty                                      -0.10       5.08
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_this_addr_g_int_reg_3_/CLK (SDFFARX1_LVT)
+                                                                     5.08 r
+  library setup time                                     -0.52       4.56
+  data required time                                                 4.56
+  ------------------------------------------------------------------------------
+  data required time                                                 4.56
+  data arrival time                                                 -4.63
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.08
+
+
+1
+pt_shell> source ../scripts/eco_fixing.tcl
+Information: Starting cell swapping at [ Thu Mar 21 10:56:58 2024 ]...
+
+Information: Checked out license 'PrimeTime-ADV' (PT-019)
+Initial library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         22493 ( 49%)
+RVT                                          8270 ( 18%)
+LVT                                         15011 ( 33%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45814 (100%)
+
+Information: Sequential and combinational cells will be swapped.
+Information: Analyzing scenarios for setup timing...
+Information: Starting iteration 1 at [ Thu Mar 21 10:57:02 2024 ]...
+Information: Analyzing constraints...
+Information: Finalizing ECO change list...
+Information: 758 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 10:57:03 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:11 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:57:15 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:16 2024 ]...
+Information: 3 cells have been tuned.
+Information: Starting DRC tuning phase 2...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:57:20 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:21 2024 ]...
+Information: 1 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 1:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         22493 ( 49%)
+RVT                                          9024 ( 20%)
+LVT                                         14257 ( 31%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45814 (100%)
+
+Information: Starting iteration 2 at [ Thu Mar 21 10:57:23 2024 ]...
+Information: Finalizing ECO change list...
+Information: 12799 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 10:57:28 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:42 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:57:47 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:50 2024 ]...
+Information: 295 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 10:57:52 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:53 2024 ]...
+Information: 48 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 10:57:55 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:57:55 2024 ]...
+Information: 2 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 2:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         22493 ( 49%)
+RVT                                         21478 ( 47%)
+LVT                                          1803 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45814 (100%)
+
+Information: Starting iteration 3 at [ Thu Mar 21 10:57:57 2024 ]...
+Information: Finalizing ECO change list...
+Information: 14762 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 10:58:02 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:58:19 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:58:21 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:58:21 2024 ]...
+Information: 2 cells have been tuned.
+Information: Starting DRC tuning phase 2...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:58:31 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:58:40 2024 ]...
+Information: 3101 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 10:58:45 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:58:51 2024 ]...
+Information: 562 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 10:58:54 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:58:57 2024 ]...
+Information: 178 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Starting updating timing at [ Thu Mar 21 10:59:00 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:59:03 2024 ]...
+Information: 87 cells have been tuned.
+Information: Starting timing tuning phase 5...
+Information: Starting updating timing at [ Thu Mar 21 10:59:05 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:59:06 2024 ]...
+Information: 32 cells have been tuned.
+Information: Starting timing tuning phase 6...
+Information: Starting updating timing at [ Thu Mar 21 10:59:08 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:59:09 2024 ]...
+Information: 5 cells have been tuned.
+Information: Starting timing tuning phase 7...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 3:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33290 ( 73%)
+RVT                                         10681 ( 23%)
+LVT                                          1803 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45814 (100%)
+
+Information: Starting final iteration at [ Thu Mar 21 10:59:12 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting updating full timing at [ Thu Mar 21 10:59:15 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:59:31 2024 ]...
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 10:59:33 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 10:59:34 2024 ]...
+Information: 6 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Timing tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: The cell swapping process is complete.
+
+Final library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33287 ( 73%)
+RVT                                         10681 ( 23%)
+LVT                                          1806 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45814 (100%)
+
+Information: Elapsed time [              162 seconds ]
+Information: Completed at [ Thu Mar 21 10:59:40 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 10:59:41 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 90 max capacitance violations located in the test_worst scenario... (PTECO-023)
+Information: 90 max capacitance violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:00:13 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:00:15 2024 ]...
+Information: 55 cells have been resized.
+Information: 30 buffers have been inserted.
+
+Information: Starting DRC fix iteration 2 at [ Thu Mar 21 11:00:15 2024 ]...
+Information: Analyzing scenarios...
+Information: 7 max capacitance violations located in the test_worst scenario... (PTECO-023)
+Information: 7 max capacitance violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:00:17 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:00:17 2024 ]...
+Information: 2 buffers have been inserted.
+
+Information: Starting DRC fix iteration 3 at [ Thu Mar 21 11:00:17 2024 ]...
+Information: Analyzing scenarios...
+Information: 5 max capacitance violations located in the test_worst scenario... (PTECO-023)
+Information: 5 max capacitance violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 5          5
+--------------------------------------------------------
+Total                                      5          5
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+      32 NBUFFX8_HVT            3.81              121.99
+--------------------------------------------------------
+      32 TOTAL                                    121.99
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                          55
+Number of insert_buffer commands                      32
+Total number of commands                              87
+Area increased by cell sizing                     152.99
+Area increased by buffer insertion                121.99
+Total area increased                              274.98
+
+Information: Elapsed time [               38 seconds ]
+Information: Completed at [ Thu Mar 21 11:00:19 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 11:00:20 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 4 max transition violations located in the test_worst scenario... (PTECO-023)
+Information: 4 max transition violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:00:52 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:00:53 2024 ]...
+Information: 3 cells have been resized.
+
+Information: Starting DRC fix iteration 2 at [ Thu Mar 21 11:00:53 2024 ]...
+Information: Analyzing scenarios...
+Information: 0 max transition violations located in all scenarios... (PTECO-024)
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                           3
+Total number of commands                               3
+Area increased by cell sizing                       0.00
+Total area increased                                0.00
+
+Information: Elapsed time [               34 seconds ]
+Information: Completed at [ Thu Mar 21 11:00:54 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 11:00:54 2024 ]...
+Information: Analyzing scenarios...
+Information: 0 max fanout violations located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+test_worst                                             0
+--------------------------------------------------------
+Total                                                  0
+
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Unfixable violations:
+  A - There are available lib cells outside area limit
+  C - The violation is in clock network
+  I - Buffer insertion with given lib cells cannot fix the violation
+  P - Driver cell of the violation is a port
+  Q - Driver cell of the violation is a sequential cell
+  S - Cell sizing with alternative lib cells cannot fix the violation
+  T - Timing margin is too tight to fix the violation
+  V - Driver cell of the violation is dont_touched
+  U - UPF restricts fixing the violation
+
+  Violation                                                     Reasons
+  ---------------------------------------------------------------------
+  None
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [               31 seconds ]
+Information: Completed at [ Thu Mar 21 11:01:25 2024 ]
+
+Information: Starting timing fix iteration 1 at [ Thu Mar 21 11:01:25 2024 ]...
+Information: Analyzing scenarios...
+Information: 496 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 496 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:01:28 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:32 2024 ]...
+Information: 503 cells have been resized.
+
+Information: Starting timing fix iteration 2 at [ Thu Mar 21 11:01:32 2024 ]...
+Information: Analyzing scenarios...
+Information: 17 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 17 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:01:34 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:34 2024 ]...
+Information: 14 cells have been resized.
+
+Information: Starting timing fix iteration 3 at [ Thu Mar 21 11:01:34 2024 ]...
+Information: Analyzing scenarios...
+Information: 3 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 3 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting timing fix iteration 4 at [ Thu Mar 21 11:01:36 2024 ]...
+Information: Analyzing scenarios...
+Information: 3 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 3 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                         517
+Total number of commands                             517
+Area increased by cell sizing                      -1.02
+Total area increased                               -1.02
+
+Fixing Summary:
+--------------------------------------------------------
+Total violating endpoints found                      496
+Total violating endpoints fixed                      493
+Total violating endpoints remaining                    3
+Total percentage of violations fixed                99.4%
+
+Information: Elapsed time [               12 seconds ]
+Information: Completed at [ Thu Mar 21 11:01:37 2024 ]
+
+Information: Starting timing fix iteration 1 at [ Thu Mar 21 11:01:37 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 0 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Fixing Summary:
+--------------------------------------------------------
+Total violating endpoints found                        0
+Total violating endpoints fixed                        0
+Total violating endpoints remaining                    0
+Total percentage of violations fixed                 0.0%
+
+Information: Elapsed time [                2 seconds ]
+Information: Completed at [ Thu Mar 21 11:01:39 2024 ]
+
+Information: Starting cell swapping at [ Thu Mar 21 11:01:39 2024 ]...
+
+Initial library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         32955 ( 72%)
+RVT                                         10886 ( 24%)
+LVT                                          1965 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Sequential and combinational cells will be swapped.
+Information: Analyzing scenarios for setup timing...
+Information: Starting iteration 1 at [ Thu Mar 21 11:01:40 2024 ]...
+Information: Analyzing constraints...
+Information: Finalizing ECO change list...
+Information: 3 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:01:40 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:41 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 1:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         32955 ( 72%)
+RVT                                         10889 ( 24%)
+LVT                                          1962 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 2 at [ Thu Mar 21 11:01:45 2024 ]...
+Information: Finalizing ECO change list...
+Information: 285 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:01:46 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:50 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:01:52 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:54 2024 ]...
+Information: 131 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:01:56 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:56 2024 ]...
+Information: 11 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 11:01:58 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:01:58 2024 ]...
+Information: 2 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Starting updating timing at [ Thu Mar 21 11:02:00 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:00 2024 ]...
+Information: 1 cells have been tuned.
+Information: Starting timing tuning phase 5...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 2:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         32955 ( 72%)
+RVT                                         11029 ( 24%)
+LVT                                          1822 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 3 at [ Thu Mar 21 11:02:02 2024 ]...
+Information: Finalizing ECO change list...
+Information: 3020 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:02:04 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:15 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:02:21 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:30 2024 ]...
+Information: 1814 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:02:33 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:37 2024 ]...
+Information: 357 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 11:02:40 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:43 2024 ]...
+Information: 163 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Starting updating timing at [ Thu Mar 21 11:02:45 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:46 2024 ]...
+Information: 79 cells have been tuned.
+Information: Starting timing tuning phase 5...
+Information: Starting updating timing at [ Thu Mar 21 11:02:49 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:50 2024 ]...
+Information: 22 cells have been tuned.
+Information: Starting timing tuning phase 6...
+Information: Starting updating timing at [ Thu Mar 21 11:02:51 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:52 2024 ]...
+Information: 6 cells have been tuned.
+Information: Starting timing tuning phase 7...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 3:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33534 ( 73%)
+RVT                                         10450 ( 23%)
+LVT                                          1822 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting final iteration at [ Thu Mar 21 11:02:55 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:02:59 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:02:59 2024 ]...
+Information: 1 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Timing tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: The cell swapping process is complete.
+
+Final library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33534 ( 73%)
+RVT                                         10449 ( 23%)
+LVT                                          1823 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Elapsed time [               84 seconds ]
+Information: Completed at [ Thu Mar 21 11:03:03 2024 ]
+
+Error: unknown command 'write_changes' (CMD-005)
+Information: script '../scripts/eco_fixing.tcl'
+        stopped at line 26 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"write_changes -format icc2tcl -output fixed_eco.tcl"
+ -- End Extended Error Info
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 11:03:15 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/U2/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        1.10       1.10
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1/CE2 (SRAM2RW64x32)
+                                                          0.00       1.10 r
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1/O2[2] (SRAM2RW64x32)
+                                                          0.12 &     1.22 f
+  I_SDRAM_TOP/sram_fixcell_61/Y (NBUFFX8_HVT)             0.33 &     1.55 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_/D (SDFFNARX1_HVT)
+                                                          0.02 &     1.57 f
+  data arrival time                                                  1.57
+
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.10       3.15
+  clock reconvergence pessimism                           0.03       3.18
+  clock uncertainty                                      -0.10       3.08
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_/CLK (SDFFNARX1_HVT)
+                                                                     3.08 f
+  library setup time                                     -1.56       1.52
+  data required time                                                 1.52
+  ------------------------------------------------------------------------------
+  data required time                                                 1.52
+  data arrival time                                                 -1.57
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.05
+
+
+1
+pt_shell> source ../scripts/eco_fixing.tcl
+Information: Starting cell swapping at [ Thu Mar 21 11:04:11 2024 ]...
+
+Initial library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33534 ( 73%)
+RVT                                         10449 ( 23%)
+LVT                                          1823 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Sequential and combinational cells will be swapped.
+Information: Analyzing scenarios for setup timing...
+Information: Starting iteration 1 at [ Thu Mar 21 11:04:12 2024 ]...
+Information: Analyzing constraints...
+Information: Finalizing ECO change list...
+Information: 0 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:04:13 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:13 2024 ]...
+
+Library cell patterns after iteration 1:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33534 ( 73%)
+RVT                                         10449 ( 23%)
+LVT                                          1823 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 2 at [ Thu Mar 21 11:04:13 2024 ]...
+Information: Finalizing ECO change list...
+Information: 109 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:04:14 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:16 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:04:18 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:20 2024 ]...
+Information: 87 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:04:22 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:23 2024 ]...
+Information: 9 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 2:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33534 ( 73%)
+RVT                                         10462 ( 23%)
+LVT                                          1810 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 3 at [ Thu Mar 21 11:04:25 2024 ]...
+Information: Finalizing ECO change list...
+Information: 1919 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:04:27 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:36 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:04:42 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:51 2024 ]...
+Information: 1399 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:04:55 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:04:58 2024 ]...
+Information: 231 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 11:05:01 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:05:03 2024 ]...
+Information: 102 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Starting updating timing at [ Thu Mar 21 11:05:05 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:05:06 2024 ]...
+Information: 37 cells have been tuned.
+Information: Starting timing tuning phase 5...
+Information: Starting updating timing at [ Thu Mar 21 11:05:08 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:05:08 2024 ]...
+Information: 9 cells have been tuned.
+Information: Starting timing tuning phase 6...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 3:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33675 ( 73%)
+RVT                                         10321 ( 23%)
+LVT                                          1810 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting final iteration at [ Thu Mar 21 11:05:11 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Timing tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:05:17 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:05:18 2024 ]...
+Information: 1 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Timing tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: The cell swapping process is complete.
+
+Final library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33674 ( 73%)
+RVT                                         10322 ( 23%)
+LVT                                          1810 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Elapsed time [               70 seconds ]
+Information: Completed at [ Thu Mar 21 11:05:21 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 11:05:22 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 6 max capacitance violations located in the test_worst scenario... (PTECO-023)
+Information: 6 max capacitance violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:05:54 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:05:54 2024 ]...
+Information: 1 cells have been resized.
+
+Information: Starting DRC fix iteration 2 at [ Thu Mar 21 11:05:54 2024 ]...
+Information: Analyzing scenarios...
+Information: 5 max capacitance violations located in the test_worst scenario... (PTECO-023)
+Information: 5 max capacitance violations located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 5          5
+--------------------------------------------------------
+Total                                      5          5
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                           1
+Total number of commands                               1
+Area increased by cell sizing                       1.02
+Total area increased                                1.02
+
+Information: Elapsed time [               35 seconds ]
+Information: Completed at [ Thu Mar 21 11:05:57 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 11:05:58 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 0 max transition violations located in all scenarios... (PTECO-024)
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [               30 seconds ]
+Information: Completed at [ Thu Mar 21 11:06:28 2024 ]
+
+Information: Starting DRC fix iteration 1 at [ Thu Mar 21 11:06:28 2024 ]...
+Information: Analyzing scenarios...
+Information: 0 max fanout violations located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+test_worst                                             0
+--------------------------------------------------------
+Total                                                  0
+
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Unfixable violations:
+  A - There are available lib cells outside area limit
+  C - The violation is in clock network
+  I - Buffer insertion with given lib cells cannot fix the violation
+  P - Driver cell of the violation is a port
+  Q - Driver cell of the violation is a sequential cell
+  S - Cell sizing with alternative lib cells cannot fix the violation
+  T - Timing margin is too tight to fix the violation
+  V - Driver cell of the violation is dont_touched
+  U - UPF restricts fixing the violation
+
+  Violation                                                     Reasons
+  ---------------------------------------------------------------------
+  None
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+test_worst                                 0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [               31 seconds ]
+Information: Completed at [ Thu Mar 21 11:06:59 2024 ]
+
+Information: Starting timing fix iteration 1 at [ Thu Mar 21 11:06:59 2024 ]...
+Information: Analyzing scenarios...
+Information: 3 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 3 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting updating timing at [ Thu Mar 21 11:07:00 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:01 2024 ]...
+Information: 1 cells have been resized.
+
+Information: Starting timing fix iteration 2 at [ Thu Mar 21 11:07:01 2024 ]...
+Information: Analyzing scenarios...
+Information: 2 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 2 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting timing fix iteration 3 at [ Thu Mar 21 11:07:03 2024 ]...
+Information: Analyzing scenarios...
+Information: 2 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 2 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: Starting timing fix iteration 4 at [ Thu Mar 21 11:07:04 2024 ]...
+Information: Analyzing scenarios...
+Information: 2 violating endpoints located in the test_worst scenario... (PTECO-023)
+Information: 2 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                           1
+Total number of commands                               1
+Area increased by cell sizing                       0.00
+Total area increased                                0.00
+
+Fixing Summary:
+--------------------------------------------------------
+Total violating endpoints found                        3
+Total violating endpoints fixed                        1
+Total violating endpoints remaining                    2
+Total percentage of violations fixed                33.3%
+
+Information: Elapsed time [                7 seconds ]
+Information: Completed at [ Thu Mar 21 11:07:06 2024 ]
+
+Information: Starting timing fix iteration 1 at [ Thu Mar 21 11:07:07 2024 ]...
+Information: Analyzing scenarios...
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX8_HVT            3.81
+
+Information: 0 violating endpoints located in all scenarios... (PTECO-024)
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Fixing Summary:
+--------------------------------------------------------
+Total violating endpoints found                        0
+Total violating endpoints fixed                        0
+Total violating endpoints remaining                    0
+Total percentage of violations fixed                 0.0%
+
+Information: Elapsed time [                1 seconds ]
+Information: Completed at [ Thu Mar 21 11:07:08 2024 ]
+
+Information: Starting cell swapping at [ Thu Mar 21 11:07:09 2024 ]...
+
+Initial library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33673 ( 73%)
+RVT                                         10321 ( 23%)
+LVT                                          1812 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Sequential and combinational cells will be swapped.
+Information: Analyzing scenarios for setup timing...
+Information: Starting iteration 1 at [ Thu Mar 21 11:07:10 2024 ]...
+Information: Analyzing constraints...
+Information: Finalizing ECO change list...
+Information: 0 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:07:11 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:11 2024 ]...
+
+Library cell patterns after iteration 1:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33673 ( 73%)
+RVT                                         10321 ( 23%)
+LVT                                          1812 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 2 at [ Thu Mar 21 11:07:11 2024 ]...
+Information: Finalizing ECO change list...
+Information: 94 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:07:12 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:14 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:07:16 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:18 2024 ]...
+Information: 85 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:07:20 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:21 2024 ]...
+Information: 8 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 2:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33673 ( 73%)
+RVT                                         10322 ( 23%)
+LVT                                          1811 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting iteration 3 at [ Thu Mar 21 11:07:23 2024 ]...
+Information: Finalizing ECO change list...
+Information: 1668 cells have been swapped.
+Information: Starting updating timing at [ Thu Mar 21 11:07:25 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:34 2024 ]...
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Starting updating timing at [ Thu Mar 21 11:07:40 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:48 2024 ]...
+Information: 1254 cells have been tuned.
+Information: Starting timing tuning phase 2...
+Information: Starting updating timing at [ Thu Mar 21 11:07:51 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:55 2024 ]...
+Information: 219 cells have been tuned.
+Information: Starting timing tuning phase 3...
+Information: Starting updating timing at [ Thu Mar 21 11:07:57 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:07:59 2024 ]...
+Information: 92 cells have been tuned.
+Information: Starting timing tuning phase 4...
+Information: Starting updating timing at [ Thu Mar 21 11:08:01 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:08:03 2024 ]...
+Information: 39 cells have been tuned.
+Information: Starting timing tuning phase 5...
+Information: Starting updating timing at [ Thu Mar 21 11:08:04 2024 ]...
+Information: Finished updating timing at [ Thu Mar 21 11:08:05 2024 ]...
+Information: 6 cells have been tuned.
+Information: Starting timing tuning phase 6...
+Information: No timing violations have been detected.
+Information: Timing tuning process completed.
+
+Library cell patterns after iteration 3:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33731 ( 74%)
+RVT                                         10264 ( 22%)
+LVT                                          1811 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Starting final iteration at [ Thu Mar 21 11:08:06 2024 ]...
+Information: Starting pre-DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: Starting timing tuning phase 1...
+Information: Timing tuning process completed.
+Information: Starting DRC tuning phase 1...
+Information: DRC tuning process completed.
+Information: The cell swapping process is complete.
+
+Final library cell patterns:
+Pattern                                            Count
+--------------------------------------------------------
+HVT                                         33731 ( 74%)
+RVT                                         10264 ( 22%)
+LVT                                          1811 (  4%)
+Others                                         40 (  0%)
+--------------------------------------------------------
+Total                                       45846 (100%)
+
+Information: Elapsed time [               61 seconds ]
+Information: Completed at [ Thu Mar 21 11:08:10 2024 ]
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Thu Mar 21 11:08:54 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_worst'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Last common pin: occ_int2/U2/Y
+  Path Group: SDRAM_CLK
+  Path Type: max
+  Scenario: test_worst
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        1.10       1.10
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1/CE2 (SRAM2RW64x32)
+                                                          0.00       1.10 r
+  I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_RAM_1/O2[2] (SRAM2RW64x32)
+                                                          0.12 &     1.22 f
+  I_SDRAM_TOP/sram_fixcell_61/Y (NBUFFX8_HVT)             0.33 &     1.55 f
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_/D (SDFFNARX1_HVT)
+                                                          0.02 &     1.57 f
+  data arrival time                                                  1.57
+
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        1.10       3.15
+  clock reconvergence pessimism                           0.03       3.18
+  clock uncertainty                                      -0.10       3.08
+  I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_40__2_/CLK (SDFFNARX1_HVT)
+                                                                     3.08 f
+  library setup time                                     -1.56       1.52
+  data required time                                                 1.52
+  ------------------------------------------------------------------------------
+  data required time                                                 1.52
+  data arrival time                                                 -1.57
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.05
+
+
+1
+pt_shell> 

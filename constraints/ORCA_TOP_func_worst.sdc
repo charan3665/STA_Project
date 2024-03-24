@@ -264,7 +264,8 @@ create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_latency 0.5  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
-create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
+#create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
+create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 7.6  -waveform {0 3.8}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SYS_2x_CLK]
@@ -278,14 +279,16 @@ set_clock_transition -min -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -min -rise 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SYS_CLK]
-create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+#create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 5.0  -waveform {0 2.5}
 set_clock_uncertainty -setup 0.1  [get_clocks SDRAM_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SDRAM_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -min -rise 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -max -fall 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SDRAM_CLK]
-create_clock -name v_SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+#create_clock -name v_SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+create_clock -name v_SDRAM_CLK  -period 5.0  -waveform {0 2.5}
 set_clock_uncertainty -setup 0.1  [get_clocks v_SDRAM_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_SDRAM_CLK]
 create_generated_clock [get_ports sd_CK] -name SD_DDR_CLK -source [get_ports sdram_clk] -combinational
@@ -801,3 +804,21 @@ if { [info exists synopsys_program_name] == 1} {
 	set_voltage 0.75  -min 0.75  -object_list VDD
 	set_voltage 0.95  -min 0.95  -object_list VDDH
 }
+
+# Charan Reddy - clock to clock false paths
+set_false_path -from PCI_CLK    -to SYS_2x_CLK
+set_false_path -from SYS_2x_CLK -to PCI_CLK
+set_false_path -from PCI_CLK    -to SDRAM_CLK 
+set_false_path -from SDRAM_CLK  -to PCI_CLK 
+set_false_path -from SDRAM_CLK  -to SYS_2x_CLK
+set_false_path -from SYS_2x_CLK -to SDRAM_CLK 
+
+# Charan Reddy - MCP on divided clock 
+# Fast to slow
+set_multicycle_path -setup 2 -from SYS_2x_CLK -to SYS_CLK -start
+set_multicycle_path -hold  1 -from SYS_2x_CLK -to SYS_CLK -start
+
+# Slow to Fast
+set_multicycle_path -setup 2 -from SYS_CLK -to SYS_2x_CLK -end
+set_multicycle_path -hold  1 -from SYS_CLK -to SYS_2x_CLK -end
+

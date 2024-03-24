@@ -32,7 +32,7 @@ set pad_design 0
 set design_size {1000 644 }
 set design_io_border 10
 set dc_floorplanning 1
-set enable_dft 0
+set enable_dft 1
 set innovus_enable_manual_macro_placement 1
 set split_constraints 0
 
@@ -43,8 +43,8 @@ set rtl_list [list ../rtl/$top_design.sv ]
 
 set slow_corner "ss0p75vn40c ss0p75vn40c_i0p95v ss0p75vn40c_i0p75v ss0p95vn40c ss0p95vn40c_i0p75v"
 set fast_corner "ff0p95vn40c ff0p95vn40c_i1p16v ff0p95vn40c_i0p95v ff1p16vn40c ff1p16vn40c_i1p16v ff1p16vn40c_i0p95v"
-set slow_metal Cmax.tlup_-40
-set fast_metal Cmin.tlup_-40
+set slow_metal 1p9m_Cmax_-40
+set fast_metal 1p9m_Cmax_-40
 
 set synth_corners $slow_corner
 set synth_corners_slow $slow_corner
