@@ -264,7 +264,7 @@ create_clock -name v_PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_latency 0.5  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -setup 0.1  [get_clocks v_PCI_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_PCI_CLK]
-create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 2.4  -waveform {0 1.2}
+create_clock [get_ports sys_2x_clk]  -name SYS_2x_CLK  -period 8.0  -waveform {0 4}
 set_clock_uncertainty -setup 0.1  [get_clocks SYS_2x_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SYS_2x_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SYS_2x_CLK]
@@ -801,3 +801,4 @@ if { [info exists synopsys_program_name] == 1} {
 	set_voltage 0.75  -min 0.75  -object_list VDD
 	set_voltage 0.95  -min 0.95  -object_list VDDH
 }
+set_false_path -from SDRAM_CLK -to SD_DDR_CLK

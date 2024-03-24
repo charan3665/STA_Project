@@ -1,0 +1,2027 @@
+Warning: Derate summary report is only shown for full_clock_expanded paths. (UITE-431)
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-slack_lesser_than 0.0000
+	-max_paths 10000
+	-transition_time
+	-capacitance
+	-crosstalk_delta
+	-derate
+	-sort_by slack
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Thu Mar 21 17:05:51 2024
+****************************************
+
+
+  Startpoint: sd_DQ_in[13]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[13] (in)                                  0.0171                     0.0083 &   2.1583 r
+  sd_DQ_in[13] (net)           2   7.8660 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_/D (SDFFNX1_HVT)
+                                           -0.0028   0.0171   1.0000  -0.0025  -0.0017 &   2.1565 r
+  data arrival time                                                                        2.1565
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2428     2.2928
+  clock reconvergence pessimism                                                 0.0000     2.2928
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_/CLK (SDFFNX1_HVT)                                 2.2928 f
+  library hold time                                           1.0000           -0.0069     2.2859
+  data required time                                                                       2.2859
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2859
+  data arrival time                                                                       -2.1565
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1293
+
+
+  Startpoint: sd_DQ_in[9]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_9_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[9] (in)                                   0.0211                     0.0102 &   2.1602 r
+  sd_DQ_in[9] (net)            2   9.5252 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_9_/D (SDFFNX1_HVT)
+                                           -0.0046   0.0212   1.0000  -0.0046  -0.0035 &   2.1567 r
+  data arrival time                                                                        2.1567
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2438     2.2938
+  clock reconvergence pessimism                                                 0.0000     2.2938
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_9_/CLK (SDFFNX1_HVT)                                  2.2938 f
+  library hold time                                           1.0000           -0.0078     2.2860
+  data required time                                                                       2.2860
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2860
+  data arrival time                                                                       -2.1567
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1293
+
+
+  Startpoint: sd_DQ_in[7]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_7_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[7] (in)                                   0.0178                     0.0086 &   2.1586 r
+  sd_DQ_in[7] (net)            2   8.1315 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_7_/D (SDFFNX1_HVT)
+                                           -0.0024   0.0178   1.0000  -0.0022  -0.0015 &   2.1571 r
+  data arrival time                                                                        2.1571
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2430     2.2930
+  clock reconvergence pessimism                                                 0.0000     2.2930
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_7_/CLK (SDFFNX1_HVT)                                  2.2930 f
+  library hold time                                           1.0000           -0.0071     2.2860
+  data required time                                                                       2.2860
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2860
+  data arrival time                                                                       -2.1571
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1288
+
+
+  Startpoint: sd_DQ_in[15]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_15_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[15] (in)                                  0.0173                     0.0084 &   2.1584 r
+  sd_DQ_in[15] (net)           2   7.9547 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_15_/D (SDFFNX1_HVT)
+                                           -0.0011   0.0174   1.0000  -0.0010  -0.0002 &   2.1581 r
+  data arrival time                                                                        2.1581
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2433     2.2933
+  clock reconvergence pessimism                                                 0.0000     2.2933
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_15_/CLK (SDFFNX1_HVT)                                 2.2933 f
+  library hold time                                           1.0000           -0.0069     2.2864
+  data required time                                                                       2.2864
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2864
+  data arrival time                                                                       -2.1581
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1282
+
+
+  Startpoint: sd_DQ_in[16]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_16_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[16] (in)                                  0.0304                     0.0147 &   2.1647 r
+  sd_DQ_in[16] (net)           2  13.2540 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_16_/D (SDFFNX1_HVT)
+                                           -0.0132   0.0305   1.0000  -0.0117  -0.0098 &   2.1549 r
+  data arrival time                                                                        2.1549
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2423     2.2923
+  clock reconvergence pessimism                                                 0.0000     2.2923
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_16_/CLK (SDFFNX1_HVT)                                 2.2923 f
+  library hold time                                           1.0000           -0.0101     2.2822
+  data required time                                                                       2.2822
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2822
+  data arrival time                                                                       -2.1549
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1273
+
+
+  Startpoint: sd_DQ_in[29]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_29_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[29] (in)                                  0.0239                     0.0117 &   2.1617 r
+  sd_DQ_in[29] (net)           2  10.6885 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_29_/D (SDFFNX1_HVT)
+                                           -0.0070   0.0240   1.0000  -0.0061  -0.0050 &   2.1567 r
+  data arrival time                                                                        2.1567
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2417     2.2917
+  clock reconvergence pessimism                                                 0.0000     2.2917
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_29_/CLK (SDFFNX1_HVT)                                 2.2917 f
+  library hold time                                           1.0000           -0.0085     2.2832
+  data required time                                                                       2.2832
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2832
+  data arrival time                                                                       -2.1567
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1265
+
+
+  Startpoint: sd_DQ_in[5]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_5_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[5] (in)                                   0.0241                     0.0117 &   2.1617 r
+  sd_DQ_in[5] (net)            2  10.7449 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_5_/D (SDFFNX1_HVT)
+                                           -0.0047   0.0242   1.0000  -0.0038  -0.0026 &   2.1591 r
+  data arrival time                                                                        2.1591
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2441     2.2941
+  clock reconvergence pessimism                                                 0.0000     2.2941
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_5_/CLK (SDFFNX1_HVT)                                  2.2941 f
+  library hold time                                           1.0000           -0.0086     2.2855
+  data required time                                                                       2.2855
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2855
+  data arrival time                                                                       -2.1591
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1264
+
+
+  Startpoint: sd_DQ_in[3]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_3_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[3] (in)                                   0.0187                     0.0089 &   2.1589 r
+  sd_DQ_in[3] (net)            2   8.5495 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_3_/D (SDFFNX1_HVT)
+                                            0.0000   0.0188   1.0000   0.0000   0.0009 &   2.1599 r
+  data arrival time                                                                        2.1599
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2435     2.2935
+  clock reconvergence pessimism                                                 0.0000     2.2935
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_3_/CLK (SDFFNX1_HVT)                                  2.2935 f
+  library hold time                                           1.0000           -0.0073     2.2863
+  data required time                                                                       2.2863
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2863
+  data arrival time                                                                       -2.1599
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1264
+
+
+  Startpoint: sd_DQ_in[22]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_22_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[22] (in)                                  0.0260                     0.0127 &   2.1627 r
+  sd_DQ_in[22] (net)           2  11.5416 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_22_/D (SDFFNX1_HVT)
+                                           -0.0100   0.0261   1.0000  -0.0092  -0.0079 &   2.1548 r
+  data arrival time                                                                        2.1548
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2398     2.2898
+  clock reconvergence pessimism                                                 0.0000     2.2898
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_22_/CLK (SDFFNX1_HVT)                                 2.2898 f
+  library hold time                                           1.0000           -0.0091     2.2808
+  data required time                                                                       2.2808
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2808
+  data arrival time                                                                       -2.1548
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1260
+
+
+  Startpoint: sd_DQ_in[25]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_25_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[25] (in)                                  0.0275                     0.0123 &   0.1123 f
+  sd_DQ_in[25] (net)           2   7.1093 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_25_/D (SDFFX2_HVT)
+                                           -0.0079   0.0276   1.0000  -0.0069  -0.0064 &   0.1059 f
+  data arrival time                                                                        0.1059
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2525     0.2525
+  clock reconvergence pessimism                                                 0.0000     0.2525
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_25_/CLK (SDFFX2_HVT)                                  0.2525 r
+  library hold time                                           1.0000           -0.0210     0.2315
+  data required time                                                                       0.2315
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2315
+  data arrival time                                                                       -0.1059
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1256
+
+
+  Startpoint: sd_DQ_in[2]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_2_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[2] (in)                                   0.0215                     0.0105 &   2.1605 r
+  sd_DQ_in[2] (net)            2   9.6504 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_2_/D (SDFFNX1_HVT)
+                                           -0.0076   0.0215   1.0000  -0.0073  -0.0063 &   2.1542 r
+  data arrival time                                                                        2.1542
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2373     2.2873
+  clock reconvergence pessimism                                                 0.0000     2.2873
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_2_/CLK (SDFFNX1_HVT)                                  2.2873 f
+  library hold time                                           1.0000           -0.0080     2.2793
+  data required time                                                                       2.2793
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2793
+  data arrival time                                                                       -2.1542
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1251
+
+
+  Startpoint: sd_DQ_in[24]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_24_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[24] (in)                                  0.0242                     0.0118 &   2.1618 r
+  sd_DQ_in[24] (net)           2  10.8039 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_24_/D (SDFFNX1_HVT)
+                                           -0.0090   0.0243   1.0000  -0.0085  -0.0073 &   2.1545 r
+  data arrival time                                                                        2.1545
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2383     2.2883
+  clock reconvergence pessimism                                                 0.0000     2.2883
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_24_/CLK (SDFFNX1_HVT)                                 2.2883 f
+  library hold time                                           1.0000           -0.0086     2.2796
+  data required time                                                                       2.2796
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2796
+  data arrival time                                                                       -2.1545
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1251
+
+
+  Startpoint: sd_DQ_in[30]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_30_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[30] (in)                                  0.0185                     0.0091 &   2.1591 r
+  sd_DQ_in[30] (net)           2   8.4750 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_30_/D (SDFFNX1_HVT)
+                                           -0.0063   0.0186   1.0000  -0.0059  -0.0052 &   2.1539 r
+  data arrival time                                                                        2.1539
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2356     2.2856
+  clock reconvergence pessimism                                                 0.0000     2.2856
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_30_/CLK (SDFFNX1_HVT)                                 2.2856 f
+  library hold time                                           1.0000           -0.0074     2.2782
+  data required time                                                                       2.2782
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2782
+  data arrival time                                                                       -2.1539
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1244
+
+
+  Startpoint: sd_DQ_in[25]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_25_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[25] (in)                                  0.0152                     0.0077 &   2.1577 r
+  sd_DQ_in[25] (net)           2   7.1101 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_25_/D (SDFFNX1_RVT)
+                                           -0.0035   0.0152   1.0000  -0.0032  -0.0026 &   2.1551 r
+  data arrival time                                                                        2.1551
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2434     2.2934
+  clock reconvergence pessimism                                                 0.0000     2.2934
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_25_/CLK (SDFFNX1_RVT)                                 2.2934 f
+  library hold time                                           1.0000           -0.0145     2.2790
+  data required time                                                                       2.2790
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2790
+  data arrival time                                                                       -2.1551
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1239
+
+
+  Startpoint: sd_DQ_in[23]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_23_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[23] (in)                                  0.0234                     0.0103 &   0.1103 f
+  sd_DQ_in[23] (net)           2   6.0531 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_23_/D (SDFFX2_HVT)
+                                           -0.0018   0.0234   1.0000  -0.0015  -0.0010 &   0.1092 f
+  data arrival time                                                                        0.1092
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2524     0.2524
+  clock reconvergence pessimism                                                 0.0000     0.2524
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_23_/CLK (SDFFX2_HVT)                                  0.2524 r
+  library hold time                                           1.0000           -0.0200     0.2323
+  data required time                                                                       0.2323
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2323
+  data arrival time                                                                       -0.1092
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1231
+
+
+  Startpoint: sd_DQ_in[31]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_31_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[31] (in)                                  0.0203                     0.0099 &   2.1599 r
+  sd_DQ_in[31] (net)           2   9.1860 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_31_/D (SDFFNX1_RVT)
+                                           -0.0069   0.0204   1.0000  -0.0066  -0.0057 &   2.1543 r
+  data arrival time                                                                        2.1543
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2417     2.2917
+  clock reconvergence pessimism                                                 0.0000     2.2917
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_31_/CLK (SDFFNX1_RVT)                                 2.2917 f
+  library hold time                                           1.0000           -0.0144     2.2773
+  data required time                                                                       2.2773
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2773
+  data arrival time                                                                       -2.1543
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1231
+
+
+  Startpoint: sd_DQ_in[6]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_6_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[6] (in)                                   0.0195                     0.0094 &   2.1594 r
+  sd_DQ_in[6] (net)            2   8.8138 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_6_/D (SDFFNX1_HVT)
+                                           -0.0037   0.0195   1.0000  -0.0036  -0.0028 &   2.1567 r
+  data arrival time                                                                        2.1567
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2371     2.2871
+  clock reconvergence pessimism                                                 0.0000     2.2871
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_6_/CLK (SDFFNX1_HVT)                                  2.2871 f
+  library hold time                                           1.0000           -0.0075     2.2796
+  data required time                                                                       2.2796
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2796
+  data arrival time                                                                       -2.1567
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1229
+
+
+  Startpoint: sd_DQ_in[23]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_23_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[23] (in)                                  0.0126                     0.0067 &   2.1567 r
+  sd_DQ_in[23] (net)           2   6.0539 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_23_/D (SDFFNX1_RVT)
+                                           -0.0010   0.0127   1.0000  -0.0008  -0.0003 &   2.1564 r
+  data arrival time                                                                        2.1564
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2433     2.2933
+  clock reconvergence pessimism                                                 0.0000     2.2933
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_23_/CLK (SDFFNX1_RVT)                                 2.2933 f
+  library hold time                                           1.0000           -0.0145     2.2788
+  data required time                                                                       2.2788
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2788
+  data arrival time                                                                       -2.1564
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1224
+
+
+  Startpoint: sd_DQ_in[12]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_12_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[12] (in)                                  0.0234                     0.0114 &   2.1614 r
+  sd_DQ_in[12] (net)           2  10.4729 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_12_/D (SDFFNX1_HVT)
+                                           -0.0056   0.0234   1.0000  -0.0049  -0.0038 &   2.1576 r
+  data arrival time                                                                        2.1576
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2382     2.2882
+  clock reconvergence pessimism                                                 0.0000     2.2882
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_12_/CLK (SDFFNX1_HVT)                                 2.2882 f
+  library hold time                                           1.0000           -0.0084     2.2797
+  data required time                                                                       2.2797
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2797
+  data arrival time                                                                       -2.1576
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1221
+
+
+  Startpoint: sd_DQ_in[27]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_27_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[27] (in)                                  0.0216                     0.0104 &   2.1604 r
+  sd_DQ_in[27] (net)           2   9.7003 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_27_/D (SDFFNX1_HVT)
+                                            0.0000   0.0216   1.0000   0.0000   0.0012 &   2.1615 r
+  data arrival time                                                                        2.1615
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2416     2.2916
+  clock reconvergence pessimism                                                 0.0000     2.2916
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_27_/CLK (SDFFNX1_HVT)                                 2.2916 f
+  library hold time                                           1.0000           -0.0080     2.2836
+  data required time                                                                       2.2836
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2836
+  data arrival time                                                                       -2.1615
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1221
+
+
+  Startpoint: sd_DQ_in[11]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_11_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[11] (in)                                  0.0158                     0.0078 &   2.1578 r
+  sd_DQ_in[11] (net)           2   7.3092 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_11_/D (SDFFNX1_RVT)
+                                           -0.0013   0.0159   1.0000  -0.0010  -0.0002 &   2.1575 r
+  data arrival time                                                                        2.1575
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2439     2.2939
+  clock reconvergence pessimism                                                 0.0000     2.2939
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_11_/CLK (SDFFNX1_RVT)                                 2.2939 f
+  library hold time                                           1.0000           -0.0144     2.2795
+  data required time                                                                       2.2795
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2795
+  data arrival time                                                                       -2.1575
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1219
+
+
+  Startpoint: sd_DQ_in[21]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_21_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[21] (in)                                  0.0158                     0.0078 &   2.1578 r
+  sd_DQ_in[21] (net)           2   7.3385 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_21_/D (SDFFNX1_RVT)
+                                           -0.0020   0.0158   1.0000  -0.0018  -0.0012 &   2.1567 r
+  data arrival time                                                                        2.1567
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2428     2.2928
+  clock reconvergence pessimism                                                 0.0000     2.2928
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_21_/CLK (SDFFNX1_RVT)                                 2.2928 f
+  library hold time                                           1.0000           -0.0144     2.2783
+  data required time                                                                       2.2783
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2783
+  data arrival time                                                                       -2.1567
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1217
+
+
+  Startpoint: sd_DQ_in[1]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_1_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[1] (in)                                   0.0223                     0.0108 &   2.1608 r
+  sd_DQ_in[1] (net)            2  10.0209 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_1_/D (SDFFNX1_RVT)
+                                           -0.0025   0.0224   1.0000  -0.0028  -0.0015 &   2.1592 r
+  data arrival time                                                                        2.1592
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2440     2.2940
+  clock reconvergence pessimism                                                 0.0000     2.2940
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_1_/CLK (SDFFNX1_RVT)                                  2.2940 f
+  library hold time                                           1.0000           -0.0143     2.2797
+  data required time                                                                       2.2797
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2797
+  data arrival time                                                                       -2.1592
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1204
+
+
+  Startpoint: sd_DQ_in[19]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_19_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[19] (in)                                  0.0170                     0.0082 &   2.1582 r
+  sd_DQ_in[19] (net)           2   7.8425 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_19_/D (SDFFNX1_RVT)
+                                            0.0000   0.0171   1.0000   0.0000   0.0008 &   2.1591 r
+  data arrival time                                                                        2.1591
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2438     2.2938
+  clock reconvergence pessimism                                                 0.0000     2.2938
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_19_/CLK (SDFFNX1_RVT)                                 2.2938 f
+  library hold time                                           1.0000           -0.0144     2.2794
+  data required time                                                                       2.2794
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2794
+  data arrival time                                                                       -2.1591
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1203
+
+
+  Startpoint: sd_DQ_in[26]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_26_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[26] (in)                                  0.0218                     0.0105 &   2.1605 r
+  sd_DQ_in[26] (net)           2   9.8034 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_26_/D (SDFFNX1_HVT)
+                                           -0.0011   0.0218   1.0000  -0.0009   0.0001 &   2.1607 r
+  data arrival time                                                                        2.1607
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2387     2.2887
+  clock reconvergence pessimism                                                 0.0000     2.2887
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_26_/CLK (SDFFNX1_HVT)                                 2.2887 f
+  library hold time                                           1.0000           -0.0081     2.2806
+  data required time                                                                       2.2806
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2806
+  data arrival time                                                                       -2.1607
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1199
+
+
+  Startpoint: sd_DQ_in[31]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_31_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[31] (in)                                  0.0358                     0.0165 &   0.1165 f
+  sd_DQ_in[31] (net)           2   9.1852 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_31_/D (SDFFX1_HVT)
+                                           -0.0138   0.0358   1.0000  -0.0127  -0.0118 &   0.1048 f
+  data arrival time                                                                        0.1048
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2508     0.2508
+  clock reconvergence pessimism                                                 0.0000     0.2508
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_31_/CLK (SDFFX1_HVT)                                  0.2508 r
+  library hold time                                           1.0000           -0.0272     0.2236
+  data required time                                                                       0.2236
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2236
+  data arrival time                                                                       -0.1048
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1188
+
+
+  Startpoint: sd_DQ_in[1]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_1_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[1] (in)                                   0.0223                     0.0108 &   0.1108 r
+  sd_DQ_in[1] (net)            2  10.0209 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_1_/D (SDFFX2_HVT)
+                                           -0.0025   0.0224   1.0000  -0.0028  -0.0015 &   0.1092 r
+  data arrival time                                                                        0.1092
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2531     0.2531
+  clock reconvergence pessimism                                                 0.0000     0.2531
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_1_/CLK (SDFFX2_HVT)                                   0.2531 r
+  library hold time                                           1.0000           -0.0252     0.2279
+  data required time                                                                       0.2279
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2279
+  data arrival time                                                                       -0.1092
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1187
+
+
+  Startpoint: sd_DQ_in[10]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_10_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[10] (in)                                  0.0268                     0.0128 &   2.1628 r
+  sd_DQ_in[10] (net)           2  11.7552 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_10_/D (SDFFNX1_HVT)
+                                            0.0000   0.0270   1.0000   0.0000   0.0018 &   2.1646 r
+  data arrival time                                                                        2.1646
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2421     2.2921
+  clock reconvergence pessimism                                                 0.0000     2.2921
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_10_/CLK (SDFFNX1_HVT)                                 2.2921 f
+  library hold time                                           1.0000           -0.0092     2.2829
+  data required time                                                                       2.2829
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2829
+  data arrival time                                                                       -2.1646
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1183
+
+
+  Startpoint: sd_DQ_in[3]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_3_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[3] (in)                                   0.0187                     0.0089 &   0.1089 r
+  sd_DQ_in[3] (net)            2   8.5495 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_3_/D (SDFFX2_HVT)
+                                            0.0000   0.0188   1.0000   0.0000   0.0009 &   0.1099 r
+  data arrival time                                                                        0.1099
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2524     0.2524
+  clock reconvergence pessimism                                                 0.0000     0.2524
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_3_/CLK (SDFFX2_HVT)                                   0.2524 r
+  library hold time                                           1.0000           -0.0244     0.2280
+  data required time                                                                       0.2280
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2280
+  data arrival time                                                                       -0.1099
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1181
+
+
+  Startpoint: sd_DQ_in[8]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_8_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[8] (in)                                   0.0182                     0.0088 &   2.1588 r
+  sd_DQ_in[8] (net)            2   8.2838 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_8_/D (SDFFNX1_RVT)
+                                           -0.0029   0.0183   1.0000  -0.0027  -0.0017 &   2.1570 r
+  data arrival time                                                                        2.1570
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2393     2.2893
+  clock reconvergence pessimism                                                 0.0000     2.2893
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_8_/CLK (SDFFNX1_RVT)                                  2.2893 f
+  library hold time                                           1.0000           -0.0144     2.2749
+  data required time                                                                       2.2749
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2749
+  data arrival time                                                                       -2.1570
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1179
+
+
+  Startpoint: sd_DQ_in[11]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_11_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[11] (in)                                  0.0158                     0.0078 &   0.1078 r
+  sd_DQ_in[11] (net)           2   7.3092 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_11_/D (SDFFX1_HVT)
+                                           -0.0013   0.0159   1.0000  -0.0010  -0.0002 &   0.1075 r
+  data arrival time                                                                        0.1075
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2529     0.2529
+  clock reconvergence pessimism                                                 0.0000     0.2529
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_11_/CLK (SDFFX1_HVT)                                  0.2529 r
+  library hold time                                           1.0000           -0.0276     0.2253
+  data required time                                                                       0.2253
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2253
+  data arrival time                                                                       -0.1075
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1178
+
+
+  Startpoint: sd_DQ_in[24]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_24_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[24] (in)                                  0.0242                     0.0118 &   0.1118 r
+  sd_DQ_in[24] (net)           2  10.8039 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_24_/D (SDFFX2_HVT)
+                                           -0.0090   0.0243   1.0000  -0.0085  -0.0073 &   0.1045 r
+  data arrival time                                                                        0.1045
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2473     0.2473
+  clock reconvergence pessimism                                                 0.0000     0.2473
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_24_/CLK (SDFFX2_HVT)                                  0.2473 r
+  library hold time                                           1.0000           -0.0256     0.2217
+  data required time                                                                       0.2217
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2217
+  data arrival time                                                                       -0.1045
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1172
+
+
+  Startpoint: sd_DQ_in[13]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_13_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[13] (in)                                  0.0171                     0.0083 &   0.1083 r
+  sd_DQ_in[13] (net)           2   7.8660 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_13_/D (SDFFX1_HVT)
+                                           -0.0028   0.0171   1.0000  -0.0025  -0.0017 &   0.1065 r
+  data arrival time                                                                        0.1065
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2518     0.2518
+  clock reconvergence pessimism                                                 0.0000     0.2518
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_13_/CLK (SDFFX1_HVT)                                  0.2518 r
+  library hold time                                           1.0000           -0.0281     0.2237
+  data required time                                                                       0.2237
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2237
+  data arrival time                                                                       -0.1065
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1172
+
+
+  Startpoint: sd_DQ_in[21]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_21_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[21] (in)                                  0.0158                     0.0078 &   0.1078 r
+  sd_DQ_in[21] (net)           2   7.3385 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_21_/D (SDFFX1_HVT)
+                                           -0.0020   0.0158   1.0000  -0.0018  -0.0012 &   0.1067 r
+  data arrival time                                                                        0.1067
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2508     0.2508
+  clock reconvergence pessimism                                                 0.0000     0.2508
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_21_/CLK (SDFFX1_HVT)                                  0.2508 r
+  library hold time                                           1.0000           -0.0275     0.2233
+  data required time                                                                       0.2233
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2233
+  data arrival time                                                                       -0.1067
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1166
+
+
+  Startpoint: sd_DQ_in[7]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_7_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[7] (in)                                   0.0178                     0.0086 &   0.1086 r
+  sd_DQ_in[7] (net)            2   8.1315 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_7_/D (SDFFX1_HVT)
+                                           -0.0024   0.0178   1.0000  -0.0022  -0.0015 &   0.1071 r
+  data arrival time                                                                        0.1071
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2521     0.2521
+  clock reconvergence pessimism                                                 0.0000     0.2521
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_7_/CLK (SDFFX1_HVT)                                   0.2521 r
+  library hold time                                           1.0000           -0.0284     0.2236
+  data required time                                                                       0.2236
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2236
+  data arrival time                                                                       -0.1071
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1165
+
+
+  Startpoint: sd_DQ_in[14]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_14_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[14] (in)                                  0.0200                     0.0098 &   2.1598 r
+  sd_DQ_in[14] (net)           2   9.0541 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_14_/D (SDFFNX1_RVT)
+                                           -0.0035   0.0201   1.0000  -0.0032  -0.0023 &   2.1574 r
+  data arrival time                                                                        2.1574
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2382     2.2882
+  clock reconvergence pessimism                                                 0.0000     2.2882
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_14_/CLK (SDFFNX1_RVT)                                 2.2882 f
+  library hold time                                           1.0000           -0.0144     2.2737
+  data required time                                                                       2.2737
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2737
+  data arrival time                                                                       -2.1574
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1163
+
+
+  Startpoint: sd_DQ_in[20]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_20_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[20] (in)                                  0.0303                     0.0143 &   2.1643 r
+  sd_DQ_in[20] (net)           2  13.1049 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_20_/D (SDFFNX1_RVT)
+                                           -0.0030   0.0306   1.0000  -0.0029  -0.0004 &   2.1639 r
+  data arrival time                                                                        2.1639
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2442     2.2942
+  clock reconvergence pessimism                                                 0.0000     2.2942
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_20_/CLK (SDFFNX1_RVT)                                 2.2942 f
+  library hold time                                           1.0000           -0.0142     2.2800
+  data required time                                                                       2.2800
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2800
+  data arrival time                                                                       -2.1639
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1161
+
+
+  Startpoint: sd_DQ_in[28]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_28_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[28] (in)                                  0.0145                     0.0075 &   2.1575 r
+  sd_DQ_in[28] (net)           2   6.8744 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_28_/D (SDFFNX1_RVT)
+                                           -0.0049   0.0146   1.0000  -0.0047  -0.0042 &   2.1533 r
+  data arrival time                                                                        2.1533
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2339     2.2839
+  clock reconvergence pessimism                                                 0.0000     2.2839
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_28_/CLK (SDFFNX1_RVT)                                 2.2839 f
+  library hold time                                           1.0000           -0.0147     2.2693
+  data required time                                                                       2.2693
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2693
+  data arrival time                                                                       -2.1533
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1160
+
+
+  Startpoint: sd_DQ_in[9]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_9_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[9] (in)                                   0.0211                     0.0102 &   0.1102 r
+  sd_DQ_in[9] (net)            2   9.5252 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_9_/D (SDFFX1_HVT)
+                                           -0.0046   0.0212   1.0000  -0.0046  -0.0035 &   0.1067 r
+  data arrival time                                                                        0.1067
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2525     0.2525
+  clock reconvergence pessimism                                                 0.0000     0.2525
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_9_/CLK (SDFFX1_HVT)                                   0.2525 r
+  library hold time                                           1.0000           -0.0299     0.2226
+  data required time                                                                       0.2226
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2226
+  data arrival time                                                                       -0.1067
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1159
+
+
+  Startpoint: sd_DQ_in[15]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_15_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[15] (in)                                  0.0173                     0.0084 &   0.1084 r
+  sd_DQ_in[15] (net)           2   7.9547 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_15_/D (SDFFX1_HVT)
+                                           -0.0011   0.0174   1.0000  -0.0010  -0.0003 &   0.1081 r
+  data arrival time                                                                        0.1081
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2521     0.2521
+  clock reconvergence pessimism                                                 0.0000     0.2521
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_15_/CLK (SDFFX1_HVT)                                  0.2521 r
+  library hold time                                           1.0000           -0.0282     0.2238
+  data required time                                                                       0.2238
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2238
+  data arrival time                                                                       -0.1081
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1157
+
+
+  Startpoint: sd_DQ_in[19]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_19_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[19] (in)                                  0.0170                     0.0082 &   0.1082 r
+  sd_DQ_in[19] (net)           2   7.8425 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_19_/D (SDFFX1_HVT)
+                                            0.0000   0.0171   1.0000   0.0000   0.0008 &   0.1091 r
+  data arrival time                                                                        0.1091
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2529     0.2529
+  clock reconvergence pessimism                                                 0.0000     0.2529
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_19_/CLK (SDFFX1_HVT)                                  0.2529 r
+  library hold time                                           1.0000           -0.0281     0.2248
+  data required time                                                                       0.2248
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2248
+  data arrival time                                                                       -0.1091
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1157
+
+
+  Startpoint: sd_DQ_in[0]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_0_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[0] (in)                                   0.0137                     0.0071 &   2.1571 r
+  sd_DQ_in[0] (net)            2   6.5063 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_0_/D (SDFFNX1_RVT)
+                                           -0.0019   0.0138   1.0000  -0.0018  -0.0013 &   2.1559 r
+  data arrival time                                                                        2.1559
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2359     2.2859
+  clock reconvergence pessimism                                                 0.0000     2.2859
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_0_/CLK (SDFFNX1_RVT)                                  2.2859 f
+  library hold time                                           1.0000           -0.0146     2.2713
+  data required time                                                                       2.2713
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2713
+  data arrival time                                                                       -2.1559
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1155
+
+
+  Startpoint: sd_DQ_in[14]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_14_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[14] (in)                                  0.0200                     0.0098 &   0.1098 r
+  sd_DQ_in[14] (net)           2   9.0541 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_14_/D (SDFFX2_HVT)
+                                           -0.0035   0.0201   1.0000  -0.0032  -0.0023 &   0.1074 r
+  data arrival time                                                                        0.1074
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2473     0.2473
+  clock reconvergence pessimism                                                 0.0000     0.2473
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_14_/CLK (SDFFX2_HVT)                                  0.2473 r
+  library hold time                                           1.0000           -0.0247     0.2227
+  data required time                                                                       0.2227
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2227
+  data arrival time                                                                       -0.1074
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1152
+
+
+  Startpoint: sd_DQ_in[4]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_4_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[4] (in)                                   0.0160                     0.0079 &   2.1579 r
+  sd_DQ_in[4] (net)            2   7.4137 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_4_/D (SDFFNX1_RVT)
+                                           -0.0007   0.0160   1.0000  -0.0006   0.0001 &   2.1580 r
+  data arrival time                                                                        2.1580
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2375     2.2875
+  clock reconvergence pessimism                                                 0.0000     2.2875
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_4_/CLK (SDFFNX1_RVT)                                  2.2875 f
+  library hold time                                           1.0000           -0.0145     2.2730
+  data required time                                                                       2.2730
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2730
+  data arrival time                                                                       -2.1580
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1150
+
+
+  Startpoint: sd_DQ_in[28]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_28_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[28] (in)                                  0.0265                     0.0118 &   0.1118 f
+  sd_DQ_in[28] (net)           2   6.8736 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_28_/D (SDFFX1_HVT)
+                                           -0.0091   0.0266   1.0000  -0.0090  -0.0085 &   0.1034 f
+  data arrival time                                                                        0.1034
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2431     0.2431
+  clock reconvergence pessimism                                                 0.0000     0.2431
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_28_/CLK (SDFFX1_HVT)                                  0.2431 r
+  library hold time                                           1.0000           -0.0249     0.2183
+  data required time                                                                       0.2183
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2183
+  data arrival time                                                                       -0.1034
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1149
+
+
+  Startpoint: sd_DQ_in[12]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_12_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[12] (in)                                  0.0234                     0.0114 &   0.1114 r
+  sd_DQ_in[12] (net)           2  10.4729 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_12_/D (SDFFX2_HVT)
+                                           -0.0056   0.0234   1.0000  -0.0049  -0.0038 &   0.1076 r
+  data arrival time                                                                        0.1076
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2473     0.2473
+  clock reconvergence pessimism                                                 0.0000     0.2473
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_12_/CLK (SDFFX2_HVT)                                  0.2473 r
+  library hold time                                           1.0000           -0.0254     0.2219
+  data required time                                                                       0.2219
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2219
+  data arrival time                                                                       -0.1076
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1143
+
+
+  Startpoint: sd_DQ_in[29]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_29_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[29] (in)                                  0.0239                     0.0117 &   0.1117 r
+  sd_DQ_in[29] (net)           2  10.6885 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_29_/D (SDFFX1_HVT)
+                                           -0.0070   0.0240   1.0000  -0.0061  -0.0050 &   0.1067 r
+  data arrival time                                                                        0.1067
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2508     0.2508
+  clock reconvergence pessimism                                                 0.0000     0.2508
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_29_/CLK (SDFFX1_HVT)                                  0.2508 r
+  library hold time                                           1.0000           -0.0312     0.2196
+  data required time                                                                       0.2196
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2196
+  data arrival time                                                                       -0.1067
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1129
+
+
+  Startpoint: sd_DQ_in[8]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_8_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[8] (in)                                   0.0182                     0.0088 &   0.1088 r
+  sd_DQ_in[8] (net)            2   8.2838 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_8_/D (SDFFX1_HVT)
+                                           -0.0029   0.0183   1.0000  -0.0027  -0.0017 &   0.1070 r
+  data arrival time                                                                        0.1070
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2484     0.2484
+  clock reconvergence pessimism                                                 0.0000     0.2484
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_8_/CLK (SDFFX1_HVT)                                   0.2484 r
+  library hold time                                           1.0000           -0.0286     0.2198
+  data required time                                                                       0.2198
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2198
+  data arrival time                                                                       -0.1070
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1128
+
+
+  Startpoint: sd_DQ_in[30]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_30_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[30] (in)                                  0.0332                     0.0151 &   0.1151 f
+  sd_DQ_in[30] (net)           2   8.5240 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_30_/D (SDFFX1_HVT)
+                                           -0.0128   0.0332   1.0000  -0.0119  -0.0112 &   0.1039 f
+  data arrival time                                                                        0.1039
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2431     0.2431
+  clock reconvergence pessimism                                                 0.0000     0.2431
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_30_/CLK (SDFFX1_HVT)                                  0.2431 r
+  library hold time                                           1.0000           -0.0265     0.2166
+  data required time                                                                       0.2166
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2166
+  data arrival time                                                                       -0.1039
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1127
+
+
+  Startpoint: sd_DQ_in[16]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_16_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[16] (in)                                  0.0519                     0.0252 &   0.1252 f
+  sd_DQ_in[16] (net)           2  13.3031 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_16_/D (SDFFX1_HVT)
+                                           -0.0246   0.0520   1.0000  -0.0217  -0.0199 &   0.1053 f
+  data arrival time                                                                        0.1053
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2508     0.2508
+  clock reconvergence pessimism                                                 0.0000     0.2508
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_16_/CLK (SDFFX1_HVT)                                  0.2508 r
+  library hold time                                           1.0000           -0.0328     0.2180
+  data required time                                                                       0.2180
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2180
+  data arrival time                                                                       -0.1053
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1127
+
+
+  Startpoint: sd_DQ_in[5]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_5_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[5] (in)                                   0.0241                     0.0117 &   0.1117 r
+  sd_DQ_in[5] (net)            2  10.7449 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_5_/D (SDFFX1_HVT)
+                                           -0.0047   0.0242   1.0000  -0.0038  -0.0026 &   0.1091 r
+  data arrival time                                                                        0.1091
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2532     0.2532
+  clock reconvergence pessimism                                                 0.0000     0.2532
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_5_/CLK (SDFFX1_HVT)                                   0.2532 r
+  library hold time                                           1.0000           -0.0313     0.2219
+  data required time                                                                       0.2219
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2219
+  data arrival time                                                                       -0.1091
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1127
+
+
+  Startpoint: sd_DQ_in[0]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_0_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[0] (in)                                   0.0252                     0.0111 &   0.1111 f
+  sd_DQ_in[0] (net)            2   6.5055 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_0_/D (SDFFX1_HVT)
+                                           -0.0040   0.0252   1.0000  -0.0037  -0.0032 &   0.1079 f
+  data arrival time                                                                        0.1079
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2450     0.2450
+  clock reconvergence pessimism                                                 0.0000     0.2450
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_0_/CLK (SDFFX1_HVT)                                   0.2450 r
+  library hold time                                           1.0000           -0.0245     0.2205
+  data required time                                                                       0.2205
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2205
+  data arrival time                                                                       -0.1079
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1126
+
+
+  Startpoint: sd_DQ_in[2]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_2_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[2] (in)                                   0.0378                     0.0177 &   0.1177 f
+  sd_DQ_in[2] (net)            2   9.6995 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_2_/D (SDFFX1_HVT)
+                                           -0.0132   0.0379   1.0000  -0.0126  -0.0117 &   0.1060 f
+  data arrival time                                                                        0.1060
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2457     0.2457
+  clock reconvergence pessimism                                                 0.0000     0.2457
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_2_/CLK (SDFFX1_HVT)                                   0.2457 r
+  library hold time                                           1.0000           -0.0280     0.2177
+  data required time                                                                       0.2177
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2177
+  data arrival time                                                                       -0.1060
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1117
+
+
+  Startpoint: sd_DQ_in[22]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_22_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[22] (in)                                  0.0260                     0.0127 &   0.1127 r
+  sd_DQ_in[22] (net)           2  11.5416 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_22_/D (SDFFX1_HVT)
+                                           -0.0100   0.0261   1.0000  -0.0092  -0.0079 &   0.1048 r
+  data arrival time                                                                        0.1048
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2484     0.2484
+  clock reconvergence pessimism                                                 0.0000     0.2484
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_22_/CLK (SDFFX1_HVT)                                  0.2484 r
+  library hold time                                           1.0000           -0.0322     0.2162
+  data required time                                                                       0.2162
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2162
+  data arrival time                                                                       -0.1048
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1115
+
+
+  Startpoint: sd_DQ_in[4]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_4_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[4] (in)                                   0.0160                     0.0079 &   0.1079 r
+  sd_DQ_in[4] (net)            2   7.4137 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_4_/D (SDFFX1_HVT)
+                                           -0.0007   0.0160   1.0000  -0.0006   0.0002 &   0.1080 r
+  data arrival time                                                                        0.1080
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2466     0.2466
+  clock reconvergence pessimism                                                 0.0000     0.2466
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_4_/CLK (SDFFX1_HVT)                                   0.2466 r
+  library hold time                                           1.0000           -0.0276     0.2189
+  data required time                                                                       0.2189
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2189
+  data arrival time                                                                       -0.1080
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1109
+
+
+  Startpoint: sd_DQ_in[6]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_6_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[6] (in)                                   0.0195                     0.0094 &   0.1094 r
+  sd_DQ_in[6] (net)            2   8.8138 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_6_/D (SDFFX1_HVT)
+                                           -0.0037   0.0195   1.0000  -0.0036  -0.0027 &   0.1067 r
+  data arrival time                                                                        0.1067
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2457     0.2457
+  clock reconvergence pessimism                                                 0.0000     0.2457
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_6_/CLK (SDFFX1_HVT)                                   0.2457 r
+  library hold time                                           1.0000           -0.0292     0.2165
+  data required time                                                                       0.2165
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2165
+  data arrival time                                                                       -0.1067
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1098
+
+
+  Startpoint: sd_DQ_in[27]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_27_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[27] (in)                                  0.0216                     0.0104 &   0.1104 r
+  sd_DQ_in[27] (net)           2   9.7003 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_27_/D (SDFFX1_HVT)
+                                            0.0000   0.0216   1.0000   0.0000   0.0012 &   0.1115 r
+  data arrival time                                                                        0.1115
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2507     0.2507
+  clock reconvergence pessimism                                                 0.0000     0.2507
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_27_/CLK (SDFFX1_HVT)                                  0.2507 r
+  library hold time                                           1.0000           -0.0302     0.2205
+  data required time                                                                       0.2205
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2205
+  data arrival time                                                                       -0.1115
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1090
+
+
+  Startpoint: sd_DQ_in[26]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_26_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[26] (in)                                  0.0218                     0.0105 &   0.1105 r
+  sd_DQ_in[26] (net)           2   9.8034 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_26_/D (SDFFX1_HVT)
+                                           -0.0011   0.0218   1.0000  -0.0009   0.0001 &   0.1107 r
+  data arrival time                                                                        0.1107
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2473     0.2473
+  clock reconvergence pessimism                                                 0.0000     0.2473
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_26_/CLK (SDFFX1_HVT)                                  0.2473 r
+  library hold time                                           1.0000           -0.0302     0.2171
+  data required time                                                                       0.2171
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2171
+  data arrival time                                                                       -0.1107
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1064
+
+
+  Startpoint: sd_DQ_in[10]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_10_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[10] (in)                                  0.0268                     0.0128 &   0.1128 r
+  sd_DQ_in[10] (net)           2  11.7552 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_10_/D (SDFFX1_HVT)
+                                            0.0000   0.0270   1.0000   0.0000   0.0018 &   0.1146 r
+  data arrival time                                                                        0.1146
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2508     0.2508
+  clock reconvergence pessimism                                                 0.0000     0.2508
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_10_/CLK (SDFFX1_HVT)                                  0.2508 r
+  library hold time                                           1.0000           -0.0326     0.2182
+  data required time                                                                       0.2182
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2182
+  data arrival time                                                                       -0.1146
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1036
+
+
+  Startpoint: sd_DQ_in[20]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_20_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 r
+  sd_DQ_in[20] (in)                                  0.0303                     0.0143 &   0.1143 r
+  sd_DQ_in[20] (net)           2  13.1049 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_20_/D (SDFFX1_HVT)
+                                           -0.0030   0.0306   1.0000  -0.0029  -0.0004 &   0.1139 r
+  data arrival time                                                                        0.1139
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2510     0.2510
+  clock reconvergence pessimism                                                 0.0000     0.2510
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_20_/CLK (SDFFX1_HVT)                                  0.2510 r
+  library hold time                                           1.0000           -0.0342     0.2169
+  data required time                                                                       0.2169
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2169
+  data arrival time                                                                       -0.1139
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.1030
+
+
+  Startpoint: sd_DQ_in[18]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_18_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[18] (in)                                  0.0045                     0.0022 &   2.1522 r
+  sd_DQ_in[18] (net)           1   1.4317 
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_inst_54265/A (NBUFFX4_HVT)
+                                            0.0000   0.0045   1.0000   0.0000   0.0000 &   2.1522 r
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_inst_54265/Y (NBUFFX4_HVT)
+                                                     0.0275   1.0000            0.0357 &   2.1879 r
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_59 (net)
+                               2  16.5599 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_18_/D (SDFFNX1_HVT)
+                                           -0.0012   0.0277   1.0000  -0.0002   0.0011 &   2.1890 r
+  data arrival time                                                                        2.1890
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2442     2.2942
+  clock reconvergence pessimism                                                 0.0000     2.2942
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_18_/CLK (SDFFNX1_HVT)                                 2.2942 f
+  library hold time                                           1.0000           -0.0094     2.2848
+  data required time                                                                       2.2848
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2848
+  data arrival time                                                                       -2.1890
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0958
+
+
+  Startpoint: sd_DQ_in[18]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_18_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[18] (in)                                  0.0064                     0.0027 &   0.1027 f
+  sd_DQ_in[18] (net)           1   1.4383 
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_inst_54265/A (NBUFFX4_HVT)
+                                            0.0000   0.0064   1.0000   0.0000   0.0000 &   0.1027 f
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_inst_54265/Y (NBUFFX4_HVT)
+                                                     0.0298   1.0000            0.0354 &   0.1381 f
+  I_SDRAM_TOP/I_SDRAM_IF/ZBUF_24_59 (net)
+                               2  16.6089 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_18_/D (SDFFX1_HVT)
+                                           -0.0010   0.0299   1.0000  -0.0002   0.0011 &   0.1393 f
+  data arrival time                                                                        0.1393
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2532     0.2532
+  clock reconvergence pessimism                                                 0.0000     0.2532
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_18_/CLK (SDFFX1_HVT)                                  0.2532 r
+  library hold time                                           1.0000           -0.0254     0.2278
+  data required time                                                                       0.2278
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2278
+  data arrival time                                                                       -0.1393
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0886
+
+
+  Startpoint: sd_DQ_in[17]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_17_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (rise edge)                      0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0000     0.0000
+  input external delay                                                          0.1000     0.1000 f
+  sd_DQ_in[17] (in)                                  0.0064                     0.0026 &   0.1026 f
+  sd_DQ_in[17] (net)           1   1.4058 
+  I_SDRAM_TOP/I_SDRAM_IF/U29/A (NBUFFX4_HVT)
+                                            0.0000   0.0064   1.0000   0.0000   0.0000 &   0.1027 f
+  I_SDRAM_TOP/I_SDRAM_IF/U29/Y (NBUFFX4_HVT)         0.0343   1.0000            0.0349 &   0.1375 f
+  I_SDRAM_TOP/I_SDRAM_IF/n9757 (net)
+                               2  17.5387 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_17_/D (SDFFX1_HVT)
+                                           -0.0021   0.0347   1.0000  -0.0013   0.0030 &   0.1406 f
+  data arrival time                                                                        0.1406
+
+  clock SDRAM_CLK (rise edge)                                                   0.0000     0.0000
+  clock network delay (propagated)                                              0.2510     0.2510
+  clock reconvergence pessimism                                                 0.0000     0.2510
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_0_reg_17_/CLK (SDFFX1_HVT)                                  0.2510 r
+  library hold time                                           1.0000           -0.0318     0.2193
+  data required time                                                                       0.2193
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.2193
+  data arrival time                                                                       -0.1406
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0787
+
+
+  Startpoint: sd_DQ_in[17]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_17_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                      0.0000                     2.0500     2.0500
+  clock network delay (ideal)                                                   0.0000     2.0500
+  input external delay                                                          0.1000     2.1500 r
+  sd_DQ_in[17] (in)                                  0.0045                     0.0021 &   2.1521 r
+  sd_DQ_in[17] (net)           1   1.3992 
+  I_SDRAM_TOP/I_SDRAM_IF/U29/A (NBUFFX4_HVT)
+                                            0.0000   0.0045   1.0000   0.0000   0.0000 &   2.1522 r
+  I_SDRAM_TOP/I_SDRAM_IF/U29/Y (NBUFFX4_HVT)         0.0313   1.0000            0.0357 &   2.1879 r
+  I_SDRAM_TOP/I_SDRAM_IF/n9757 (net)
+                               2  17.4897 
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_17_/D (SDFFNX1_HVT)
+                                           -0.0019   0.0313   1.0000  -0.0010   0.0031 &   2.1910 r
+  data arrival time                                                                        2.1910
+
+  clock SDRAM_CLK (fall edge)                                                   2.0500     2.0500
+  clock network delay (propagated)                                              0.2176     2.2676
+  clock reconvergence pessimism                                                 0.0000     2.2676
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_17_/CLK (SDFFNX1_HVT)                                 2.2676 f
+  library hold time                                           1.0000           -0.0146     2.2530
+  data required time                                                                       2.2530
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       2.2530
+  data arrival time                                                                       -2.1910
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0620
+
+
+1

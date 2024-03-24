@@ -1,0 +1,36 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> set top_design o
+o
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/pt_max.tcl
+Error: unknown command 'understand.' (CMD-005)
+Information: script '/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group9//ORCA_TOP.design_config.tcl'
+        stopped at line 4 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"understand."
+ -- End Extended Error Info
+Information: script '../scripts/pt_max.tcl'
+        stopped at line 5 due to error. (CMD-081)
+Extended error info:
+
+    while executing
+"understand."
+    (file "/u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group9//ORCA_TOP.design_config.tcl" line 4)
+    invoked from within
+"snps_cci_builtin_source  /u/sravanp/ECE581-2024/final-prj-ece581-finalprj-group9//ORCA_TOP.design_config.tcl"
+    invoked from within
+"source $topdir/$top_design.design_config.tcl"
+ -- End Extended Error Info
+pt_shell> exit
+Maximum memory usage for this session: 809.22 MB
+CPU usage for this session: 3 seconds 
+Elapsed time for this session: 121 seconds
+Diagnostics summary: 2 errors, 2 informationals
+
+Thank you for using pt_shell!
+

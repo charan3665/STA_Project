@@ -253,7 +253,7 @@ set_case_analysis 1 [get_ports test_mode]
 #set_case_analysis x [get_ports pll_bypass]
 set_case_analysis 0 [get_ports occ_bypass]
 set_case_analysis 0 [get_ports occ_reset]
-set_case_analysis 1 [get_ports scan_enable]
+set_case_analysis 0 [get_ports scan_enable]
 #create_voltage_area -name PD_RISC_CORE  -coordinate {582.92 10.032 1003.2 190.608}  -guard_band_x 0  -guard_band_y 0  [get_cells I_RISC_CORE]
 create_clock [get_ports pclk]  -name PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_uncertainty -setup 0.1  [get_clocks PCI_CLK]
@@ -824,3 +824,4 @@ set_timing_derate -late -cell_delay 1.05
 set_voltage 0  -min 0  -object_list VSS
 set_voltage 0.95  -min 0.95  -object_list VDD
 set_voltage 1.16  -min 1.16  -object_list VDDH
+set_false_path -from v_SDRAM_CLK -to SDRAM_CLK

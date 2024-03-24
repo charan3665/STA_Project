@@ -1,0 +1,260 @@
+Error: Library Compiler executable path is not set. (PT-063)
+setting auto_restore_mw_cel_lib_setup true
+pt_shell> o
+setting top_design to: 
+ORCA_TOP
+pt_shell> source ../scripts/dmsa.tcl
+Launching 8 Distributed Worker(s)
+   1] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   2] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   3] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   4] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   5] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   6] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   7] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   8] Launched : ssh mo /pkgs/synopsys/pts_vO-2018.06/pts/O-2018.06/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+  ---------------------------------------------------------------------------
+  Distributed farm creation timeout   : 21600 seconds
+  Waiting for   8 (of   8) workers    : Mon Mar 11 01:13:06 2024
+  Waiting for   0 (of   8) workers    : Mon Mar 11 01:13:16 2024
+  ---------------------------------------------------------------------------
+
+****************************************
+Report : host_usage
+Version: O-2018.06
+Date   : Mon Mar 11 01:13:17 2024
+****************************************
+
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              mo           8                       auto
+
+  Options Name     #    Host Name    Job ID    Process ID    Status
+  --------------------------------------------------------------------
+  my_opts1         1    mo           -         27590         ONLINE
+                   2    mo           -         27595         ONLINE
+                   3    mo           -         27591         ONLINE
+                   4    mo           -         27593         ONLINE
+                   5    mo           -         27592         ONLINE
+                   6    mo           -         27589         ONLINE
+                   7    mo           -         27594         ONLINE
+                   8    mo           -         27596         ONLINE
+
+  Usage limits (cores)
+
+  Options Name     #                                         Effective
+  --------------------------------------------------------------------
+  (local process)  -                                         4
+  my_opts1         1                                         4
+                   2                                         4
+                   3                                         4
+                   4                                         4
+                   5                                         4
+                   6                                         4
+                   7                                         4
+                   8                                         4
+  --------------------------------------------------------------------
+  Total                                                      32
+
+pt_shell> report_timing
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Mon Mar 11 01:14:00 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'test_worst'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'func_fastslow'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_slowfast'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_out_0_reg_19_
+               (rising edge-triggered flip-flop clocked by SDRAM_CLK)
+  Endpoint: sd_DQ_out[19]
+               (output port clocked by SD_DDR_CLK)
+  Last common pin: occ_int2/U2/Y
+  Path Group: SD_DDR_CLK
+  Path Type: max
+  Scenario: test_slowfast
+  Min Clock Paths Derating Factor : 0.95
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock SDRAM_CLK (rise edge)                             0.00       0.00
+  clock network delay (propagated)                        0.89       0.89
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_out_0_reg_19_/CLK (DFFARX1_HVT)
+                                                          0.00       0.89 r
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_out_0_reg_19_/Q (DFFARX1_HVT)
+                                                          1.31       2.20 r
+  I_SDRAM_TOP/I_SDRAM_IF/HFSBUF_32_358/Y (NBUFFX2_HVT)
+                                                          0.32       2.53 r
+  I_SDRAM_TOP/I_SDRAM_IF/U13020/Y (AO22X1_RVT)            0.22       2.75 r
+  I_SDRAM_TOP/I_SDRAM_IF/U328/Y (NBUFFX2_LVT)             0.12       2.87 r
+  sd_DQ_out[19] (out)                                     0.00       2.87 r
+  data arrival time                                                  2.87
+
+  clock SD_DDR_CLK (fall edge)                            2.05       2.05
+  clock network delay (propagated)                        0.51       2.56
+  clock reconvergence pessimism                           0.03       2.59
+  clock uncertainty                                      -0.10       2.49
+  output external delay                                  -0.75       1.74
+  data required time                                                 1.74
+  ------------------------------------------------------------------------------
+  data required time                                                 1.74
+  data arrival time                                                 -2.87
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1.13
+
+
+1
+pt_shell> report_timing -delay_type min
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -sort_by slack
+Design : multi-scenario design
+Version: O-2018.06
+Date   : Mon Mar 11 01:14:27 2024
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'test_fastslow'
+Started    : Command execution in scenario 'func_min'
+Started    : Command execution in scenario 'func_fastslow'
+Started    : Command execution in scenario 'func_max'
+Started    : Command execution in scenario 'func_slowfast'
+Started    : Command execution in scenario 'test_best'
+Started    : Command execution in scenario 'test_slowfast'
+Started    : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'test_fastslow'
+Succeeded  : Command execution in scenario 'test_slowfast'
+Succeeded  : Command execution in scenario 'test_worst'
+Succeeded  : Command execution in scenario 'func_max'
+Succeeded  : Command execution in scenario 'func_slowfast'
+Succeeded  : Command execution in scenario 'func_min'
+Succeeded  : Command execution in scenario 'test_best'
+Succeeded  : Command execution in scenario 'func_fastslow'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: sd_DQ_in[13]
+               (input port clocked by v_SDRAM_CLK)
+  Endpoint: I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_
+               (falling edge-triggered flip-flop clocked by SDRAM_CLK)
+  Path Group: SDRAM_CLK
+  Path Type: min
+  Scenario: func_fastslow
+  Max Clock Paths Derating Factor : 1.05
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock v_SDRAM_CLK (fall edge)                           2.05       2.05
+  clock network delay (ideal)                             0.00       2.05
+  input external delay                                    0.10       2.15 r
+  sd_DQ_in[13] (in)                                       0.01 &     2.16 r
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_/D (SDFFNX1_HVT)
+                                                         -0.00 &     2.16 r
+  data arrival time                                                  2.16
+
+  clock SDRAM_CLK (fall edge)                             2.05       2.05
+  clock network delay (propagated)                        0.24       2.29
+  clock reconvergence pessimism                           0.00       2.29
+  I_SDRAM_TOP/I_SDRAM_IF/DQ_in_1_reg_13_/CLK (SDFFNX1_HVT)           2.29 f
+  library hold time                                      -0.01       2.29
+  data required time                                                 2.29
+  ------------------------------------------------------------------------------
+  data required time                                                 2.29
+  data arrival time                                                 -2.16
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.13
+
+
+1
+pt_shell> exit
+Maximum memory usage for distributed processes:
+my_opts1        1   mo                 781.93 MB
+                2   mo                 786.61 MB
+                3   mo                 638.89 MB
+                4   mo                 633.84 MB
+                5   mo                 633.98 MB
+                6   mo                 790.72 MB
+                7   mo                 671.25 MB
+                8   mo                 669.14 MB
+CPU time usage for distributed processes:
+my_opts1        1   mo                 123 seconds
+                2   mo                 122 seconds
+                3   mo                 70 seconds
+                4   mo                 35 seconds
+                5   mo                 69 seconds
+                6   mo                 120 seconds
+                7   mo                 76 seconds
+                8   mo                 77 seconds
+Elapsed time for distributed processes:
+my_opts1        1   mo                 56135 seconds
+                2   mo                 56135 seconds
+                3   mo                 56135 seconds
+                4   mo                 56135 seconds
+                5   mo                 56135 seconds
+                6   mo                 56135 seconds
+                7   mo                 56135 seconds
+                8   mo                 56135 seconds
+Maximum memory usage for this session: 862.53 MB
+CPU usage for this session: 20 seconds 
+Elapsed time for this session: 56155 seconds
+Shutting down worker processes ...
+ Shutdown Process 1
+ Shutdown Process 2
+ Shutdown Process 3
+ Shutdown Process 4
+ Shutdown Process 5
+ Shutdown Process 6
+ Shutdown Process 7
+ Shutdown Process 8
+Diagnostics summary: 1 error, 22 informationals
+
+Thank you for using pt_shell!
+

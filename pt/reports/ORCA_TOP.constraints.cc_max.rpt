@@ -1,0 +1,131 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Mon Mar 11 01:13:33 2024
+****************************************
+
+
+   max_delay/setup ('SD_DDR_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   sd_DQ_out[19]                                            -1.125  (VIOLATED)
+   sd_DQ_out[11]                                            -1.121  (VIOLATED)
+   sd_DQ_out[1]                                             -1.111  (VIOLATED)
+   sd_DQ_out[15]                                            -1.111  (VIOLATED)
+   sd_DQ_out[26]                                            -1.106  (VIOLATED)
+   sd_DQ_out[3]                                             -1.094  (VIOLATED)
+   sd_DQ_out[4]                                             -1.092  (VIOLATED)
+   sd_DQ_out[22]                                            -1.063  (VIOLATED)
+   sd_DQ_out[27]                                            -0.844  (VIOLATED)
+   sd_DQ_out[0]                                             -0.838  (VIOLATED)
+   sd_DQ_out[17]                                            -0.833  (VIOLATED)
+   sd_DQ_out[30]                                            -0.832  (VIOLATED)
+   sd_DQ_out[31]                                            -0.831  (VIOLATED)
+   sd_DQ_out[2]                                             -0.830  (VIOLATED)
+   sd_DQ_out[6]                                             -0.830  (VIOLATED)
+   sd_DQ_out[10]                                            -0.830  (VIOLATED)
+   sd_DQ_out[12]                                            -0.830  (VIOLATED)
+   sd_DQ_out[13]                                            -0.830  (VIOLATED)
+   sd_DQ_out[16]                                            -0.830  (VIOLATED)
+   sd_DQ_out[18]                                            -0.830  (VIOLATED)
+   sd_DQ_out[21]                                            -0.830  (VIOLATED)
+   sd_DQ_out[24]                                            -0.830  (VIOLATED)
+   sd_DQ_out[29]                                            -0.830  (VIOLATED)
+   sd_DQ_out[14]                                            -0.830  (VIOLATED)
+   sd_DQ_out[28]                                            -0.830  (VIOLATED)
+   sd_DQ_out[8]                                             -0.830  (VIOLATED)
+   sd_DQ_out[5]                                             -0.828  (VIOLATED)
+   sd_DQ_out[25]                                            -0.826  (VIOLATED)
+   sd_DQ_out[9]                                             -0.826  (VIOLATED)
+   sd_DQ_out[20]                                            -0.826  (VIOLATED)
+   sd_DQ_out[7]                                             -0.699  (VIOLATED)
+   sd_DQ_out[23]                                            -0.682  (VIOLATED)
+   sd_A[5]                                                  -0.001  (VIOLATED)
+
+
+
+
+   max_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   ZBUF_64_inst_23314/Y       82.000        160.274        -78.274  (VIOLATED)
+   ZBUF_145_inst_23315/Y      82.000        160.274        -78.274  (VIOLATED)
+   HFSBUF_4_259/Y             82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_249/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_250/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_251/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_252/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_253/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_260/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_261/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_262/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_263/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_264/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_265/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_266/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_267/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_268/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_269/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_270/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_273/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_274/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_275/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_276/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_277/Y            82.000        100.004        -18.004  (VIOLATED)
+   HFSBUF_11_279/Y            82.000        100.004        -18.004  (VIOLATED)
+   I_PCI_TOP/HFSBUF_8_256/Y   82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_23321/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_53815/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_53936/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_53937/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_53938/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_53939/Y        82.000        100.004        -18.004  (VIOLATED)
+   ZBUF_4_inst_54303/Y        82.000        100.004        -18.004  (VIOLATED)
+
+
+   min_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[0]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[1]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[2]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[3]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[4]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[5]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[6]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_B_RAM/O2[7]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[8]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[9]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[10]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[11]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[12]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[13]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[14]
+                               0.100          0.011         -0.089  (VIOLATED)
+   I_RISC_CORE/I_REG_FILE_REG_FILE_D_RAM/O2[15]
+                               0.100          0.011         -0.089  (VIOLATED)
+
+
+1

@@ -1,0 +1,88 @@
+--------------------------------------------------------------------------------
+                            Clock Gating Style Checks
+--------------------------------------------------------------------------------
+No clock gating style defined yet.
+
+--------------------------------------------------------------------------------
+                         Target Library Subset Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                             Level Shifter Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                             Power Domain Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                               Always On Checks
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+                         Always On Checks Summary
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                 Design And Library Operating Condition Checks
+--------------------------------------------------------------------------------
+Error: Either no operating condition has been applied for the current design (warning MV-028), or the libraries have improper operating condition characteristics, as reported in warnings LIBSETUP-026 or LIBSETUP-027. (LIBSETUP-029)
+
+--------------------------------------------------------------------------------
+                        Cell Operating Condition Checks
+--------------------------------------------------------------------------------
+Error: A total of 1 cell has been detected with operating condition problems (LIBSETUP-050/051/052/053/054); Delay calculation will be incorrect if these problems are not fixed.  (LIBSETUP-022)
+The libraries that have been searched for suitable lib_cells are:
+  saed32io_wb_ss0p95v125c_2p25v.db:saed32io_wb_ss0p95v125c_2p25v (Voltage=0.950000V, Process=0.990000, Temperature =125.000000)
+  saed32sram_ss0p95v125c.db:saed32sram_ss0p95v125c (Voltage=0.950000V, Process=0.990000, Temperature =125.000000)
+  saed32pll_ss0p95v125c_2p25v.db:saed32pll_ss0p95v125c_2p25v (Voltage=0.950000V, Process=0.990000, Temperature =125.000000)
+  saed32rvt_ss0p75v125c.db:saed32rvt_ss0p75v125c (Voltage=0.750000V, Process=0.990000, Temperature =125.000000)
+  saed32lvt_ss0p75v125c.db:saed32lvt_ss0p75v125c (Voltage=0.750000V, Process=0.990000, Temperature =125.000000)
+  gtech.db:gtech (Voltage=5.000000V, Process=1.000000, Temperature =25.000000)
+
+
+--------------------------------------------------------------------------------
+           Power Domain and Operating Condition Consistency Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+--------------------------------------------------------------------------------
+                      Power/Ground Pin Connection Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                         Supply Operating Voltage Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                                 Model checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                          Retention Synthesis Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                          Isolation Synthesis Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                       Power Domains Root Cells Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+--------------------------------------------------------------------------------
+                                Analog Checks
+--------------------------------------------------------------------------------
+No Errors/Warnings Found.
+
+Please review report above for warnings and errors.
+0

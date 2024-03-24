@@ -788,3 +788,12 @@ set_timing_derate -late -cell_delay 1.05
 set_voltage 0  -min 0  -object_list VSS
 set_voltage 0.95  -min 0.95  -object_list VDD
 set_voltage 1.16  -min 1.16  -object_list VDDH
+
+#multicyclepaths
+#fasttoslow
+set_multicycle_path -setup 2 -from SYS_2x_CLK -to SYS_CLK -start
+set_multicycle_path -hold 1 -from SYS_2x_CLK -to SYS_CLK -start
+
+#slowtofast
+set_multicycle_path -setup 2 -from SYS_CLK -to SYS_2x_CLK -end
+set_multicycle_path -hold 1 -from SYS_CLK -to SYS_2x_CLK -end

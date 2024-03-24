@@ -12,8 +12,9 @@ read_verilog $topdir/apr/outputs/${top_design}.route2.vg.gz
 #read_verilog ../../apr/outputs/${top_design}.route2.vg
 current_design ${top_design}
 link
-set_app_var si_enable_analysis true
-read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$slow_metal.spef.gz
+set_app_var si_enable_analysis true    
+read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/ORCA_TOP.route2.Cmin.tlup_-40.spef   
+#read_parasitics -keep_capacitive_coupling $topdir/apr/outputs/${top_design}.route2.$slow_metal.spef.gz
 #read_parasitics -keep_capacitive_coupling ../../apr/outputs/${top_design}.route2.$slow_metal.spef
 
 set corner_name cc_min

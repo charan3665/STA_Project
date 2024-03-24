@@ -1,0 +1,108 @@
+****************************************
+Report : qor
+Design : ORCA_TOP
+Version: O-2018.06
+Date   : Mon Mar 11 00:58:27 2024
+****************************************
+
+  Timing Path Group '**clock_gating_default**' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                  28.555
+  Critical Path Slack:                    0.387
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'PCI_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            5
+  Critical Path Length:                  98.875
+  Critical Path Slack:                -2220.172
+  Total Negative Slack:             -188439.203
+  No. of Violating Paths:                   314
+  ---------------------------------------------
+
+  Timing Path Group 'SDRAM_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                 750.810
+  Critical Path Slack:               -11005.082
+  Total Negative Slack:            -2809390.750
+  No. of Violating Paths:                  2600
+  ---------------------------------------------
+
+  Timing Path Group 'SD_DDR_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            8
+  Critical Path Length:                 389.960
+  Critical Path Slack:                  378.238
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'SYS_2x_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            6
+  Critical Path Length:                   8.293
+  Critical Path Slack:                 -842.019
+  Total Negative Slack:              -24128.877
+  No. of Violating Paths:                   137
+  ---------------------------------------------
+
+  Timing Path Group 'SYS_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            8
+  Critical Path Length:                  12.229
+  Critical Path Slack:                -9234.059
+  Total Negative Slack:            -3336604.750
+  No. of Violating Paths:                  1710
+  ---------------------------------------------
+
+  Timing Path Group 'ate_clk' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                 753.854
+  Critical Path Slack:               -11005.081
+  Total Negative Slack:            -8655315.000
+  No. of Violating Paths:                  4914
+  ---------------------------------------------
+
+  Timing Path Group 'v_PCI_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                 801.253
+  Critical Path Slack:                  800.903
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                   63
+  Hierarchical Port Count:                 3315
+  Leaf Cell Count:                        45750
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:              67339.969
+  Total cell area:                   382659.375
+  Design Area:                       449999.344
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:           185085
+  sequential_clock_pulse_width Count:      7956
+  max_capacitance Count:                      2
+  min_capacitance Count:                     16
+  sequential_clock_pulse_width Cost:-194954.359
+  max_capacitance Cost:                -156.447
+  min_capacitance Cost:                  -1.424
+  Total DRC Cost:                   -195112.234
+  ---------------------------------------------
+
+1
