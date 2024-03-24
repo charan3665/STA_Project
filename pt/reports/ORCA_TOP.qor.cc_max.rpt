@@ -2,7 +2,7 @@
 Report : qor
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 00:24:42 2024
+Date   : Mon Mar 11 00:29:53 2024
 ****************************************
 
   Timing Path Group '**async_default**' (max_delay/setup)
@@ -18,7 +18,7 @@ Date   : Sun Mar 10 00:24:42 2024
   ---------------------------------------------
   Levels of Logic:                           10
   Critical Path Length:                   7.812
-  Critical Path Slack:                    1.089
+  Critical Path Slack:                    3.089
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -41,29 +41,20 @@ Date   : Sun Mar 10 00:24:42 2024
   No. of Violating Paths:                   177
   ---------------------------------------------
 
-  Timing Path Group 'SD_DDR_CLK' (max_delay/setup)
-  ---------------------------------------------
-  Levels of Logic:                            4
-  Critical Path Length:                   3.488
-  Critical Path Slack:                   -1.672
-  Total Negative Slack:                 -41.317
-  No. of Violating Paths:                    35
-  ---------------------------------------------
-
   Timing Path Group 'SYS_2x_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                           10
   Critical Path Length:                   9.831
-  Critical Path Slack:                   -1.667
-  Total Negative Slack:                 -23.133
-  No. of Violating Paths:                    34
+  Critical Path Slack:                    0.333
+  Total Negative Slack:                   0.000
+  No. of Violating Paths:                     0
   ---------------------------------------------
 
   Timing Path Group 'SYS_CLK' (max_delay/setup)
   ---------------------------------------------
   Levels of Logic:                            5
-  Critical Path Length:                   4.550
-  Critical Path Slack:                    3.911
+  Critical Path Length:                   4.529
+  Critical Path Slack:                    5.932
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------

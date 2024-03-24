@@ -1,11 +1,11 @@
 Information: Derived library resistance unit is 999.999939 Kohm (Time unit is 1 ns, and Capacitance unit is 0.001000 pF). (DES-028)
 
 ****************************************
-Report : read_parasitics /u/deepakg/ECE581-2024/final-prj-ece581-finalprj-group9/apr/outputs/ORCA_TOP.route2.Cmin.tlup_-40.spef.gz
+Report : read_parasitics /u/deepakg/ECE581-2024/final-prj-ece581-finalprj-group9/apr/outputs/ORCA_TOP.route2.Cmax.tlup_-40.spef.gz
 	-keep_capacitive_coupling
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 22:23:03 2024
+Date   : Thu Mar 21 18:24:22 2024
 ****************************************
 
         0 error(s)

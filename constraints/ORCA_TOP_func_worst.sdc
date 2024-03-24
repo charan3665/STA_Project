@@ -250,8 +250,8 @@ set_load -pin_load 10 [get_ports {sd_DQ_en[0]}]
 #set_propagated_clock [get_ports sd_CK]
 #set_propagated_clock [get_ports sd_CKn]
 #set_propagated_clock [get_pins I_CLOCKING/sys_clk_in_reg/Q]
-set_case_analysis 0 [get_ports test_mode]
-set_case_analysis 0 [get_ports scan_enable]
+set_case_analysis x [get_ports test_mode]
+set_case_analysis x [get_ports scan_enable]
 #create_voltage_area -name PD_RISC_CORE  -coordinate {582.92 10.032 1003.2 190.608}  -guard_band_x 0  -guard_band_y 0  [get_cells I_RISC_CORE]
 create_clock [get_ports pclk]  -name PCI_CLK  -period 7.5  -waveform {0 3.75}
 set_clock_uncertainty -setup 0.1  [get_clocks PCI_CLK]
@@ -278,14 +278,14 @@ set_clock_transition -min -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -min -rise 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -fall 0.2 [get_clocks SYS_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SYS_CLK]
-create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 4.1 -waveform {0 2.05}
+create_clock [get_ports sdram_clk]  -name SDRAM_CLK  -period 5.0 -waveform {0 2.5}
 set_clock_uncertainty -setup 0.1  [get_clocks SDRAM_CLK]
 set_clock_uncertainty -hold 0  [get_clocks SDRAM_CLK]
 set_clock_transition -min -fall 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -min -rise 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -max -fall 0.2 [get_clocks SDRAM_CLK]
 set_clock_transition -max -rise 0.2 [get_clocks SDRAM_CLK]
-create_clock -name v_SDRAM_CLK  -period 4.1  -waveform {0 2.05}
+create_clock -name v_SDRAM_CLK  -period 5.0  -waveform {0 2.5}
 set_clock_uncertainty -setup 0.1  [get_clocks v_SDRAM_CLK]
 set_clock_uncertainty -hold 0  [get_clocks v_SDRAM_CLK]
 create_generated_clock [get_ports sd_CK] -name SD_DDR_CLK -source [get_ports sdram_clk] -combinational
@@ -803,49 +803,3 @@ if { [info exists synopsys_program_name] == 1} {
 }
 #clock to clock false paths
 set_false_path -from SDRAM_CLK -to SD_DDR_CLK
-#sizing cells
-size_cell I_RISC_CORE/U296 NAND2X0_LVT
-size_cell I_RISC_CORE/U265 AND2X1_LVT
-size_cell I_RISC_CORE/U286 AND2X2_LVT
-size_cell I_RISC_CORE/U738 INVX0_LVT
-size_cell I_RISC_CORE/U902 NAND2X1_LVT
-size_cell I_RISC_CORE/U1072 OA21X1_LVT
-size_cell I_RISC_CORE/U1073 AO21X1_LVT
-size_cell I_RISC_CORE/U1075 NAND2X0_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U110 XOR2X1_LVT
-size_cell I_PCI_TOP/U3528 OR2X1_LVT
-size_cell I_PCI_TOP/U263 INVX4_LVT
-size_cell I_PCI_TOP/U3291 AND2X1_LVT
-size_cell I_PCI_TOP/U3619 FADDX1_LVT
-size_cell I_PCI_TOP/U3628 FADDX1_LVT
-size_cell I_PCI_TOP/U3729 FADDX1_LVT
-size_cell I_PCI_TOP/U6376 INVX0_LVT
-size_cell I_PCI_TOP/U6256 AND2X1_LVT
-size_cell I_PCI_TOP/U6307 FADDX1_LVT
-size_cell I_PCI_TOP/U6305 FADDX1_LVT
-size_cell I_PCI_TOP/U6312 FADDX1_LVT 
-size_cell I_PCI_TOP/U754 INVX4_LVT
-size_cell I_PCI_TOP/U1917 AND2X1_LVT
-size_cell I_PCI_TOP/U2028 FADDX1_LVT
-size_cell I_PCI_TOP/U2055 INVX0_LVT
-size_cell I_PCI_TOP/ZBUF_258_inst_23783 NBUFFX2_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U3039 AO22X1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U3040 OR2X1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U3295 AO22X1_LVT
-size_cell I_SDRAM_TOP/U18 NOR2X1_LVT
-size_cell I_SDRAM_TOP/U59 INVX0_LVT
-size_cell I_SDRAM_TOP/U60 OA21X1_LVT
-size_cell I_SDRAM_TOP/U198 NAND2X0_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U8374 OR2X1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U106 XOR3X2_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U107 INVX1_LVT 
-size_cell I_PCI_TOP/U5050 AND2X1_LVT
-size_cell I_PCI_TOP/U5112 FADDX1_LVT 
-size_cell I_PCI_TOP/U5111 FADDX1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_28__23_ SDFFNARX1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_37__29_ SDFFARX1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_6__12_ SDFFNARX1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_6__12_ SDFFNARX1_LVT
-size_cell I_SDRAM_TOP/I_SDRAM_IF/U7728 OR2X1_LVT 
-size_cell I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_5__8_ SDFFNARX1_LVT
-

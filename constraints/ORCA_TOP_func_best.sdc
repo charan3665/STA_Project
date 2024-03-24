@@ -788,5 +788,12 @@ set_timing_derate -late -cell_delay 1.05
 set_voltage 0  -min 0  -object_list VSS
 set_voltage 0.95  -min 0.95  -object_list VDD
 set_voltage 1.16  -min 1.16  -object_list VDDH
+#buffers
+insert_buffer   I_SDRAM_TOP/I_SDRAM_IF/DQ_in_*_reg_*_/D  NBUFFX2_HVT
+insert_buffer   I_SDRAM_TOP/I_SDRAM_IF/DQ_in_*_reg_*_/D  NBUFFX8_HVT
 #false path
-set_false_path -from v_SDRAM_CLK -to SDRAM_CLK
+set_false_path -from PCI_CLK -to V_PCI_CLK
+#derate
+set_timing_derate -early 0.9
+set_timing_derate -late 1.1
+

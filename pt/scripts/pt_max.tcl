@@ -36,6 +36,8 @@ set timing_crpr_threshold_ps 1
 set_false_path -hold -from [get_clock * ]
 set_false_path -hold -to [get_clock * ]
 
+source $topdir/pt/scripts/size.tcl
+
 update_timing -full
 #
 

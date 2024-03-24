@@ -2,14 +2,14 @@
 Report : qor
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 22:23:18 2024
+Date   : Thu Mar 21 17:11:55 2024
 ****************************************
 
   Timing Path Group '**async_default**' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            4
-  Critical Path Length:                   0.512
-  Critical Path Slack:                    0.101
+  Critical Path Length:                   0.460
+  Critical Path Slack:                    0.068
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -17,8 +17,8 @@ Date   : Sun Mar 10 22:23:18 2024
   Timing Path Group '**clock_gating_default**' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            2
-  Critical Path Length:                   0.423
-  Critical Path Slack:                    0.177
+  Critical Path Length:                   0.375
+  Critical Path Slack:                    0.156
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -26,8 +26,8 @@ Date   : Sun Mar 10 22:23:18 2024
   Timing Path Group 'PCI_CLK' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            1
-  Critical Path Length:                   0.259
-  Critical Path Slack:                    0.055
+  Critical Path Length:                   0.232
+  Critical Path Slack:                    0.048
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -35,8 +35,8 @@ Date   : Sun Mar 10 22:23:18 2024
   Timing Path Group 'SDRAM_CLK' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            2
-  Critical Path Length:                   0.270
-  Critical Path Slack:                    0.049
+  Critical Path Length:                   0.242
+  Critical Path Slack:                    0.021
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -44,17 +44,17 @@ Date   : Sun Mar 10 22:23:18 2024
   Timing Path Group 'SD_DDR_CLK' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            7
-  Critical Path Length:                   0.191
-  Critical Path Slack:                    0.110
+  Critical Path Length:                   0.171
+  Critical Path Slack:                    0.084
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
 
   Timing Path Group 'SYS_2x_CLK' (min_delay/hold)
   ---------------------------------------------
-  Levels of Logic:                            1
-  Critical Path Length:                   0.045
-  Critical Path Slack:                    0.063
+  Levels of Logic:                            2
+  Critical Path Length:                   0.359
+  Critical Path Slack:                    0.020
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------
@@ -62,47 +62,47 @@ Date   : Sun Mar 10 22:23:18 2024
   Timing Path Group 'SYS_CLK' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            3
-  Critical Path Length:                   0.374
-  Critical Path Slack:                    0.024
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Critical Path Length:                   0.334
+  Critical Path Slack:                   -0.011
+  Total Negative Slack:                  -0.022
+  No. of Violating Paths:                     4
   ---------------------------------------------
 
   Timing Path Group 'v_PCI_CLK' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            2
-  Critical Path Length:                   0.358
-  Critical Path Slack:                    0.008
-  Total Negative Slack:                   0.000
-  No. of Violating Paths:                     0
+  Critical Path Length:                   0.320
+  Critical Path Slack:                   -0.030
+  Total Negative Slack:                  -0.698
+  No. of Violating Paths:                    30
   ---------------------------------------------
 
   Cell Count
   ---------------------------------------------
   Hierarchical Cell Count:                   63
   Hierarchical Port Count:                 3315
-  Leaf Cell Count:                        45750
+  Leaf Cell Count:                        45814
   ---------------------------------------------
 
 
   Area
   ---------------------------------------------
-  Net Interconnect area:              67339.969
-  Total cell area:                   382659.375
-  Design Area:                       449999.344
+  Net Interconnect area:              67349.156
+  Total cell area:                   382846.469
+  Design Area:                       450195.625
   ---------------------------------------------
 
 
   Design Rule Violations
   ---------------------------------------------
-  Total No. of Pins in Design:           185085
+  Total No. of Pins in Design:           185213
   max_capacitance Count:                     22
   min_capacitance Count:                     16
   max_transition Count:                       2
-  max_capacitance Cost:                -203.833
+  max_capacitance Cost:                -202.830
   min_capacitance Cost:                  -1.424
   max_transition Cost:                   -0.001
-  Total DRC Cost:                      -205.258
+  Total DRC Cost:                      -204.254
   ---------------------------------------------
 
 1

@@ -4,7 +4,7 @@ Report : constraint
 	-path slack_only
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 21:56:22 2024
+Date   : Thu Mar 21 02:25:19 2024
 ****************************************
 
 
@@ -16,24 +16,24 @@ Date   : Sun Mar 10 21:56:22 2024
                              Required        Actual
    Pin                      Capacitance    Capacitance       Slack
    -----------------------------------------------------------------
-   ZBUF_145_inst_23315/Y      82.000        163.869        -81.869  (VIOLATED)
+   ZBUF_145_inst_23315/Y      82.000        163.131        -81.131  (VIOLATED)
    ZBUF_64_inst_23314/Y       82.000        162.689        -80.689  (VIOLATED)
    HFSBUF_11_279/Y            82.000        122.377        -40.377  (VIOLATED)
    HFSBUF_11_276/Y            82.000        121.434        -39.434  (VIOLATED)
-   ZBUF_4_inst_53936/Y        82.000        120.604        -38.604  (VIOLATED)
    HFSBUF_11_264/Y            82.000        120.572        -38.572  (VIOLATED)
-   HFSBUF_11_260/Y            82.000        120.105        -38.105  (VIOLATED)
    HFSBUF_11_277/Y            82.000        120.103        -38.103  (VIOLATED)
    HFSBUF_11_270/Y            82.000        120.094        -38.094  (VIOLATED)
+   ZBUF_4_inst_53936/Y        82.000        119.666        -37.666  (VIOLATED)
    HFSBUF_11_269/Y            82.000        118.705        -36.705  (VIOLATED)
-   HFSBUF_11_250/Y            82.000        118.477        -36.477  (VIOLATED)
-   HFSBUF_11_249/Y            82.000        118.271        -36.271  (VIOLATED)
-   HFSBUF_11_275/Y            82.000        117.940        -35.940  (VIOLATED)
+   HFSBUF_11_260/Y            82.000        118.525        -36.525  (VIOLATED)
+   HFSBUF_11_250/Y            82.000        118.163        -36.163  (VIOLATED)
    ZBUF_4_inst_53937/Y        82.000        117.545        -35.545  (VIOLATED)
-   HFSBUF_11_273/Y            82.000        117.484        -35.484  (VIOLATED)
+   HFSBUF_11_273/Y            82.000        117.080        -35.080  (VIOLATED)
+   HFSBUF_11_275/Y            82.000        116.893        -34.893  (VIOLATED)
    HFSBUF_11_261/Y            82.000        116.221        -34.221  (VIOLATED)
-   ZBUF_4_inst_23321/Y        82.000        115.316        -33.316  (VIOLATED)
-   HFSBUF_11_253/Y            82.000        114.611        -32.611  (VIOLATED)
+   HFSBUF_11_249/Y            82.000        115.863        -33.863  (VIOLATED)
+   ZBUF_4_inst_23321/Y        82.000        114.076        -32.076  (VIOLATED)
+   HFSBUF_11_253/Y            82.000        113.755        -31.755  (VIOLATED)
    HFSBUF_11_263/Y            82.000        112.450        -30.450  (VIOLATED)
    I_PCI_TOP/HFSBUF_8_256/Y   82.000        111.838        -29.838  (VIOLATED)
    HFSBUF_11_265/Y            82.000        110.362        -28.362  (VIOLATED)
@@ -49,21 +49,42 @@ Date   : Sun Mar 10 21:56:22 2024
    HFSBUF_11_251/Y            82.000        107.684        -25.684  (VIOLATED)
    HFSBUF_4_259/Y             82.000        107.142        -25.142  (VIOLATED)
    HFSBUF_11_268/Y            82.000        106.970        -24.970  (VIOLATED)
+   I_RISC_CORE/U336/Y          8.000         26.882        -18.882  (VIOLATED)
+   I_RISC_CORE/U292/Y          8.000         25.630        -17.630  (VIOLATED)
+   I_RISC_CORE/U290/Y          8.000         22.299        -14.299  (VIOLATED)
    occ_int2/cts_buf_648131937/Y
-                              82.000         95.997        -13.997  (VIOLATED)
+                              82.000         95.699        -13.699  (VIOLATED)
+   I_RISC_CORE/U294/Y          8.000         21.410        -13.410  (VIOLATED)
+   I_RISC_CORE/U325/Y          8.000         20.331        -12.331  (VIOLATED)
+   I_RISC_CORE/U262/Y          8.000         20.275        -12.275  (VIOLATED)
+   I_RISC_CORE/U514/Y          8.000         19.414        -11.414  (VIOLATED)
+   I_RISC_CORE/U515/Y          8.000         19.410        -11.410  (VIOLATED)
+   I_RISC_CORE/U524/Y          8.000         17.859         -9.859  (VIOLATED)
+   I_RISC_CORE/U523/Y          8.000         17.621         -9.621  (VIOLATED)
+   I_RISC_CORE/U399/Y          8.000         17.442         -9.442  (VIOLATED)
+   I_RISC_CORE/U266/Y          8.000         17.410         -9.410  (VIOLATED)
+   I_RISC_CORE/U312/Y          8.000         16.689         -8.689  (VIOLATED)
+   I_RISC_CORE/U298/Y          8.000         16.401         -8.401  (VIOLATED)
    I_SDRAM_TOP/sram_fixcell_110/Y
                               64.000         72.233         -8.233  (VIOLATED)
+   I_RISC_CORE/U446/Y          8.000         15.843         -7.843  (VIOLATED)
+   I_RISC_CORE/U208/Y          8.000         15.496         -7.496  (VIOLATED)
    I_BLENDER_0/s3_op1_reg_12_/QN
                                8.000         14.730         -6.730  (VIOLATED)
+   I_RISC_CORE/U243/Y          8.000         14.640         -6.640  (VIOLATED)
    I_SDRAM_TOP/HFSINV_60_20/Y
                               64.000         70.513         -6.513  (VIOLATED)
+   I_RISC_CORE/U316/Y          8.000         12.741         -4.741  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_16_/Q
                                8.000         12.614         -4.614  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_18_/Q
                                8.000         11.778         -3.778  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_1_/Q
                                8.000         11.526         -3.526  (VIOLATED)
+   I_RISC_CORE/U280/Y          8.000         11.465         -3.465  (VIOLATED)
+   I_RISC_CORE/U168/Y          8.000         11.318         -3.318  (VIOLATED)
    U471/Y                     32.000         34.775         -2.775  (VIOLATED)
+   I_RISC_CORE/U286/Y          8.000         10.736         -2.736  (VIOLATED)
    I_BLENDER_0/s1_op1_reg_11_/Q
                               16.000         17.764         -1.764  (VIOLATED)
    I_BLENDER_1/s1_op1_reg_16_/Q
@@ -74,6 +95,7 @@ Date   : Sun Mar 10 21:56:22 2024
    I_BLENDER_0/s1_op1_reg_3_/Q
                               16.000         17.360         -1.360  (VIOLATED)
    I_CONTEXT_MEM/U201/Y       16.000         17.170         -1.170  (VIOLATED)
+   I_RISC_CORE/U1062/Y         8.000          9.136         -1.136  (VIOLATED)
    I_BLENDER_0/s3_op2_reg_9_/Q
                               16.000         17.064         -1.064  (VIOLATED)
    I_BLENDER_1/s1_op2_reg_21_/Q
@@ -85,6 +107,7 @@ Date   : Sun Mar 10 21:56:22 2024
    I_BLENDER_1/R_38_IP/QN     16.000         16.627         -0.627  (VIOLATED)
    I_BLENDER_1/mega_shift_reg_7__12_/Q
                                8.000          8.602         -0.602  (VIOLATED)
+   I_RISC_CORE/U1328/Y        16.000         16.560         -0.560  (VIOLATED)
    I_BLENDER_1/s1_op2_reg_27_/Q
                                8.000          8.535         -0.535  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_25__23_/Q
@@ -103,28 +126,20 @@ Date   : Sun Mar 10 21:56:22 2024
    I_BLENDER_1/R_41/QN        16.000         16.210         -0.210  (VIOLATED)
    I_BLENDER_0/s1_op1_reg_2_/Q
                                8.000          8.192         -0.192  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_0__30_/Q
+                               8.000          8.167         -0.167  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_17__20_/Q
                                8.000          8.152         -0.152  (VIOLATED)
    I_BLENDER_0/s2_op1_reg_12_/Q
                               16.000         16.146         -0.146  (VIOLATED)
    I_BLENDER_1/s3_op1_reg_4_/Q
                                8.000          8.146         -0.146  (VIOLATED)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_5__2_/QN
-                               8.000          8.142         -0.142  (VIOLATED)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_8__15_/QN
-                               8.000          8.121         -0.121  (VIOLATED)
    I_BLENDER_0/U107/Y          8.000          8.115         -0.115  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_36__8_/Q
                                8.000          8.100         -0.100  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_WRITE_FIFO_SD_FIFO_CTL_U2_this_addr_g_int_reg_4_/Q
                                8.000          8.085         -0.085  (VIOLATED)
-   I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_0__30_/Q
-                               8.000          8.080         -0.080  (VIOLATED)
    I_BLENDER_1/U850/Y         16.000         16.064         -0.064  (VIOLATED)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__31_/QN
-                               8.000          8.051         -0.051  (VIOLATED)
-   I_SDRAM_TOP/I_SDRAM_IF/DQ_out_0_reg_2_/Q
-                               8.000          8.044         -0.044  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/ropt_mt_inst_54359/Y
                               16.000         16.039         -0.039  (VIOLATED)
    I_BLENDER_0/s3_op1_reg_18_/Q
@@ -188,35 +203,41 @@ Date   : Sun Mar 10 21:56:22 2024
                              Required        Actual
    Pin                      Transition     Transition        Slack
    -----------------------------------------------------------------
-   I_RISC_CORE/U466/A1         1.024          1.340         -0.316  (VIOLATED)
-   I_RISC_CORE/U473/A4         1.024          1.340         -0.316  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_0_/D
-                               1.024          1.179         -0.155  (VIOLATED)
-   I_RISC_CORE/HFSINV_331_613/A
-                               1.024          1.163         -0.139  (VIOLATED)
-   I_RISC_CORE/U427/A4         1.024          1.163         -0.139  (VIOLATED)
-   I_RISC_CORE/U434/A2         1.024          1.163         -0.139  (VIOLATED)
-   I_RISC_CORE/U495/A1         1.024          1.163         -0.139  (VIOLATED)
-   I_RISC_CORE/U498/A2         1.024          1.163         -0.139  (VIOLATED)
+   I_RISC_CORE/U292/Y          0.148          0.393         -0.245  (VIOLATED)
+   I_RISC_CORE/U336/Y          0.212          0.409         -0.197  (VIOLATED)
+   I_RISC_CORE/U290/Y          0.212          0.348         -0.136  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_18_/Q
                                0.424          0.550         -0.126  (VIOLATED)
+   I_RISC_CORE/U294/Y          0.210          0.335         -0.125  (VIOLATED)
    I_BLENDER_0/s3_op1_reg_12_/QN
                                0.198          0.308         -0.109  (VIOLATED)
+   I_RISC_CORE/U325/Y          0.210          0.319         -0.109  (VIOLATED)
+   I_RISC_CORE/U262/Y          0.212          0.317         -0.105  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_16_/Q
                                0.254          0.355         -0.102  (VIOLATED)
+   I_RISC_CORE/U208/Y          0.148          0.244         -0.096  (VIOLATED)
+   I_RISC_CORE/U514/Y          0.212          0.303         -0.092  (VIOLATED)
+   I_RISC_CORE/U515/Y          0.212          0.301         -0.089  (VIOLATED)
    I_RISC_CORE/U1333/A4        1.024          1.111         -0.087  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_1_/Q
                                0.254          0.330         -0.077  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_2_/D
-                               1.024          1.068         -0.044  (VIOLATED)
+   I_RISC_CORE/U524/Y          0.212          0.282         -0.071  (VIOLATED)
+   I_RISC_CORE/U266/Y          0.212          0.275         -0.064  (VIOLATED)
+   I_RISC_CORE/U399/Y          0.212          0.275         -0.063  (VIOLATED)
+   I_RISC_CORE/U523/Y          0.212          0.275         -0.063  (VIOLATED)
+   I_RISC_CORE/U312/Y          0.210          0.268         -0.057  (VIOLATED)
+   I_RISC_CORE/U298/Y          0.210          0.263         -0.053  (VIOLATED)
+   I_RISC_CORE/U446/Y          0.212          0.252         -0.041  (VIOLATED)
    I_BLENDER_1/s1_op1_reg_16_/Q
                                0.241          0.277         -0.036  (VIOLATED)
    I_BLENDER_1/s1_op2_reg_7_/Q
                                0.241          0.277         -0.036  (VIOLATED)
+   I_RISC_CORE/U280/Y          0.148          0.184         -0.036  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_12_/Q
                                0.405          0.429         -0.024  (VIOLATED)
-   I_RISC_CORE/U1129/A1        1.024          1.046         -0.022  (VIOLATED)
-   I_RISC_CORE/U1317/A3        1.024          1.046         -0.022  (VIOLATED)
+   I_RISC_CORE/U243/Y          0.212          0.236         -0.024  (VIOLATED)
+   I_RISC_CORE/U1129/A1        1.024          1.044         -0.020  (VIOLATED)
+   I_RISC_CORE/U1317/A3        1.024          1.044         -0.020  (VIOLATED)
    I_BLENDER_1/s1_op2_reg_27_/Q
                                0.405          0.424         -0.019  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/DQ_out_1_reg_12_/Q
@@ -232,17 +253,14 @@ Date   : Sun Mar 10 21:56:22 2024
    I_BLENDER_0/s1_op1_reg_11_/Q
                                0.264          0.270         -0.006  (VIOLATED)
    I_BLENDER_1/R_38_IP/QN      0.205          0.211         -0.006  (VIOLATED)
+   I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_0__30_/Q
+                               0.424          0.429         -0.005  (VIOLATED)
    snps_clk_chain_1/U_shftreg_0/ff_5/q_reg/Q
                                0.427          0.430         -0.003  (VIOLATED)
    I_BLENDER_1/R_41/QN         0.206          0.209         -0.003  (VIOLATED)
    I_BLENDER_0/s3_op2_reg_15_/Q
                                0.168          0.170         -0.003  (VIOLATED)
-   I_SDRAM_TOP/I_SDRAM_IF/mega_shift_0_reg_0__30_/Q
-                               0.424          0.426         -0.002  (VIOLATED)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_5__2_/QN
-                               0.198          0.200         -0.002  (VIOLATED)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_8__15_/QN
-                               0.198          0.200         -0.001  (VIOLATED)
+   I_RISC_CORE/U1062/Y         0.147          0.149         -0.002  (VIOLATED)
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_28__6_/Q
                                0.430          0.431         -0.001  (VIOLATED)
    U328/Y                      0.430          0.431         -0.001  (VIOLATED)
@@ -250,8 +268,6 @@ Date   : Sun Mar 10 21:56:22 2024
                                0.205          0.206         -0.001  (VIOLATED)
    I_BLENDER_0/s3_op1_reg_18_/Q
                                0.168          0.168          0.000  (VIOLATED: increase significant digits)
-   I_PCI_TOP/I_PCI_CORE_mega_shift_reg_4__31_/QN
-                               0.198          0.199          0.000  (VIOLATED: increase significant digits)
 
 
 1

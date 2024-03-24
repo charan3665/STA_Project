@@ -2,14 +2,14 @@
 Report : qor
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 22:14:28 2024
+Date   : Mon Mar 11 12:37:37 2024
 ****************************************
 
   Timing Path Group '**clock_gating_default**' (min_delay/hold)
   ---------------------------------------------
   Levels of Logic:                            2
-  Critical Path Length:                   0.316
-  Critical Path Slack:                    2.382
+  Critical Path Length:                   0.303
+  Critical Path Slack:                    1.436
   Total Negative Slack:                   0.000
   No. of Violating Paths:                     0
   ---------------------------------------------

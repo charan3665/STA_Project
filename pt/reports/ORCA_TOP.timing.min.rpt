@@ -14,9 +14,1216 @@ Report : timing
 	-sort_by slack
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 22:23:19 2024
+Date   : Thu Mar 21 17:11:56 2024
 ****************************************
 
-No paths with slack less than 0.0000.
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_6_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[6] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_6_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_6_/Q (DFFARX1_HVT)
+                                                     0.0559   0.9000            0.1236 &   0.2998 f
+  I_PCI_TOP/pad_out[6] (net)   2   6.5217 
+  ZBUF_4_inst_54303/A (NBUFFX16_LVT)       -0.0161   0.0559   0.9000  -0.0136  -0.0148 &   0.2850 f
+  ZBUF_4_inst_54303/Y (NBUFFX16_LVT)                 0.0291   0.9000            0.0289 &   0.3138 f
+  pad_out[6] (net)             1  37.0869 
+  pad_out[6] (out)                          0.0000   0.0291   0.9000   0.0000   0.0058 &   0.3197 f
+  data arrival time                                                                        0.3197
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3197
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0303
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_30_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[30]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_30_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_30_/Q (DFFARX1_HVT)
+                                                     0.0300   0.9000            0.1120 &   0.2882 r
+  I_PCI_TOP/n8845 (net)        2   3.2720 
+  I_PCI_TOP/HFSBUF_8_256/A (NBUFFX16_RVT)  -0.0031   0.0300   0.9000  -0.0006  -0.0006 &   0.2876 r
+  I_PCI_TOP/HFSBUF_8_256/Y (NBUFFX16_RVT)            0.0263   0.9000            0.0262 &   0.3139 r
+  I_PCI_TOP/pad_out[30] (net)
+                               1  40.6991 
+  pad_out[30] (out)                        -0.0021   0.0263   0.9000  -0.0003   0.0072 &   0.3211 r
+  pad_out[30] (net)            1 
+  data arrival time                                                                        0.3211
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3211
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0289
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[18]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_18_/Q (DFFARX1_HVT)
+                                                     0.0299   0.9000            0.1119 &   0.2881 r
+  I_PCI_TOP/pad_out[18] (net)
+                               2   3.2477 
+  HFSBUF_11_265/A (NBUFFX16_RVT)            0.0000   0.0299   0.9000   0.0000   0.0000 &   0.2881 r
+  HFSBUF_11_265/Y (NBUFFX16_RVT)                     0.0258   0.9000            0.0261 &   0.3141 r
+  pad_out[18] (net)            1  38.9390 
+  pad_out[18] (out)                         0.0000   0.0258   0.9000   0.0000   0.0070 &   0.3212 r
+  data arrival time                                                                        0.3212
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3212
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0288
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_28_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[28]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_28_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_28_/Q (DFFARX1_HVT)
+                                                     0.0370   0.9000            0.1178 &   0.2940 r
+  I_PCI_TOP/n8838 (net)        2   5.1579 
+  I_PCI_TOP/U2897/A (NBUFFX32_LVT)         -0.0007   0.0370   0.9000  -0.0001  -0.0000 &   0.2940 r
+  I_PCI_TOP/U2897/Y (NBUFFX32_LVT)                   0.0231   0.9000            0.0227 &   0.3167 r
+  I_PCI_TOP/pad_out[28] (net)
+                               1  35.4832 
+  pad_out[28] (out)                         0.0000   0.0231   0.9000   0.0000   0.0045 &   0.3213 r
+  pad_out[28] (net)            1 
+  data arrival time                                                                        0.3213
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3213
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0287
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_22_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[22]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1759     0.1759
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_22_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1759 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_22_/Q (DFFARX1_HVT)
+                                                     0.0316   0.9000            0.1135 &   0.2894 r
+  I_PCI_TOP/pad_out[22] (net)
+                               2   3.6987 
+  HFSBUF_11_274/A (NBUFFX16_RVT)            0.0000   0.0316   0.9000   0.0000   0.0000 &   0.2894 r
+  HFSBUF_11_274/Y (NBUFFX16_RVT)                     0.0259   0.9000            0.0263 &   0.3157 r
+  pad_out[22] (net)            1  38.1838 
+  pad_out[22] (out)                         0.0000   0.0259   0.9000   0.0000   0.0067 &   0.3224 r
+  data arrival time                                                                        0.3224
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3224
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0276
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_21_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[21]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1759     0.1759
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_21_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1759 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_21_/Q (DFFARX1_HVT)
+                                                     0.0310   0.9000            0.1129 &   0.2888 r
+  I_PCI_TOP/pad_out[21] (net)
+                               2   3.5323 
+  HFSBUF_11_269/A (NBUFFX16_RVT)           -0.0019   0.0310   0.9000  -0.0003  -0.0003 &   0.2885 r
+  HFSBUF_11_269/Y (NBUFFX16_RVT)                     0.0275   0.9000            0.0263 &   0.3148 r
+  pad_out[21] (net)            1  46.8612 
+  pad_out[21] (out)                        -0.0056   0.0275   0.9000  -0.0044   0.0077 &   0.3225 r
+  data arrival time                                                                        0.3225
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3225
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0275
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_24_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[24]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1759     0.1759
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_24_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1759 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_24_/Q (DFFARX1_HVT)
+                                                     0.0331   0.9000            0.1147 &   0.2907 r
+  I_PCI_TOP/pad_out[24] (net)
+                               2   4.0839 
+  HFSBUF_11_267/A (NBUFFX16_RVT)            0.0000   0.0331   0.9000   0.0000   0.0001 &   0.2907 r
+  HFSBUF_11_267/Y (NBUFFX16_RVT)                     0.0256   0.9000            0.0265 &   0.3172 r
+  pad_out[24] (net)            1  37.0808 
+  pad_out[24] (out)                         0.0000   0.0256   0.9000   0.0000   0.0057 &   0.3229 r
+  data arrival time                                                                        0.3229
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3229
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0271
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_14_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[14]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1755     0.1755
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_14_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1755 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_14_/Q (DFFARX1_HVT)
+                                                     0.0348   0.9000            0.1157 &   0.2912 r
+  I_PCI_TOP/pad_out[14] (net)
+                               2   4.5605 
+  HFSBUF_11_262/A (NBUFFX16_RVT)           -0.0010   0.0348   0.9000  -0.0002  -0.0001 &   0.2911 r
+  HFSBUF_11_262/Y (NBUFFX16_RVT)                     0.0264   0.9000            0.0267 &   0.3179 r
+  pad_out[14] (net)            1  38.3562 
+  pad_out[14] (out)                         0.0000   0.0264   0.9000   0.0000   0.0064 &   0.3243 r
+  data arrival time                                                                        0.3243
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3243
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0257
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_4_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[4] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1755     0.1755
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_4_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1755 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_4_/Q (DFFARX1_HVT)
+                                                     0.0364   0.9000            0.1170 &   0.2926 r
+  I_PCI_TOP/pad_out[4] (net)   2   5.0036 
+  HFSBUF_11_266/A (NBUFFX16_RVT)           -0.0060   0.0364   0.9000  -0.0011  -0.0011 &   0.2914 r
+  HFSBUF_11_266/Y (NBUFFX16_RVT)                     0.0268   0.9000            0.0269 &   0.3184 r
+  pad_out[4] (net)             1  38.6629 
+  pad_out[4] (out)                          0.0000   0.0268   0.9000   0.0000   0.0064 &   0.3248 r
+  data arrival time                                                                        0.3248
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3248
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0252
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_8_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[8] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_8_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_8_/Q (DFFARX1_HVT)
+                                                     0.0359   0.9000            0.1170 &   0.2931 r
+  I_PCI_TOP/pad_out[8] (net)   2   4.8669 
+  HFSBUF_4_259/A (NBUFFX16_RVT)             0.0000   0.0359   0.9000   0.0000   0.0001 &   0.2932 r
+  HFSBUF_4_259/Y (NBUFFX16_RVT)                      0.0257   0.9000            0.0268 &   0.3200 r
+  pad_out[8] (net)             1  36.4394 
+  pad_out[8] (out)                          0.0000   0.0257   0.9000   0.0000   0.0051 &   0.3251 r
+  data arrival time                                                                        0.3251
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3251
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0249
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_16_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[16]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_16_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_16_/Q (DFFARX1_HVT)
+                                                     0.0365   0.9000            0.1175 &   0.2936 r
+  I_PCI_TOP/pad_out[16] (net)
+                               2   5.0222 
+  ZBUF_4_inst_53938/A (NBUFFX16_RVT)       -0.0039   0.0365   0.9000  -0.0011  -0.0011 &   0.2925 r
+  ZBUF_4_inst_53938/Y (NBUFFX16_RVT)                 0.0264   0.9000            0.0268 &   0.3193 r
+  pad_out[16] (net)            1  37.3391 
+  pad_out[16] (out)                         0.0000   0.0264   0.9000   0.0000   0.0060 &   0.3253 r
+  data arrival time                                                                        0.3253
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3253
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0247
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_2_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[2] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_2_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_2_/Q (DFFARX1_HVT)
+                                                     0.0350   0.9000            0.1162 &   0.2924 r
+  I_PCI_TOP/pad_out[2] (net)   2   4.6053 
+  ZBUF_4_inst_53815/A (NBUFFX16_RVT)       -0.0020   0.0350   0.9000  -0.0003  -0.0003 &   0.2922 r
+  ZBUF_4_inst_53815/Y (NBUFFX16_RVT)                 0.0265   0.9000            0.0267 &   0.3188 r
+  pad_out[2] (net)             1  38.0301 
+  pad_out[2] (out)                          0.0000   0.0265   0.9000   0.0000   0.0065 &   0.3254 r
+  data arrival time                                                                        0.3254
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3254
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0246
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_0_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[0] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_0_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_0_/Q (DFFARX1_HVT)
+                                                     0.0345   0.9000            0.1159 &   0.2920 r
+  I_PCI_TOP/pad_out[0] (net)   2   4.4897 
+  HFSBUF_11_252/A (NBUFFX16_RVT)           -0.0016   0.0345   0.9000  -0.0002  -0.0002 &   0.2918 r
+  HFSBUF_11_252/Y (NBUFFX16_RVT)                     0.0267   0.9000            0.0266 &   0.3185 r
+  pad_out[0] (net)             1  38.8767 
+  pad_out[0] (out)                          0.0000   0.0267   0.9000   0.0000   0.0071 &   0.3256 r
+  data arrival time                                                                        0.3256
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3256
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0244
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_26_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[26]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_26_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_26_/Q (DFFARX1_HVT)
+                                                     0.0365   0.9000            0.1174 &   0.2937 r
+  I_PCI_TOP/pad_out[26] (net)
+                               2   5.0213 
+  HFSBUF_11_263/A (NBUFFX16_RVT)           -0.0016   0.0365   0.9000  -0.0007  -0.0007 &   0.2930 r
+  HFSBUF_11_263/Y (NBUFFX16_RVT)                     0.0274   0.9000            0.0272 &   0.3201 r
+  pad_out[26] (net)            1  41.2588 
+  pad_out[26] (out)                        -0.0021   0.0274   0.9000  -0.0013   0.0057 &   0.3259 r
+  data arrival time                                                                        0.3259
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3259
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0241
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_20_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[20]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_20_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_20_/Q (DFFARX1_HVT)
+                                                     0.0364   0.9000            0.1173 &   0.2935 r
+  I_PCI_TOP/pad_out[20] (net)
+                               2   4.9874 
+  HFSBUF_11_251/A (NBUFFX16_RVT)            0.0000   0.0364   0.9000   0.0000   0.0001 &   0.2936 r
+  HFSBUF_11_251/Y (NBUFFX16_RVT)                     0.0261   0.9000            0.0269 &   0.3205 r
+  pad_out[20] (net)            1  36.8939 
+  pad_out[20] (out)                         0.0000   0.0261   0.9000   0.0000   0.0055 &   0.3260 r
+  data arrival time                                                                        0.3260
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3260
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0240
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_31_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[31]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_31_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_31_/Q (DFFARX1_HVT)
+                                                     0.0308   0.9000            0.1128 &   0.2890 r
+  I_PCI_TOP/pad_out[31] (net)
+                               2   3.4896 
+  HFSBUF_11_253/A (NBUFFX16_RVT)            0.0000   0.0308   0.9000   0.0000   0.0000 &   0.2890 r
+  HFSBUF_11_253/Y (NBUFFX16_RVT)                     0.0268   0.9000            0.0256 &   0.3147 r
+  pad_out[31] (net)            1  41.9508 
+  pad_out[31] (out)                         0.0000   0.0268   0.9000   0.0000   0.0119 &   0.3266 r
+  data arrival time                                                                        0.3266
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3266
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0234
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_10_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[10]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1756     0.1756
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_10_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1756 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_10_/Q (DFFARX1_HVT)
+                                                     0.0396   0.9000            0.1196 &   0.2951 r
+  I_PCI_TOP/pad_out[10] (net)
+                               2   5.8850 
+  HFSBUF_11_268/A (NBUFFX16_RVT)           -0.0035   0.0396   0.9000  -0.0006  -0.0005 &   0.2946 r
+  HFSBUF_11_268/Y (NBUFFX16_RVT)                     0.0263   0.9000            0.0271 &   0.3217 r
+  pad_out[10] (net)            1  36.2278 
+  pad_out[10] (out)                         0.0000   0.0263   0.9000   0.0000   0.0051 &   0.3268 r
+  data arrival time                                                                        0.3268
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3268
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0232
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_12_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[12]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1756     0.1756
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_12_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1756 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_12_/Q (DFFARX1_HVT)
+                                                     0.0400   0.9000            0.1198 &   0.2954 r
+  I_PCI_TOP/pad_out[12] (net)
+                               2   5.9870 
+  ZBUF_4_inst_53939/A (NBUFFX16_RVT)       -0.0045   0.0400   0.9000  -0.0009  -0.0009 &   0.2945 r
+  ZBUF_4_inst_53939/Y (NBUFFX16_RVT)                 0.0270   0.9000            0.0276 &   0.3221 r
+  pad_out[12] (net)            1  39.0724 
+  pad_out[12] (out)                        -0.0022   0.0270   0.9000  -0.0003   0.0051 &   0.3272 r
+  data arrival time                                                                        0.3272
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3272
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0228
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_29_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[29]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_29_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_29_/Q (DFFARX1_HVT)
+                                                     0.0328   0.9000            0.1145 &   0.2907 r
+  I_PCI_TOP/pad_out[29] (net)
+                               2   3.9993 
+  ZBUF_4_inst_53936/A (NBUFFX16_RVT)        0.0000   0.0328   0.9000   0.0000   0.0001 &   0.2908 r
+  ZBUF_4_inst_53936/Y (NBUFFX16_RVT)                 0.0279   0.9000            0.0265 &   0.3173 r
+  pad_out[29] (net)            1  47.5745 
+  pad_out[29] (out)                        -0.0034   0.0279   0.9000  -0.0023   0.0106 &   0.3279 r
+  data arrival time                                                                        0.3279
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3279
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0221
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_23_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[23]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1759     0.1759
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_23_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1759 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_23_/Q (DFFARX1_HVT)
+                                                     0.0327   0.9000            0.1144 &   0.2903 r
+  I_PCI_TOP/pad_out[23] (net)
+                               2   3.9727 
+  HFSBUF_11_264/A (NBUFFX16_RVT)            0.0000   0.0327   0.9000   0.0000   0.0001 &   0.2904 r
+  HFSBUF_11_264/Y (NBUFFX16_RVT)                     0.0282   0.9000            0.0266 &   0.3169 r
+  pad_out[23] (net)            1  48.6668 
+  pad_out[23] (out)                        -0.0026   0.0282   0.9000  -0.0020   0.0113 &   0.3282 r
+  data arrival time                                                                        0.3282
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3282
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0218
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_1_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[1] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_1_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_1_/Q (DFFARX1_HVT)
+                                                     0.0323   0.9000            0.1141 &   0.2903 r
+  I_PCI_TOP/pad_out[1] (net)   2   3.8722 
+  HFSBUF_11_260/A (NBUFFX16_RVT)            0.0000   0.0323   0.9000   0.0000   0.0000 &   0.2903 r
+  HFSBUF_11_260/Y (NBUFFX16_RVT)                     0.0276   0.9000            0.0264 &   0.3167 r
+  pad_out[1] (net)             1  46.2834 
+  pad_out[1] (out)                         -0.0023   0.0276   0.9000  -0.0004   0.0122 &   0.3290 r
+  data arrival time                                                                        0.3290
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3290
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0210
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_17_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[17]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1752     0.1752
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_17_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1752 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_17_/Q (DFFARX1_HVT)
+                                                     0.0313   0.9000            0.1128 &   0.2880 r
+  I_PCI_TOP/pad_out[17] (net)
+                               2   3.6126 
+  HFSBUF_11_279/A (NBUFFX16_RVT)            0.0000   0.0313   0.9000   0.0000   0.0000 &   0.2880 r
+  HFSBUF_11_279/Y (NBUFFX16_RVT)                     0.0274   0.9000            0.0261 &   0.3141 r
+  pad_out[17] (net)            1  49.3853 
+  pad_out[17] (out)                         0.0000   0.0274   0.9000   0.0000   0.0157 &   0.3298 r
+  data arrival time                                                                        0.3298
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3298
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0202
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_25_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[25]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_25_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_25_/Q (DFFARX1_HVT)
+                                                     0.0343   0.9000            0.1158 &   0.2919 r
+  I_PCI_TOP/pad_out[25] (net)
+                               2   4.4333 
+  HFSBUF_11_249/A (NBUFFX16_RVT)            0.0000   0.0343   0.9000   0.0000   0.0001 &   0.2920 r
+  HFSBUF_11_249/Y (NBUFFX16_RVT)                     0.0279   0.9000            0.0266 &   0.3186 r
+  pad_out[25] (net)            1  44.2108 
+  pad_out[25] (out)                         0.0000   0.0279   0.9000   0.0000   0.0113 &   0.3298 r
+  data arrival time                                                                        0.3298
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3298
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0202
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_27_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[27]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1762     0.1762
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_27_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1762 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_27_/Q (DFFARX1_HVT)
+                                                     0.0335   0.9000            0.1151 &   0.2913 r
+  I_PCI_TOP/pad_out[27] (net)
+                               2   4.2090 
+  HFSBUF_11_250/A (NBUFFX16_RVT)           -0.0024   0.0335   0.9000  -0.0004  -0.0004 &   0.2909 r
+  HFSBUF_11_250/Y (NBUFFX16_RVT)                     0.0279   0.9000            0.0265 &   0.3175 r
+  pad_out[27] (net)            1  46.2646 
+  pad_out[27] (out)                         0.0000   0.0279   0.9000   0.0000   0.0127 &   0.3301 r
+  data arrival time                                                                        0.3301
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3301
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0199
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_19_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[19]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1761     0.1761
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_19_/CLK (DFFARX1_HVT)
+                                                     0.0205                     0.0000     0.1761 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_19_/Q (DFFARX1_HVT)
+                                                     0.0308   0.9000            0.1127 &   0.2888 r
+  I_PCI_TOP/pad_out[19] (net)
+                               2   3.4716 
+  HFSBUF_11_276/A (NBUFFX16_RVT)            0.0000   0.0308   0.9000   0.0000   0.0000 &   0.2888 r
+  HFSBUF_11_276/Y (NBUFFX16_RVT)                     0.0270   0.9000            0.0259 &   0.3147 r
+  pad_out[19] (net)            1  48.4875 
+  pad_out[19] (out)                         0.0000   0.0270   0.9000   0.0000   0.0156 &   0.3303 r
+  data arrival time                                                                        0.3303
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3303
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0197
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_11_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[11]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1753     0.1753
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_11_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1753 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_11_/Q (DFFARX1_HVT)
+                                                     0.0365   0.9000            0.1171 &   0.2924 r
+  I_PCI_TOP/pad_out[11] (net)
+                               2   5.0231 
+  HFSBUF_11_261/A (NBUFFX16_RVT)            0.0000   0.0365   0.9000   0.0000   0.0001 &   0.2925 r
+  HFSBUF_11_261/Y (NBUFFX16_RVT)                     0.0284   0.9000            0.0267 &   0.3192 r
+  pad_out[11] (net)            1  44.5270 
+  pad_out[11] (out)                         0.0000   0.0284   0.9000   0.0000   0.0117 &   0.3309 r
+  data arrival time                                                                        0.3309
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3309
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0191
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_13_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[13]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1753     0.1753
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_13_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1753 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_13_/Q (DFFARX1_HVT)
+                                                     0.0414   0.9000            0.1210 &   0.2963 r
+  I_PCI_TOP/pad_out[13] (net)
+                               2   6.3734 
+  HFSBUF_11_273/A (NBUFFX16_RVT)            0.0000   0.0414   0.9000   0.0000   0.0002 &   0.2965 r
+  HFSBUF_11_273/Y (NBUFFX16_RVT)                     0.0296   0.9000            0.0275 &   0.3240 r
+  pad_out[13] (net)            1  45.3791 
+  pad_out[13] (out)                        -0.0039   0.0296   0.9000  -0.0030   0.0076 &   0.3315 r
+  data arrival time                                                                        0.3315
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3315
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0185
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_5_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[5] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1755     0.1755
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_5_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1755 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_5_/Q (DFFARX1_HVT)
+                                                     0.0393   0.9000            0.1193 &   0.2949 r
+  I_PCI_TOP/pad_out[5] (net)   2   5.8002 
+  HFSBUF_11_275/A (NBUFFX16_RVT)           -0.0026   0.0393   0.9000  -0.0005  -0.0004 &   0.2945 r
+  HFSBUF_11_275/Y (NBUFFX16_RVT)                     0.0289   0.9000            0.0271 &   0.3215 r
+  pad_out[5] (net)             1  44.8367 
+  pad_out[5] (out)                          0.0000   0.0289   0.9000   0.0000   0.0116 &   0.3332 r
+  data arrival time                                                                        0.3332
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3332
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0168
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_9_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[9] (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1754     0.1754
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_9_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1754 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_9_/Q (DFFARX1_HVT)
+                                                     0.0425   0.9000            0.1218 &   0.2972 r
+  I_PCI_TOP/pad_out[9] (net)   2   6.6665 
+  ZBUF_4_inst_53937/A (NBUFFX16_RVT)       -0.0030   0.0425   0.9000  -0.0005  -0.0004 &   0.2968 r
+  ZBUF_4_inst_53937/Y (NBUFFX16_RVT)                 0.0298   0.9000            0.0276 &   0.3244 r
+  pad_out[9] (net)             1  45.7581 
+  pad_out[9] (out)                         -0.0026   0.0298   0.9000  -0.0020   0.0091 &   0.3335 r
+  data arrival time                                                                        0.3335
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3335
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0165
+
+
+  Startpoint: I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_15_
+               (rising edge-triggered flip-flop clocked by PCI_CLK)
+  Endpoint: pad_out[15]
+               (output port clocked by v_PCI_CLK)
+  Path Group: v_PCI_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock PCI_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.1755     0.1755
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_15_/CLK (DFFARX1_HVT)
+                                                     0.0195                     0.0000     0.1755 r
+  I_PCI_TOP/I_PCI_CORE_pad_out_buf_reg_15_/Q (DFFARX1_HVT)
+                                                     0.0371   0.9000            0.1176 &   0.2931 r
+  I_PCI_TOP/pad_out[15] (net)
+                               2   5.1884 
+  HFSBUF_11_277/A (NBUFFX16_RVT)           -0.0034   0.0371   0.9000  -0.0006  -0.0006 &   0.2925 r
+  HFSBUF_11_277/Y (NBUFFX16_RVT)                     0.0287   0.9000            0.0267 &   0.3191 r
+  pad_out[15] (net)            1  47.5372 
+  pad_out[15] (out)                         0.0000   0.0287   0.9000   0.0000   0.0145 &   0.3337 r
+  data arrival time                                                                        0.3337
+
+  clock v_PCI_CLK (rise edge)                        0.0000                     0.0000     0.0000
+  clock network delay (ideal)                                                   0.0500     0.0500
+  clock reconvergence pessimism                                                 0.0000     0.0500
+  output external delay                                                         0.3000     0.3500
+  data required time                                                                       0.3500
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3500
+  data arrival time                                                                       -0.3337
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0163
+
+
+  Startpoint: I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2
+               (internal path startpoint clocked by SYS_CLK)
+  Endpoint: I_CONTEXT_MEM/I_CONTEXT_RAM_3_4
+               (rising edge-triggered flip-flop clocked by SYS_CLK)
+  Last common pin: I_CLOCKING/occ_int1/cts_buf_697932435/Y
+  Path Group: SYS_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.2507     0.2507
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2 (SRAM2RW32x4)
+                                                     0.0220                     0.0000     0.2507 r
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/O2[3] (SRAM2RW32x4)
+                                                     0.0163   0.9000            0.0229 &   0.2736 f
+  I_PCI_TOP/sram_fixnet_364 (net)
+                               1   1.7937 
+  I_PCI_TOP/sram_fixcell_364/A (NBUFFX16_HVT)
+                                            0.0000   0.0163   0.9000   0.0000   0.0000 &   0.2736 f
+  I_PCI_TOP/sram_fixcell_364/Y (NBUFFX16_HVT)        0.0249   0.9000            0.0271 &   0.3007 f
+  I_PCI_TOP/pci_read_data[31] (net)
+                               1  37.0600 
+  I_CONTEXT_MEM/U235/A (NBUFFX32_LVT)      -0.0086   0.0249   0.9000  -0.0065   0.0077 &   0.3085 f
+  I_CONTEXT_MEM/U235/Y (NBUFFX32_LVT)                0.0163   0.9000            0.0212 &   0.3296 f
+  I_CONTEXT_MEM/n272 (net)     5  71.6614 
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[7] (SRAM2RW64x8)
+                                           -0.0081   0.0163   0.9000  -0.0060   0.0043 &   0.3339 f
+  data arrival time                                                                        0.3339
+
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.3316     0.3316
+  clock reconvergence pessimism                                                -0.0327     0.2988
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/CE1 (SRAM2RW64x8)                                        0.2988 r
+  library hold time                                           1.0000            0.0465     0.3453
+  data required time                                                                       0.3453
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3453
+  data arrival time                                                                       -0.3339
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0113
+
+
+  Startpoint: I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2
+               (internal path startpoint clocked by SYS_CLK)
+  Endpoint: I_CONTEXT_MEM/I_CONTEXT_RAM_3_4
+               (rising edge-triggered flip-flop clocked by SYS_CLK)
+  Last common pin: I_CLOCKING/occ_int1/cts_buf_697932435/Y
+  Path Group: SYS_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.2507     0.2507
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2 (SRAM2RW32x4)
+                                                     0.0220                     0.0000     0.2507 r
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/O2[0] (SRAM2RW32x4)
+                                                     0.0163   0.9000            0.0229 &   0.2736 f
+  I_PCI_TOP/sram_fixnet_367 (net)
+                               1   1.7904 
+  I_PCI_TOP/sram_fixcell_367/A (NBUFFX16_HVT)
+                                            0.0000   0.0163   0.9000   0.0000   0.0000 &   0.2736 f
+  I_PCI_TOP/sram_fixcell_367/Y (NBUFFX16_HVT)        0.0251   0.9000            0.0270 &   0.3006 f
+  I_PCI_TOP/pci_read_data[28] (net)
+                               1  37.9654 
+  I_CONTEXT_MEM/U239/A (NBUFFX16_LVT)      -0.0045   0.0251   0.9000  -0.0031   0.0128 &   0.3134 f
+  I_CONTEXT_MEM/U239/Y (NBUFFX16_LVT)                0.0199   0.9000            0.0221 &   0.3355 f
+  I_CONTEXT_MEM/n276 (net)     5  66.6518 
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[4] (SRAM2RW64x8)
+                                           -0.0100   0.0199   0.9000  -0.0074   0.0040 &   0.3395 f
+  data arrival time                                                                        0.3395
+
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.3316     0.3316
+  clock reconvergence pessimism                                                -0.0327     0.2988
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/CE1 (SRAM2RW64x8)                                        0.2988 r
+  library hold time                                           1.0000            0.0457     0.3445
+  data required time                                                                       0.3445
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3445
+  data arrival time                                                                       -0.3395
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0050
+
+
+  Startpoint: I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2
+               (internal path startpoint clocked by SYS_CLK)
+  Endpoint: I_CONTEXT_MEM/I_CONTEXT_RAM_3_4
+               (rising edge-triggered flip-flop clocked by SYS_CLK)
+  Last common pin: I_CLOCKING/occ_int1/cts_buf_697932435/Y
+  Path Group: SYS_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.2507     0.2507
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2 (SRAM2RW32x4)
+                                                     0.0220                     0.0000     0.2507 r
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/O2[2] (SRAM2RW32x4)
+                                                     0.0149   0.9000            0.0215 &   0.2722 f
+  I_PCI_TOP/sram_fixnet_365 (net)
+                               1   1.2961 
+  I_PCI_TOP/sram_fixcell_365/A (NBUFFX8_RVT)
+                                            0.0000   0.0149   0.9000   0.0000   0.0000 &   0.2722 f
+  I_PCI_TOP/sram_fixcell_365/Y (NBUFFX8_RVT)         0.0324   0.9000            0.0244 &   0.2966 f
+  I_PCI_TOP/pci_read_data[30] (net)
+                               1  46.2320 
+  I_CONTEXT_MEM/U236/A (NBUFFX16_HVT)      -0.0074   0.0324   0.9000  -0.0056   0.0188 &   0.3155 f
+  I_CONTEXT_MEM/U236/Y (NBUFFX16_HVT)                0.0327   0.9000            0.0343 &   0.3497 f
+  I_CONTEXT_MEM/n273 (net)     5  63.2461 
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[6] (SRAM2RW64x8)
+                                           -0.0203   0.0327   0.9000  -0.0150  -0.0110 &   0.3387 f
+  data arrival time                                                                        0.3387
+
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.3316     0.3316
+  clock reconvergence pessimism                                                -0.0327     0.2988
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/CE1 (SRAM2RW64x8)                                        0.2988 r
+  library hold time                                           1.0000            0.0428     0.3417
+  data required time                                                                       0.3417
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3417
+  data arrival time                                                                       -0.3387
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0029
+
+
+  Startpoint: I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2
+               (internal path startpoint clocked by SYS_CLK)
+  Endpoint: I_CONTEXT_MEM/I_CONTEXT_RAM_3_4
+               (rising edge-triggered flip-flop clocked by SYS_CLK)
+  Last common pin: I_CLOCKING/occ_int1/cts_buf_697932435/Y
+  Path Group: SYS_CLK
+  Path Type: min
+
+  Point                      Fanout   Cap    DTrans   Trans    Derate   Delta     Incr       Path
+  --------------------------------------------------------------------------------------------------
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.2507     0.2507
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/CE2 (SRAM2RW32x4)
+                                                     0.0220                     0.0000     0.2507 r
+  I_PCI_TOP/I_PCI_READ_FIFO_PCI_FIFO_RAM_8/O2[1] (SRAM2RW32x4)
+                                                     0.0164   0.9000            0.0231 &   0.2737 f
+  I_PCI_TOP/sram_fixnet_366 (net)
+                               1   1.8319 
+  I_PCI_TOP/sram_fixcell_366/A (NBUFFX16_HVT)
+                                            0.0000   0.0164   0.9000   0.0000   0.0000 &   0.2737 f
+  I_PCI_TOP/sram_fixcell_366/Y (NBUFFX16_HVT)        0.0256   0.9000            0.0273 &   0.3010 f
+  I_PCI_TOP/pci_read_data[29] (net)
+                               1  41.1309 
+  I_CONTEXT_MEM/U237/A (NBUFFX16_LVT)      -0.0077   0.0256   0.9000  -0.0052   0.0124 &   0.3134 f
+  I_CONTEXT_MEM/U237/Y (NBUFFX16_LVT)                0.0192   0.9000            0.0220 &   0.3354 f
+  I_CONTEXT_MEM/n274 (net)     5  61.0443 
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[5] (SRAM2RW64x8)
+                                           -0.0058   0.0192   0.9000  -0.0043   0.0067 &   0.3422 f
+  data arrival time                                                                        0.3422
+
+  clock SYS_CLK (rise edge)                                                     0.0000     0.0000
+  clock network delay (propagated)                                              0.3316     0.3316
+  clock reconvergence pessimism                                                -0.0327     0.2988
+  I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/CE1 (SRAM2RW64x8)                                        0.2988 r
+  library hold time                                           1.0000            0.0458     0.3446
+  data required time                                                                       0.3446
+  --------------------------------------------------------------------------------------------------
+  data required time                                                                       0.3446
+  data arrival time                                                                       -0.3422
+  --------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                        -0.0025
+
 
 1

@@ -4,9 +4,53 @@ Report : constraint
 	-path slack_only
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 22:23:19 2024
+Date   : Thu Mar 21 17:11:56 2024
 ****************************************
 
+
+   min_delay/hold ('SYS_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[7]                    -0.011  (VIOLATED)
+   I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[4]                    -0.005  (VIOLATED)
+   I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[6]                    -0.003  (VIOLATED)
+   I_CONTEXT_MEM/I_CONTEXT_RAM_3_4/I1[5]                    -0.002  (VIOLATED)
+
+   min_delay/hold ('v_PCI_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   pad_out[6]                                               -0.030  (VIOLATED)
+   pad_out[30]                                              -0.029  (VIOLATED)
+   pad_out[18]                                              -0.029  (VIOLATED)
+   pad_out[28]                                              -0.029  (VIOLATED)
+   pad_out[22]                                              -0.028  (VIOLATED)
+   pad_out[21]                                              -0.027  (VIOLATED)
+   pad_out[24]                                              -0.027  (VIOLATED)
+   pad_out[14]                                              -0.026  (VIOLATED)
+   pad_out[4]                                               -0.025  (VIOLATED)
+   pad_out[8]                                               -0.025  (VIOLATED)
+   pad_out[16]                                              -0.025  (VIOLATED)
+   pad_out[2]                                               -0.025  (VIOLATED)
+   pad_out[0]                                               -0.024  (VIOLATED)
+   pad_out[26]                                              -0.024  (VIOLATED)
+   pad_out[20]                                              -0.024  (VIOLATED)
+   pad_out[31]                                              -0.023  (VIOLATED)
+   pad_out[10]                                              -0.023  (VIOLATED)
+   pad_out[12]                                              -0.023  (VIOLATED)
+   pad_out[29]                                              -0.022  (VIOLATED)
+   pad_out[23]                                              -0.022  (VIOLATED)
+   pad_out[1]                                               -0.021  (VIOLATED)
+   pad_out[17]                                              -0.020  (VIOLATED)
+   pad_out[25]                                              -0.020  (VIOLATED)
+   pad_out[27]                                              -0.020  (VIOLATED)
+   pad_out[19]                                              -0.020  (VIOLATED)
+   pad_out[11]                                              -0.019  (VIOLATED)
+   pad_out[13]                                              -0.018  (VIOLATED)
+   pad_out[5]                                               -0.017  (VIOLATED)
+   pad_out[9]                                               -0.016  (VIOLATED)
+   pad_out[15]                                              -0.016  (VIOLATED)
 
 
 
@@ -16,10 +60,10 @@ Date   : Sun Mar 10 22:23:19 2024
                              Required        Actual
    Pin                      Capacitance    Capacitance       Slack
    -----------------------------------------------------------------
-   ZBUF_145_inst_23315/Y      82.000        163.350        -81.350  (VIOLATED)
+   ZBUF_145_inst_23315/Y      82.000        162.636        -80.636  (VIOLATED)
    ZBUF_64_inst_23314/Y       82.000        162.323        -80.323  (VIOLATED)
    occ_int2/cts_buf_648131937/Y
-                              82.000        104.280        -22.280  (VIOLATED)
+                              82.000        103.990        -21.990  (VIOLATED)
    I_BLENDER_0/s3_op1_reg_12_/QN
                                8.000         13.528         -5.528  (VIOLATED)
    I_BLENDER_0/s1_op2_reg_16_/Q

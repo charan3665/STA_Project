@@ -432,4 +432,16 @@ Date   : Sun Mar 10 22:23:27 2024
 
 
 1
-pt_shell> 
+pt_shell> exit
+Suppressed Messages Summary:
+Id          Severity      Occurrences   Suppressed
+-------------------------------------------------------------------------------
+PTE-060     Warning               128           28
+Total 1 type of message is suppressed
+Maximum memory usage for this session: 1105.99 MB
+CPU usage for this session: 96 seconds 
+Elapsed time for this session: 5313 seconds
+Diagnostics summary: 1 error, 163 warnings, 73 informationals
+
+Thank you for using pt_shell!
+

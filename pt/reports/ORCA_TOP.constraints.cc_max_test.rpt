@@ -4,15 +4,9 @@ Report : constraint
 	-path slack_only
 Design : ORCA_TOP
 Version: O-2018.06
-Date   : Sun Mar 10 00:24:51 2024
+Date   : Mon Mar 11 00:30:01 2024
 ****************************************
 
-
-   max_delay/setup ('clock_gating_default' group)
-
-   Endpoint                                                  Slack
-   -----------------------------------------------------------------
-   occ_int2/fast_clk_0_clkgt/u_icg/EN                       -0.269  (VIOLATED)
 
    max_delay/setup ('PCI_CLK' group)
 
@@ -282,100 +276,7 @@ Date   : Sun Mar 10 00:24:51 2024
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_12__7_/D          0.000  (VIOLATED: increase significant digits)
    I_SDRAM_TOP/I_SDRAM_IF/mega_shift_1_reg_35__3_/D          0.000  (VIOLATED: increase significant digits)
 
-   max_delay/setup ('SD_DDR_CLK' group)
 
-   Endpoint                                                  Slack
-   -----------------------------------------------------------------
-   sd_DQ_out[1]                                             -1.708  (VIOLATED)
-   sd_DQ_out[26]                                            -1.676  (VIOLATED)
-   sd_DQ_out[19]                                            -1.630  (VIOLATED)
-   sd_DQ_out[15]                                            -1.594  (VIOLATED)
-   sd_DQ_out[4]                                             -1.500  (VIOLATED)
-   sd_DQ_out[3]                                             -1.466  (VIOLATED)
-   sd_DQ_out[22]                                            -1.466  (VIOLATED)
-   sd_DQ_out[2]                                             -1.364  (VIOLATED)
-   sd_DQ_out[20]                                            -1.347  (VIOLATED)
-   sd_DQ_out[11]                                            -1.343  (VIOLATED)
-   sd_DQ_out[0]                                             -1.335  (VIOLATED)
-   sd_DQ_out[14]                                            -1.321  (VIOLATED)
-   sd_DQ_out[30]                                            -1.304  (VIOLATED)
-   sd_DQ_out[18]                                            -1.273  (VIOLATED)
-   sd_DQ_out[31]                                            -1.259  (VIOLATED)
-   sd_DQ_out[10]                                            -1.250  (VIOLATED)
-   sd_DQ_out[24]                                            -1.235  (VIOLATED)
-   sd_DQ_out[6]                                             -1.229  (VIOLATED)
-   sd_DQ_out[27]                                            -1.214  (VIOLATED)
-   sd_DQ_out[16]                                            -1.208  (VIOLATED)
-   sd_DQ_out[12]                                            -1.207  (VIOLATED)
-   sd_DQ_out[13]                                            -1.205  (VIOLATED)
-   sd_DQ_out[29]                                            -1.203  (VIOLATED)
-   sd_DQ_out[8]                                             -1.203  (VIOLATED)
-   sd_DQ_out[28]                                            -1.201  (VIOLATED)
-   sd_DQ_out[9]                                             -1.173  (VIOLATED)
-   sd_DQ_out[21]                                            -1.160  (VIOLATED)
-   sd_DQ_out[5]                                             -1.156  (VIOLATED)
-   sd_DQ_out[17]                                            -1.152  (VIOLATED)
-   sd_DQ_out[25]                                            -1.123  (VIOLATED)
-   sd_DQ_out[7]                                             -1.041  (VIOLATED)
-   sd_DQ_out[23]                                            -0.903  (VIOLATED)
-   sd_A[5]                                                  -0.588  (VIOLATED)
-   sd_A[8]                                                  -0.217  (VIOLATED)
-   sd_A[9]                                                  -0.073  (VIOLATED)
-
-   max_delay/setup ('SYS_2x_CLK' group)
-
-   Endpoint                                                  Slack
-   -----------------------------------------------------------------
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_4_/D                  -1.687  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_2_/D                  -1.355  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_7_/D                  -1.216  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_4_/D   -1.152  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_5_/D   -1.149  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_9_/D                  -1.012  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_0_/D   -0.966  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_2_/D   -0.956  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_3_/D                  -0.932  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I_STACK_FSM_TOS_int_reg_0_/D     -0.915  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_1_/D   -0.892  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_1_/D                  -0.872  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I_STACK_FSM_Crnt_Stack_reg_0_/D
-                                                            -0.871  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_6_/D   -0.868  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_0_/D
-                                                            -0.782  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_3_/D   -0.768  (VIOLATED)
-   I_RISC_CORE/I_PRGRM_CNT_TOP_I_PRGRM_CNT_PCint_reg_7_/D   -0.744  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I_STACK_FSM_TOS_int_reg_1_/D     -0.738  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_6_/D                  -0.682  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_2_/D
-                                                            -0.666  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I_STACK_FSM_TOS_int_reg_2_/D     -0.650  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_11_/D                 -0.632  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_10_/D                 -0.626  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_12_/D                 -0.568  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_8_/D                  -0.525  (VIOLATED)
-   I_RISC_CORE/R_31/D                                       -0.419  (VIOLATED)
-   I_RISC_CORE/R_34/D                                       -0.408  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I2_STACK_MEM_PopDataOut_reg_1_/D
-                                                            -0.406  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_1_/D
-                                                            -0.401  (VIOLATED)
-   I_RISC_CORE/R_30/D                                       -0.335  (VIOLATED)
-   I_RISC_CORE/I_ALU_Lachd_Result_reg_5_/D                  -0.274  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I1_STACK_MEM_PopDataOut_reg_3_/D
-                                                            -0.271  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I2_STACK_MEM_PopDataOut_reg_3_/D
-                                                            -0.126  (VIOLATED)
-   I_RISC_CORE/I_STACK_TOP_I_STACK_FSM_Crnt_Stack_reg_1_/D
-                                                            -0.099  (VIOLATED)
-
-
-
-   clock_gating_setup
-
-   Endpoint                                                  Slack
-   -----------------------------------------------------------------
-   occ_int2/fast_clk_0_clkgt/u_icg/EN                       -0.269  (VIOLATED)
 
 
    max_capacitance
